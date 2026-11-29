@@ -7480,6 +7480,37 @@
     },
     "version": "v1.0.8"
   },
+  "istio-sweeper": {
+    "description": "Find and restart pods with outdated Istio sidecars",
+    "homepage": "https://github.com/jonas-budde/istio-sidecar-sweeper",
+    "systems": {
+      "aarch64-darwin": {
+        "bin": "kubectl-istio_sweeper",
+        "files": null,
+        "sha256": "f7cc10a4f582065a0262007cf6e27104c80f0fbf1a94e9573e9cfda648ee01ae",
+        "url": "https://github.com/jonas-budde/istio-sidecar-sweeper/releases/download/v0.1.3/kubectl-istio_sweeper_darwin_arm64.tar.gz"
+      },
+      "aarch64-linux": {
+        "bin": "kubectl-istio_sweeper",
+        "files": null,
+        "sha256": "cfae74edd385d2b2b18fe8c974bacb98a2cec3f60ac6d9a83d6a05efe01d9ede",
+        "url": "https://github.com/jonas-budde/istio-sidecar-sweeper/releases/download/v0.1.3/kubectl-istio_sweeper_linux_arm64.tar.gz"
+      },
+      "x86_64-darwin": {
+        "bin": "kubectl-istio_sweeper",
+        "files": null,
+        "sha256": "bf34001d02159ecd24c45b710cadcd6d58403076bf16dd08276580968e9c7d0e",
+        "url": "https://github.com/jonas-budde/istio-sidecar-sweeper/releases/download/v0.1.3/kubectl-istio_sweeper_darwin_amd64.tar.gz"
+      },
+      "x86_64-linux": {
+        "bin": "kubectl-istio_sweeper",
+        "files": null,
+        "sha256": "45ed5c4bb7daf614e9e46ecc50b6f6558d69063d6a23ea6fb9e9f8513e97db9a",
+        "url": "https://github.com/jonas-budde/istio-sidecar-sweeper/releases/download/v0.1.3/kubectl-istio_sweeper_linux_amd64.tar.gz"
+      }
+    },
+    "version": "v0.1.3"
+  },
   "istiolog": {
     "description": "Manipulate istio-proxy logging level without istioctl.",
     "homepage": "https://github.com/TejaBeta/kubectl-istiolog",
@@ -8803,29 +8834,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-ktop",
         "files": null,
-        "sha256": "d4fba89f4789c57e3bfbb8f4e6e50d33662048a5afb05524bf507bb71ae4cffd",
-        "url": "https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/kubectl-ktop_v0.7.9_darwin_arm64.tar.gz"
+        "sha256": "ca101a918ffb2c6ec0c8911dbd3f15db604f6b51b8b1be49f3f36aa01ea75896",
+        "url": "https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-ktop",
         "files": null,
-        "sha256": "cfe9299c2c39b9d04be54d63771cb19d6ab0a8adc6d0093b3ec0c6bb46d70d96",
-        "url": "https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/kubectl-ktop_v0.7.9_linux_arm64.tar.gz"
+        "sha256": "8b8740b93fe9283235c408383781783ae48c438054242f4a43514a3f99e61d84",
+        "url": "https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-ktop",
         "files": null,
-        "sha256": "7d4f08b73d3552dbb310cf12c281e5c69e27263a965e9fcd8409baa38aa12733",
-        "url": "https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/kubectl-ktop_v0.7.9_darwin_amd64.tar.gz"
+        "sha256": "e0fc4370d474943fdb3e4b515840c38657b43429a170a574a4f349bf771dbcd0",
+        "url": "https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-ktop",
         "files": null,
-        "sha256": "6c68843934321b712ea6a61a2989aa56f0f254504820db744e72b2b97fbd30a3",
-        "url": "https://github.com/vladimirvivien/ktop/releases/download/v0.7.9/kubectl-ktop_v0.7.9_linux_amd64.tar.gz"
+        "sha256": "40488ccb1782e1836bf72e43145da1c22a5314c5a1f765969e4b039429d9de11",
+        "url": "https://github.com/vladimirvivien/ktop/releases/download/v0.7.10/kubectl-ktop_v0.7.10_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.7.9"
+    "version": "v0.7.10"
   },
   "kuberecord": {
     "description": "Query recorded state changes",
@@ -9386,6 +9417,73 @@
     },
     "version": "v1.0.2"
   },
+  "lastwords": {
+    "description": "Read heap and crash captures from dead containers",
+    "homepage": "https://github.com/Arvo-AI/lastwords",
+    "systems": {
+      "aarch64-darwin": {
+        "bin": "lastwords",
+        "files": [
+          {
+            "from": "lastwords",
+            "to": "."
+          },
+          {
+            "from": "LICENSE",
+            "to": "."
+          }
+        ],
+        "sha256": "8ad0a50cd906a154f39f4eb35ec8557bd9591cb768da716f59cb051693d0482b",
+        "url": "https://github.com/Arvo-AI/lastwords/releases/download/v0.1.3/lastwords_Darwin_arm64.tar.gz"
+      },
+      "aarch64-linux": {
+        "bin": "lastwords",
+        "files": [
+          {
+            "from": "lastwords",
+            "to": "."
+          },
+          {
+            "from": "LICENSE",
+            "to": "."
+          }
+        ],
+        "sha256": "307d05a115a3b5d5c4f316a09076d131b9ca0e9c59b508e3dbc842bcfdd523bb",
+        "url": "https://github.com/Arvo-AI/lastwords/releases/download/v0.1.3/lastwords_Linux_arm64.tar.gz"
+      },
+      "x86_64-darwin": {
+        "bin": "lastwords",
+        "files": [
+          {
+            "from": "lastwords",
+            "to": "."
+          },
+          {
+            "from": "LICENSE",
+            "to": "."
+          }
+        ],
+        "sha256": "4a1d0a3ce1938a382b97b5600f4b8e2d163020e24117919ab9de6f20185bc28c",
+        "url": "https://github.com/Arvo-AI/lastwords/releases/download/v0.1.3/lastwords_Darwin_x86_64.tar.gz"
+      },
+      "x86_64-linux": {
+        "bin": "lastwords",
+        "files": [
+          {
+            "from": "lastwords",
+            "to": "."
+          },
+          {
+            "from": "LICENSE",
+            "to": "."
+          }
+        ],
+        "sha256": "c2ca99a94776002cac5e97b8a4496d892070ba026229805a62efb17943e51234",
+        "url": "https://github.com/Arvo-AI/lastwords/releases/download/v0.1.3/lastwords_Linux_x86_64.tar.gz"
+      }
+    },
+    "version": "v0.1.3"
+  },
   "lineage": {
     "description": "Display all dependent resources or resource dependencies",
     "homepage": "https://github.com/tohjustin/kube-lineage",
@@ -9894,8 +9992,8 @@
             "to": "."
           }
         ],
-        "sha256": "fff17a6875e5d2c32323c84381df7ffa808ab8607bb475cc83466708d855aab6",
-        "url": "https://github.com/danushkastanley/KubeMemLens/releases/download/v1.0.5/kube-memlens_1.0.5_darwin_arm64.tar.gz"
+        "sha256": "97283a7031bf96ad559c93c953e4f76ac1a6dbc631ceebb30ca9083b4721393c",
+        "url": "https://github.com/danushkastanley/KubeMemLens/releases/download/v1.0.6/kube-memlens_1.0.6_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-memlens",
@@ -9909,8 +10007,8 @@
             "to": "."
           }
         ],
-        "sha256": "764338f49ef532b9ba295cf00a45695e055915b3f984b257ff18a8e369dbbee5",
-        "url": "https://github.com/danushkastanley/KubeMemLens/releases/download/v1.0.5/kube-memlens_1.0.5_linux_arm64.tar.gz"
+        "sha256": "5abf16ff79fc98f6aef9336ac4a85f9f0db4ebc74d0cc0569e393f284fb8934b",
+        "url": "https://github.com/danushkastanley/KubeMemLens/releases/download/v1.0.6/kube-memlens_1.0.6_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-memlens",
@@ -9924,8 +10022,8 @@
             "to": "."
           }
         ],
-        "sha256": "a0ae93e0de8df0fe32d0c74b0c17d8360783398f70292497a64e88f23f64d13f",
-        "url": "https://github.com/danushkastanley/KubeMemLens/releases/download/v1.0.5/kube-memlens_1.0.5_darwin_amd64.tar.gz"
+        "sha256": "732953c0c88a5e6bec151af807ff64d1aee6a31ff5666cc79a7d7c25a460d7a3",
+        "url": "https://github.com/danushkastanley/KubeMemLens/releases/download/v1.0.6/kube-memlens_1.0.6_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-memlens",
@@ -9939,11 +10037,11 @@
             "to": "."
           }
         ],
-        "sha256": "5668718e4dccbdd31b4b2da66805f7ad2344cb587ef9799f53618d2c98936d82",
-        "url": "https://github.com/danushkastanley/KubeMemLens/releases/download/v1.0.5/kube-memlens_1.0.5_linux_amd64.tar.gz"
+        "sha256": "dc3db8e220130f67dd2ef0c937ec157686b62c09f0aa8cc6925e43672a20fd9f",
+        "url": "https://github.com/danushkastanley/KubeMemLens/releases/download/v1.0.6/kube-memlens_1.0.6_linux_amd64.tar.gz"
       }
     },
-    "version": "v1.0.5"
+    "version": "v1.0.6"
   },
   "meshsync-snapshot": {
     "description": "Creates a k8s cluster snapshot using meshsync library",
@@ -11758,29 +11856,29 @@
       "aarch64-darwin": {
         "bin": "kubelogin",
         "files": null,
-        "sha256": "5aa470d059a9672d732439474678ac05a0de5623ad3af54966b8fe1ac7df4254",
-        "url": "https://github.com/int128/kubelogin/releases/download/v1.36.4/kubelogin_darwin_arm64.zip"
+        "sha256": "59cd4f301122eeee5804db81d0d85d312f5aee5bdd65cb7265f742103a3acad7",
+        "url": "https://github.com/int128/kubelogin/releases/download/v1.36.5/kubelogin_darwin_arm64.zip"
       },
       "aarch64-linux": {
         "bin": "kubelogin",
         "files": null,
-        "sha256": "669c2d3bcc6766351ad5a7b03971792b4e7a55117b335a12d9858d43a525d9dc",
-        "url": "https://github.com/int128/kubelogin/releases/download/v1.36.4/kubelogin_linux_arm64.zip"
+        "sha256": "eef816d4e64feb5df1fe7a0bb2034f720943a6ea9b41e643bacd458b5ff74245",
+        "url": "https://github.com/int128/kubelogin/releases/download/v1.36.5/kubelogin_linux_arm64.zip"
       },
       "x86_64-darwin": {
         "bin": "kubelogin",
         "files": null,
-        "sha256": "7927b10c122b55dd4d9632f75d56752bfdc5f7b6ad3104615115c02f5f55e4f0",
-        "url": "https://github.com/int128/kubelogin/releases/download/v1.36.4/kubelogin_darwin_amd64.zip"
+        "sha256": "ac3fd4bb5991b3728f166a16c48f2cf083aa6d4dcf03cb34d4964a92b3d44b41",
+        "url": "https://github.com/int128/kubelogin/releases/download/v1.36.5/kubelogin_darwin_amd64.zip"
       },
       "x86_64-linux": {
         "bin": "kubelogin",
         "files": null,
-        "sha256": "9e8baeb4905d35a301304af2548324997add512fe94ab20e65993d167212bf85",
-        "url": "https://github.com/int128/kubelogin/releases/download/v1.36.4/kubelogin_linux_amd64.zip"
+        "sha256": "7be27e33aa15ff05c951037e504c45714581f84e7e261a70cb6707bc7e3138c4",
+        "url": "https://github.com/int128/kubelogin/releases/download/v1.36.5/kubelogin_linux_amd64.zip"
       }
     },
-    "version": "v1.36.4"
+    "version": "v1.36.5"
   },
   "oomd": {
     "description": "Show recently OOMKilled pods",
@@ -12792,29 +12890,29 @@
       "aarch64-darwin": {
         "bin": "podtrace",
         "files": null,
-        "sha256": "6b6056d80e5828fd45d5c803ed10196e5461fd2e6a2bbdfc271dc1429837699e",
-        "url": "https://github.com/gma1k/podtrace/releases/download/v0.15.5/podtrace_darwin_arm64.tar.gz"
+        "sha256": "222ba0c0f3899cb13e11dc940bba4734979c2d96742529202ca66e767b99c2f7",
+        "url": "https://github.com/gma1k/podtrace/releases/download/v0.15.6/podtrace_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "podtrace",
         "files": null,
-        "sha256": "42799e1a9ee9fc871d005299eb0d7232642f4631456285b05c514d938db98c72",
-        "url": "https://github.com/gma1k/podtrace/releases/download/v0.15.5/podtrace_linux_arm64.tar.gz"
+        "sha256": "8fd8e556782fa7be118b72bf0bb2566e2c18de4b001463ab613bfa36de6daa9d",
+        "url": "https://github.com/gma1k/podtrace/releases/download/v0.15.6/podtrace_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "podtrace",
         "files": null,
-        "sha256": "6b8e1d35da804cdbd19bcdf6557358967002debab510b738fb1eff0f63c0888f",
-        "url": "https://github.com/gma1k/podtrace/releases/download/v0.15.5/podtrace_darwin_amd64.tar.gz"
+        "sha256": "5b0ad8ac9887e0a08448bb5995f26a7bc8f758bf62824678af640559e6a08911",
+        "url": "https://github.com/gma1k/podtrace/releases/download/v0.15.6/podtrace_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "podtrace",
         "files": null,
-        "sha256": "abfe9dcf2e2d89effb2055770ec6946d5fa1979e683ab919e46272fbd1348371",
-        "url": "https://github.com/gma1k/podtrace/releases/download/v0.15.5/podtrace_linux_amd64.tar.gz"
+        "sha256": "3bc766038bcc4a737b8f87838efdcb187722bcdbd30fadabdfba485dba5e3703",
+        "url": "https://github.com/gma1k/podtrace/releases/download/v0.15.6/podtrace_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.15.5"
+    "version": "v0.15.6"
   },
   "podump": {
     "description": "Dump pod network traffic",
@@ -13415,6 +13513,37 @@
     },
     "version": "v26.48.0"
   },
+  "pvbench": {
+    "description": "Inspect and benchmark Kubernetes storage",
+    "homepage": "https://github.com/sdmoradi/pvbench",
+    "systems": {
+      "aarch64-darwin": {
+        "bin": "kubectl-pvbench",
+        "files": null,
+        "sha256": "27fa79b2abb9e79c6e06cfdddab9974ed1ba3fab8a207d144040e568a3700624",
+        "url": "https://github.com/sdmoradi/pvbench/releases/download/v0.1.2/pvbench_v0.1.2_darwin_arm64.tar.gz"
+      },
+      "aarch64-linux": {
+        "bin": "kubectl-pvbench",
+        "files": null,
+        "sha256": "495874ca5e2dfd0102bda07f1af9b9a9b85fd10551bdf9ecb2f3f335ef145e91",
+        "url": "https://github.com/sdmoradi/pvbench/releases/download/v0.1.2/pvbench_v0.1.2_linux_arm64.tar.gz"
+      },
+      "x86_64-darwin": {
+        "bin": "kubectl-pvbench",
+        "files": null,
+        "sha256": "314cf2c11e6168c99b0befa09957ab811a7340f5b3b0526e758c39088f2dd957",
+        "url": "https://github.com/sdmoradi/pvbench/releases/download/v0.1.2/pvbench_v0.1.2_darwin_amd64.tar.gz"
+      },
+      "x86_64-linux": {
+        "bin": "kubectl-pvbench",
+        "files": null,
+        "sha256": "db36093ae692dd8228818982e6f3e8fab6c6cf27de8a303775a45ccc934a9eb9",
+        "url": "https://github.com/sdmoradi/pvbench/releases/download/v0.1.2/pvbench_v0.1.2_linux_amd64.tar.gz"
+      }
+    },
+    "version": "v0.1.2"
+  },
   "pvmigrate": {
     "description": "Migrates PVs between StorageClasses",
     "homepage": "https://github.com/replicatedhq/pvmigrate",
@@ -13530,8 +13659,8 @@
             "to": "."
           }
         ],
-        "sha256": "f3dd37d19d11ccbe04b1fe1ed389d9c5c39b39196389fe3bd32b07a381d77be7",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.0/radar_v1.22.0_darwin_arm64.tar.gz"
+        "sha256": "15f11d8554958c4a34aed6f6ce7ca8441d0c2ed110a06a20af718515db048cde",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.1/radar_v1.22.1_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-radar",
@@ -13545,8 +13674,8 @@
             "to": "."
           }
         ],
-        "sha256": "34a4ebb1e1cd8c6b321f60960d965882b8a86d13493900a19eea0e4deeb813b7",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.0/radar_v1.22.0_linux_arm64.tar.gz"
+        "sha256": "a9f3c1a072386a1eb055e5e1ab0b32e476d80c096c17f8e1a8017a8ccd4df2fd",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.1/radar_v1.22.1_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-radar",
@@ -13560,8 +13689,8 @@
             "to": "."
           }
         ],
-        "sha256": "6464479c64b3d18012ddea93766615b5ca66324fa3c8e4d99a102090c7bd6603",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.0/radar_v1.22.0_darwin_amd64.tar.gz"
+        "sha256": "dd27365f8079f1e162fc077e445b1b9bcfe6edb0fbd0a7a368bb36ffe6dbc86c",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.1/radar_v1.22.1_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-radar",
@@ -13575,11 +13704,11 @@
             "to": "."
           }
         ],
-        "sha256": "0ec9251e06214992641a068da13a9ce25b57e495366df26c45cace2ecae1339a",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.0/radar_v1.22.0_linux_amd64.tar.gz"
+        "sha256": "6147479f11fa69f13e68294a47f3dd6913b6117120aee940051d10591ea163ad",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.1/radar_v1.22.1_linux_amd64.tar.gz"
       }
     },
-    "version": "v1.22.0"
+    "version": "v1.22.1"
   },
   "ray": {
     "description": "Ray kubectl plugin",
@@ -16951,6 +17080,37 @@
       }
     },
     "version": "v0.5.5"
+  },
+  "topo": {
+    "description": "Show app topology and compare two clusters",
+    "homepage": "https://github.com/bmscomp/topo",
+    "systems": {
+      "aarch64-darwin": {
+        "bin": "kubectl-topo",
+        "files": null,
+        "sha256": "7f5641660e96626ac206c05b9d819fb34ac35af6535205c3eb0e38ab2a576207",
+        "url": "https://github.com/bmscomp/topo/releases/download/v0.3.1/kubectl-topo_darwin_arm64.tar.gz"
+      },
+      "aarch64-linux": {
+        "bin": "kubectl-topo",
+        "files": null,
+        "sha256": "91dab05d378077faee4c297b4082c4abfb3cee535fa4fa3d03f79cc5c0657f20",
+        "url": "https://github.com/bmscomp/topo/releases/download/v0.3.1/kubectl-topo_linux_arm64.tar.gz"
+      },
+      "x86_64-darwin": {
+        "bin": "kubectl-topo",
+        "files": null,
+        "sha256": "64fd92f77ef84cf9cef106843bec6ba1db7bc63817d48fa52c2d11bd97c6ab7a",
+        "url": "https://github.com/bmscomp/topo/releases/download/v0.3.1/kubectl-topo_darwin_amd64.tar.gz"
+      },
+      "x86_64-linux": {
+        "bin": "kubectl-topo",
+        "files": null,
+        "sha256": "0a9bd7b8e8a8a0abb4235debf7c7a3ff6f150563342c1de596a85c0bc3a56fa6",
+        "url": "https://github.com/bmscomp/topo/releases/download/v0.3.1/kubectl-topo_linux_amd64.tar.gz"
+      }
+    },
+    "version": "v0.3.1"
   },
   "topology": {
     "description": "Explore region topology for nodes or pods",

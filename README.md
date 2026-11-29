@@ -64,7 +64,7 @@ revision matches.
 
 <!-- BEGIN GENERATED PLUGIN LIST -->
 
-431 plugins.
+435 plugins.
 
 <details>
 <summary><strong>access-matrix</strong> — Show an RBAC access matrix for server resources</summary>
@@ -1948,6 +1948,17 @@ revision matches.
 
 </details>
 <details>
+<summary><strong>istio-sweeper</strong> — Find and restart pods with outdated Istio sidecars</summary>
+
+- **Version**: v0.1.3
+- **Homepage**: https://github.com/jonas-budde/istio-sidecar-sweeper
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#istio-sweeper`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#istio-sweeper`, then `kubectl istio-sweeper`
+- **Binary**: `kubectl-istio_sweeper`
+
+</details>
+<details>
 <summary><strong>istiolog</strong> — Manipulate istio-proxy logging level without istioctl.</summary>
 
 - **Version**: v0.0.15
@@ -2302,7 +2313,7 @@ revision matches.
 <details>
 <summary><strong>ktop</strong> — A top tool to display workload metrics</summary>
 
-- **Version**: v0.7.9
+- **Version**: v0.7.10
 - **Homepage**: https://github.com/vladimirvivien/ktop
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#ktop`
@@ -2443,6 +2454,17 @@ revision matches.
 
 </details>
 <details>
+<summary><strong>lastwords</strong> — Read heap and crash captures from dead containers</summary>
+
+- **Version**: v0.1.3
+- **Homepage**: https://github.com/Arvo-AI/lastwords
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#lastwords`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#lastwords`, then `kubectl lastwords`
+- **Binary**: `kubectl-lastwords`
+
+</details>
+<details>
 <summary><strong>lineage</strong> — Display all dependent resources or resource dependencies</summary>
 
 - **Version**: v0.5.0
@@ -2577,7 +2599,7 @@ revision matches.
 <details>
 <summary><strong>memlens</strong> — Explain why Pod memory is high</summary>
 
-- **Version**: v1.0.5
+- **Version**: v1.0.6
 - **Homepage**: https://github.com/danushkastanley/KubeMemLens
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#memlens`
@@ -2984,7 +3006,7 @@ revision matches.
 <details>
 <summary><strong>oidc-login</strong> — Log in to the OpenID Connect provider</summary>
 
-- **Version**: v1.36.4
+- **Version**: v1.36.5
 - **Homepage**: https://github.com/int128/kubelogin
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#oidc-login`
@@ -3259,7 +3281,7 @@ revision matches.
 <details>
 <summary><strong>podtrace</strong> — eBPF diagnostics for Kubernetes pods</summary>
 
-- **Version**: v0.15.5
+- **Version**: v0.15.6
 - **Homepage**: https://github.com/gma1k/podtrace
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#podtrace`
@@ -3422,6 +3444,17 @@ revision matches.
 
 </details>
 <details>
+<summary><strong>pvbench</strong> — Inspect and benchmark Kubernetes storage</summary>
+
+- **Version**: v0.1.2
+- **Homepage**: https://github.com/sdmoradi/pvbench
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#pvbench`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#pvbench`, then `kubectl pvbench`
+- **Binary**: `kubectl-pvbench`
+
+</details>
+<details>
 <summary><strong>pvmigrate</strong> — Migrates PVs between StorageClasses</summary>
 
 - **Version**: v0.12.3
@@ -3457,7 +3490,7 @@ revision matches.
 <details>
 <summary><strong>radar</strong> — Cluster dashboard with topology and traffic maps</summary>
 
-- **Version**: v1.22.0
+- **Version**: v1.22.1
 - **Homepage**: https://github.com/skyhook-io/radar
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#radar`
@@ -4277,6 +4310,17 @@ revision matches.
 - **Run**: `nix run github:n-at-han-k/krew.nix#tns-csi`
 - **Install**: `nix profile install github:n-at-han-k/krew.nix#tns-csi`, then `kubectl tns-csi`
 - **Binary**: `kubectl-tns_csi`
+
+</details>
+<details>
+<summary><strong>topo</strong> — Show app topology and compare two clusters</summary>
+
+- **Version**: v0.3.1
+- **Homepage**: https://github.com/bmscomp/topo
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#topo`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#topo`, then `kubectl topo`
+- **Binary**: `kubectl-topo`
 
 </details>
 <details>
