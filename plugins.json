@@ -7897,8 +7897,8 @@
             "to": "."
           }
         ],
-        "sha256": "ebd3fe15004441e48d078dc7a8809fc7338c2fcc069dcf60f13d86e6e1206672",
-        "url": "https://github.com/karmada-io/karmada/releases/download/v1.19.1/kubectl-karmada-darwin-arm64.tgz"
+        "sha256": "5d5496fa93f07e515306bccee51e3012cef197fb86889f98984e617ed2af94d3",
+        "url": "https://github.com/karmada-io/karmada/releases/download/v1.19.2/kubectl-karmada-darwin-arm64.tgz"
       },
       "aarch64-linux": {
         "bin": "kubectl-karmada",
@@ -7912,8 +7912,8 @@
             "to": "."
           }
         ],
-        "sha256": "29b8ce38a4b761998340d4759dd1f6186acf4b3c3347667bdb14815d08caafbf",
-        "url": "https://github.com/karmada-io/karmada/releases/download/v1.19.1/kubectl-karmada-linux-arm64.tgz"
+        "sha256": "198cb8d1e61489584e461c01a62c5f0e754bfec543f796f5fd5429e05c405467",
+        "url": "https://github.com/karmada-io/karmada/releases/download/v1.19.2/kubectl-karmada-linux-arm64.tgz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-karmada",
@@ -7927,8 +7927,8 @@
             "to": "."
           }
         ],
-        "sha256": "cdb5768278fde0b7b10eba5d1971bb4172e7cee0b3d825380755d1996b3304b6",
-        "url": "https://github.com/karmada-io/karmada/releases/download/v1.19.1/kubectl-karmada-darwin-amd64.tgz"
+        "sha256": "40009b5de176e4ed315bb6ea6c163034a1a0c4f57ca3207d4bc4bc5a6fb0c2b1",
+        "url": "https://github.com/karmada-io/karmada/releases/download/v1.19.2/kubectl-karmada-darwin-amd64.tgz"
       },
       "x86_64-linux": {
         "bin": "kubectl-karmada",
@@ -7942,11 +7942,11 @@
             "to": "."
           }
         ],
-        "sha256": "927f15ee06052f1cfeef5eac9f08173559a12072ac6412d0929ed9b12c7b01fc",
-        "url": "https://github.com/karmada-io/karmada/releases/download/v1.19.1/kubectl-karmada-linux-amd64.tgz"
+        "sha256": "65d88c2066124e18b58c9fe34e1f4be70e9b2d36acf1e4a25eb8dd301e6d005d",
+        "url": "https://github.com/karmada-io/karmada/releases/download/v1.19.2/kubectl-karmada-linux-amd64.tgz"
       }
     },
-    "version": "v1.19.1"
+    "version": "v1.19.2"
   },
   "kc": {
     "description": "Interactive CRUD operations to manage kubeconfig",
@@ -9157,29 +9157,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-kueue",
         "files": null,
-        "sha256": "8e105b1c8f679317d4ac644e1640f81ff70b4eb9307c36224eda9135855cd7d6",
-        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.20.8/kubectl-kueue-darwin-arm64.tar.gz"
+        "sha256": "05312cd2436b58ed43dff4431c8bf9d892b35d325f9b05c9e39be8c82603d48a",
+        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.0/kubectl-kueue-darwin-arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-kueue",
         "files": null,
-        "sha256": "a9a52e6ddde62572466ea3bf138d3476ad219d56dd24c552a85340d661b8e72f",
-        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.20.8/kubectl-kueue-linux-arm64.tar.gz"
+        "sha256": "9c6336c8e46b8d15804eb62b6fc6f5c1486fccaa7eee8c981401d9438b5fd6cd",
+        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.0/kubectl-kueue-linux-arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-kueue",
         "files": null,
-        "sha256": "58f044fdcdcf5b16a7748aa073b6c8defc0619daa3a8587eeff45afa17f22f39",
-        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.20.8/kubectl-kueue-darwin-amd64.tar.gz"
+        "sha256": "1ec75f0debfe36aaef3f1ba5abc3f49a69240b6d418cecfe282f08439b32a729",
+        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.0/kubectl-kueue-darwin-amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-kueue",
         "files": null,
-        "sha256": "6f98887718654ceb3063fbea878e67225dd751c11c8d016afbfb946b9db34926",
-        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.20.8/kubectl-kueue-linux-amd64.tar.gz"
+        "sha256": "47077f14739883b6cdb02fca5ca47f87923c2ab7889598c5760e78e22e14afc2",
+        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.0/kubectl-kueue-linux-amd64.tar.gz"
       }
     },
-    "version": "v0.20.8"
+    "version": "v0.21.0"
   },
   "kuota-calc": {
     "description": "Calculate needed quota to perform rolling updates.",
@@ -14092,29 +14092,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-relay",
         "files": null,
-        "sha256": "e4d3f743b8df981af7855a46fd74ef7ae4e9c0a80b39413dbddc23db5fdbdf43",
-        "url": "https://github.com/knight42/krelay/releases/download/v0.2.1/kubectl-relay_v0.2.1_darwin-arm64.tar.gz"
+        "sha256": "cbf2e0a814e279ce6a427d110c583228a1ed1f19e0941e35eca8c2baf393df08",
+        "url": "https://github.com/knight42/krelay/releases/download/v0.2.2/kubectl-relay_v0.2.2_darwin-arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-relay",
         "files": null,
-        "sha256": "3a18fc33380d0768656f9efefafcf8e0295a1f9774c3cdd35cd04c059f8b8623",
-        "url": "https://github.com/knight42/krelay/releases/download/v0.2.1/kubectl-relay_v0.2.1_linux-arm64.tar.gz"
+        "sha256": "a81ac0262716d4f0e5fa9e9dc3e1188da61fa0d545a25a66054e31feb3c0d785",
+        "url": "https://github.com/knight42/krelay/releases/download/v0.2.2/kubectl-relay_v0.2.2_linux-arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-relay",
         "files": null,
-        "sha256": "7fec0b3e4c9c7c2a201137fd6776c7d77fc4733e0632f40365c54e7c8684d6ea",
-        "url": "https://github.com/knight42/krelay/releases/download/v0.2.1/kubectl-relay_v0.2.1_darwin-amd64.tar.gz"
+        "sha256": "d66a26f4f51eb9523c4bb9c12a9102d1ac106b30816daa060b8e3eaa9b85779b",
+        "url": "https://github.com/knight42/krelay/releases/download/v0.2.2/kubectl-relay_v0.2.2_darwin-amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-relay",
         "files": null,
-        "sha256": "a626c87363484d77ea35d5ef9c0e7d2f064392f4346402f5707c68a6cc370224",
-        "url": "https://github.com/knight42/krelay/releases/download/v0.2.1/kubectl-relay_v0.2.1_linux-amd64.tar.gz"
+        "sha256": "f475fd71d8903eec272f00b0c1ae1c1abc6583104ddfaa9c5d66fe249e2dc11c",
+        "url": "https://github.com/knight42/krelay/releases/download/v0.2.2/kubectl-relay_v0.2.2_linux-amd64.tar.gz"
       }
     },
-    "version": "v0.2.1"
+    "version": "v0.2.2"
   },
   "reliably": {
     "description": "Surfaces reliability issues in Kubernetes",
@@ -17088,29 +17088,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-topo",
         "files": null,
-        "sha256": "7f5641660e96626ac206c05b9d819fb34ac35af6535205c3eb0e38ab2a576207",
-        "url": "https://github.com/bmscomp/topo/releases/download/v0.3.1/kubectl-topo_darwin_arm64.tar.gz"
+        "sha256": "e45a5febf9dc2d817e32f6e0acb0a9fc97ac5c7fef783582be583180cb350e1c",
+        "url": "https://github.com/bmscomp/topo/releases/download/v0.4.0/kubectl-topo_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-topo",
         "files": null,
-        "sha256": "91dab05d378077faee4c297b4082c4abfb3cee535fa4fa3d03f79cc5c0657f20",
-        "url": "https://github.com/bmscomp/topo/releases/download/v0.3.1/kubectl-topo_linux_arm64.tar.gz"
+        "sha256": "2e38b75ffa4d94fdc45fb95728bfa55bba0544cef814d30e6fac41d7321fb60d",
+        "url": "https://github.com/bmscomp/topo/releases/download/v0.4.0/kubectl-topo_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-topo",
         "files": null,
-        "sha256": "64fd92f77ef84cf9cef106843bec6ba1db7bc63817d48fa52c2d11bd97c6ab7a",
-        "url": "https://github.com/bmscomp/topo/releases/download/v0.3.1/kubectl-topo_darwin_amd64.tar.gz"
+        "sha256": "ed869cc278dfb5bc0a4f3d9b2863dbd5e3f2d918baf20fcecb558e521e652d13",
+        "url": "https://github.com/bmscomp/topo/releases/download/v0.4.0/kubectl-topo_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-topo",
         "files": null,
-        "sha256": "0a9bd7b8e8a8a0abb4235debf7c7a3ff6f150563342c1de596a85c0bc3a56fa6",
-        "url": "https://github.com/bmscomp/topo/releases/download/v0.3.1/kubectl-topo_linux_amd64.tar.gz"
+        "sha256": "ea0e5630f9f64f94f179eb7002e460192662d01407cfa0269850612192d5666e",
+        "url": "https://github.com/bmscomp/topo/releases/download/v0.4.0/kubectl-topo_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.3.1"
+    "version": "v0.4.0"
   },
   "topology": {
     "description": "Explore region topology for nodes or pods",

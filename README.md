@@ -2071,7 +2071,7 @@ revision matches.
 <details>
 <summary><strong>karmada</strong> — Manage clusters with Karmada federation.</summary>
 
-- **Version**: v1.19.1
+- **Version**: v1.19.2
 - **Homepage**: https://github.com/karmada-io/karmada
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#karmada`
@@ -2390,7 +2390,7 @@ revision matches.
 <details>
 <summary><strong>kueue</strong> — Controls Kueue queueing manager.</summary>
 
-- **Version**: v0.20.8
+- **Version**: v0.21.0
 - **Homepage**: https://kueue.sigs.k8s.io/docs/reference/kubectl-kueue/
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#kueue`
@@ -3633,7 +3633,7 @@ revision matches.
 <details>
 <summary><strong>relay</strong> — Drop-in "port-forward" replacement with UDP and hostname resolution.</summary>
 
-- **Version**: v0.2.1
+- **Version**: v0.2.2
 - **Homepage**: https://github.com/knight42/krelay
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#relay`
@@ -4315,7 +4315,7 @@ revision matches.
 <details>
 <summary><strong>topo</strong> — Show app topology and compare two clusters</summary>
 
-- **Version**: v0.3.1
+- **Version**: v0.4.0
 - **Homepage**: https://github.com/bmscomp/topo
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#topo`
