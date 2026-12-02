@@ -255,29 +255,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-agwmap",
         "files": null,
-        "sha256": "6bcca1f79651feaaa70196ce231fd376e880a4448f9969f13d82104ecaa77244",
-        "url": "https://github.com/paurosello/agwmap/releases/download/v0.5.0/agwmap_darwin_arm64.tar.gz"
+        "sha256": "a8c684dbec18a49e56d6eabf525af065299dd6c49c49920c320d4f2bda5afb6a",
+        "url": "https://github.com/paurosello/agwmap/releases/download/v0.6.0/agwmap_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-agwmap",
         "files": null,
-        "sha256": "2b19dd5282c277f88d6e568222c1876eba2aa5e3ba93d660aba604b6cf0b97fc",
-        "url": "https://github.com/paurosello/agwmap/releases/download/v0.5.0/agwmap_linux_arm64.tar.gz"
+        "sha256": "1c2d9138c76942c653ca9e21a8ac64f42501341a0dc451b3ef6f5d44936aa131",
+        "url": "https://github.com/paurosello/agwmap/releases/download/v0.6.0/agwmap_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-agwmap",
         "files": null,
-        "sha256": "9ad1e92148c8b7d61a2b360abd1c7dfba5ddc4de2eed59d76686b5de1148fe20",
-        "url": "https://github.com/paurosello/agwmap/releases/download/v0.5.0/agwmap_darwin_amd64.tar.gz"
+        "sha256": "bb4f99d0cf43e117a66ae013da26fb90370d433ef7d32e162e984d08291ae50f",
+        "url": "https://github.com/paurosello/agwmap/releases/download/v0.6.0/agwmap_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-agwmap",
         "files": null,
-        "sha256": "8dc0272b87b667d8b44fd719ffeae30de25270db5f60990e5c0159be8041d868",
-        "url": "https://github.com/paurosello/agwmap/releases/download/v0.5.0/agwmap_linux_amd64.tar.gz"
+        "sha256": "304172cfd601e7bfe9dfe782f2f522beb584df9a51963dc63bb1891a13e7fd93",
+        "url": "https://github.com/paurosello/agwmap/releases/download/v0.6.0/agwmap_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.5.0"
+    "version": "v0.6.0"
   },
   "ai": {
     "description": "AI-powered Kubernetes assistant",
@@ -7406,29 +7406,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-inspect",
         "files": null,
-        "sha256": "e4e10074469678d2b75061b70b88f325e5d226a86dd4cc8157772fc0b4805a8c",
-        "url": "https://github.com/irenedo/kubectl-inspect/releases/download/v1.2.0/kubectl-inspect_v1.2.0_darwin_arm64.tar.gz"
+        "sha256": "ac3fe40a4fdbdffafee8eb36683c44b50ddb7b3b81b2366eb623f01e0d416b2b",
+        "url": "https://github.com/irenedo/kubectl-inspect/releases/download/v1.3.0/kubectl-inspect_v1.3.0_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-inspect",
         "files": null,
-        "sha256": "4ffeffa72f62ebf8795550b13b8b686c75b4bfe9d54d6d358cf1ba358e440279",
-        "url": "https://github.com/irenedo/kubectl-inspect/releases/download/v1.2.0/kubectl-inspect_v1.2.0_linux_arm64.tar.gz"
+        "sha256": "4eb0e6bce212dca3a34bf035b46ee73eb009df0dddcb26fb54ad6be3fd88bb5e",
+        "url": "https://github.com/irenedo/kubectl-inspect/releases/download/v1.3.0/kubectl-inspect_v1.3.0_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-inspect",
         "files": null,
-        "sha256": "2d309cf7d083cb0018907f15bdff1bef462dea154ec9ff9a0303b62c2566e54f",
-        "url": "https://github.com/irenedo/kubectl-inspect/releases/download/v1.2.0/kubectl-inspect_v1.2.0_darwin_amd64.tar.gz"
+        "sha256": "8ffdc213363784d418078363660dc5cd26eaaf9b7f1026c9287316bc6d5ffdc9",
+        "url": "https://github.com/irenedo/kubectl-inspect/releases/download/v1.3.0/kubectl-inspect_v1.3.0_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-inspect",
         "files": null,
-        "sha256": "b2a5e6606a90246fb66b12d311b7b4f734c727c66e808a35ca698c824ef9bb14",
-        "url": "https://github.com/irenedo/kubectl-inspect/releases/download/v1.2.0/kubectl-inspect_v1.2.0_linux_amd64.tar.gz"
+        "sha256": "926ff1d8f6cee153cfd8f9769455f429833ccc4b622b3559ebaf7d94ea1fb13e",
+        "url": "https://github.com/irenedo/kubectl-inspect/releases/download/v1.3.0/kubectl-inspect_v1.3.0_linux_amd64.tar.gz"
       }
     },
-    "version": "v1.2.0"
+    "version": "v1.3.0"
   },
   "ip-check": {
     "description": "Check IP utilization in EKS clusters with VPC CNI",

@@ -135,7 +135,7 @@ revision matches.
 <details>
 <summary><strong>agwmap</strong> — Map the gateway configuration as an HTML page</summary>
 
-- **Version**: v0.5.0
+- **Version**: v0.6.0
 - **Homepage**: https://github.com/paurosello/agwmap
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#agwmap`
@@ -1917,7 +1917,7 @@ revision matches.
 <details>
 <summary><strong>inspect</strong> — Browse Kubernetes resources interactively with a TUI tree browser</summary>
 
-- **Version**: v1.2.0
+- **Version**: v1.3.0
 - **Homepage**: https://github.com/irenedo/kubectl-inspect
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#inspect`
