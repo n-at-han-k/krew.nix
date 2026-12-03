@@ -1433,7 +1433,7 @@ revision matches.
 <details>
 <summary><strong>example</strong> — Prints out example manifest YAMLs</summary>
 
-- **Version**: v1.3.0
+- **Version**: v1.4.0
 - **Homepage**: https://github.com/talos-labs/kubectl-example
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#example`
@@ -1741,7 +1741,7 @@ revision matches.
 <details>
 <summary><strong>gs</strong> — Handle custom resources with Giant Swarm</summary>
 
-- **Version**: v8.0.0
+- **Version**: v8.0.1
 - **Homepage**: https://github.com/giantswarm/kubectl-gs
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#gs`
@@ -2247,7 +2247,7 @@ revision matches.
 <details>
 <summary><strong>kopiur</strong> — Operate the kopiur backup operator</summary>
 
-- **Version**: v0.11.2
+- **Version**: v0.11.3
 - **Homepage**: https://kopiur.home-operations.com/cli/
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#kopiur`
@@ -3325,7 +3325,7 @@ revision matches.
 <details>
 <summary><strong>preflight</strong> — Executes application preflight tests in a cluster</summary>
 
-- **Version**: v0.134.4
+- **Version**: v0.134.5
 - **Homepage**: https://github.com/replicatedhq/troubleshoot
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#preflight`
@@ -3424,7 +3424,7 @@ revision matches.
 <details>
 <summary><strong>pv-migrate</strong> — Migrate data across persistent volumes</summary>
 
-- **Version**: v3.8.0
+- **Version**: v3.8.1
 - **Homepage**: https://github.com/utkuozdemir/pv-migrate
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#pv-migrate`
@@ -3490,7 +3490,7 @@ revision matches.
 <details>
 <summary><strong>radar</strong> — Cluster dashboard with topology and traffic maps</summary>
 
-- **Version**: v1.22.1
+- **Version**: v1.22.2
 - **Homepage**: https://github.com/skyhook-io/radar
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#radar`
@@ -4216,7 +4216,7 @@ revision matches.
 <details>
 <summary><strong>support-bundle</strong> — Creates support bundles for off-cluster analysis</summary>
 
-- **Version**: v0.134.4
+- **Version**: v0.134.5
 - **Homepage**: https://github.com/replicatedhq/troubleshoot
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#support-bundle`

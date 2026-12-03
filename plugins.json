@@ -5641,8 +5641,8 @@
             "to": "."
           }
         ],
-        "sha256": "f649b6de33c2b982dc08ed94e74838270d276b66d825beeb2d68d78301ec2bb1",
-        "url": "https://github.com/talos-labs/kubectl-example/releases/download/v1.3.0/kubectl-example_Darwin_arm64.tar.gz"
+        "sha256": "0fd412a3f641cbfd5c6c429d1a89f7e8fdd61b09d94faacbffdce7f1dd5eeafa",
+        "url": "https://github.com/talos-labs/kubectl-example/releases/download/v1.4.0/kubectl-example_Darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "./kubectl-example",
@@ -5656,8 +5656,8 @@
             "to": "."
           }
         ],
-        "sha256": "73486a0a59c554acaa648e6a3fdf29448737d8c9fc09f9164c06218448d0fbae",
-        "url": "https://github.com/talos-labs/kubectl-example/releases/download/v1.3.0/kubectl-example_Linux_arm64.tar.gz"
+        "sha256": "4a8afb78579e33bcacd12dc1c0a6445ee57dc55f6b8af47ac0c79fc96cfed08e",
+        "url": "https://github.com/talos-labs/kubectl-example/releases/download/v1.4.0/kubectl-example_Linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "./kubectl-example",
@@ -5671,8 +5671,8 @@
             "to": "."
           }
         ],
-        "sha256": "a3a785a85affe49c322a4ad20796c26b6cbfbeef406da819969314d17c2cea76",
-        "url": "https://github.com/talos-labs/kubectl-example/releases/download/v1.3.0/kubectl-example_Darwin_x86_64.tar.gz"
+        "sha256": "b562f8ea4987eefd59fd82783d6b40178e28f416ddfe3ab61037c873653e9a5a",
+        "url": "https://github.com/talos-labs/kubectl-example/releases/download/v1.4.0/kubectl-example_Darwin_x86_64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "./kubectl-example",
@@ -5686,11 +5686,11 @@
             "to": "."
           }
         ],
-        "sha256": "4712d3c5dbfb1c31d52034f3efe9d3dd4043cef6dc8b6893ed621cecc343192f",
-        "url": "https://github.com/talos-labs/kubectl-example/releases/download/v1.3.0/kubectl-example_Linux_x86_64.tar.gz"
+        "sha256": "bd8400a3084f4386bb7417eedea612d6956f1051270e4afaac03ce6ccf45707c",
+        "url": "https://github.com/talos-labs/kubectl-example/releases/download/v1.4.0/kubectl-example_Linux_x86_64.tar.gz"
       }
     },
-    "version": "v1.3.0"
+    "version": "v1.4.0"
   },
   "exec-as": {
     "description": "Like kubectl exec, but offers a `user` flag to exec as root or any other user.",
@@ -6813,29 +6813,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-gs",
         "files": null,
-        "sha256": "ee894590a83554b48674ce10b322b5c766c5b1cf27cdef99d7196e0c08b6f31e",
-        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.0/kubectl-gs-v8.0.0-darwin-arm64.tar.gz"
+        "sha256": "ba030129e885bcfdc340d175b78b9a7905f276b62f3e16f8e792a74eb5cc4307",
+        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.1/kubectl-gs-v8.0.1-darwin-arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-gs",
         "files": null,
-        "sha256": "a03fe1b78f975289d4f8502d65800cb19e514214df35a014b614afd1c17f64fd",
-        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.0/kubectl-gs-v8.0.0-linux-arm64.tar.gz"
+        "sha256": "4862a63f834c29eed3c8977589f19e9bc05079f085a90bb9e2559280ae682d03",
+        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.1/kubectl-gs-v8.0.1-linux-arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-gs",
         "files": null,
-        "sha256": "56bcc0c7991b813d8ae81a6da1446eb15a9ec08cc96fe88bc9bbe7c6f56fb5aa",
-        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.0/kubectl-gs-v8.0.0-darwin-amd64.tar.gz"
+        "sha256": "cfb97b53a3e4d1b7ce0d728e7504c9560d0723964f34f5e08d5f303d30142425",
+        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.1/kubectl-gs-v8.0.1-darwin-amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-gs",
         "files": null,
-        "sha256": "a64053ca56cad2022d72d86d43f80873ee20b00417bae14e037233935397edf7",
-        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.0/kubectl-gs-v8.0.0-linux-amd64.tar.gz"
+        "sha256": "5f2b314d19575be3d332c9c8cca4ec3b44041e35d7bc859c4f7bc658bf490783",
+        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.1/kubectl-gs-v8.0.1-linux-amd64.tar.gz"
       }
     },
-    "version": "v8.0.0"
+    "version": "v8.0.1"
   },
   "health": {
     "description": "Determine the health of Kubernetes resources",
@@ -8525,8 +8525,8 @@
             "to": "."
           }
         ],
-        "sha256": "212b3112fcdecf517ff9a60039c4d2fdf6a3454338241e02a8105203cb29d9d8",
-        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.2/kubectl-kopiur_0.11.2_darwin_arm64.tar.gz"
+        "sha256": "c12daac46c9fd0e2ad17aad49f7fc498cdb4e957ee13b2572559ccb0e3ddfd0a",
+        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.3/kubectl-kopiur_0.11.3_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kopiur",
@@ -8540,8 +8540,8 @@
             "to": "."
           }
         ],
-        "sha256": "77b1c4de61d69806fb31dee1cd0f3022da24294146200947e7b47c3e31d45a39",
-        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.2/kubectl-kopiur_0.11.2_linux_arm64.tar.gz"
+        "sha256": "2ab83a93673e2e0a48d238a0c93f11d1579d079ff4431d7d1dc3255aec812b20",
+        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.3/kubectl-kopiur_0.11.3_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kopiur",
@@ -8555,8 +8555,8 @@
             "to": "."
           }
         ],
-        "sha256": "300efdf6d809a4c684c20bd95511d53cabb9ad83a0a1e600f3e81d787cbbc062",
-        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.2/kubectl-kopiur_0.11.2_darwin_amd64.tar.gz"
+        "sha256": "eac9f6000049fb5df5521f46de326cfd26c2b669b3a2995a455b707943fe8727",
+        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.3/kubectl-kopiur_0.11.3_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kopiur",
@@ -8570,11 +8570,11 @@
             "to": "."
           }
         ],
-        "sha256": "785aa809b51913c84b252b5d82bd8cdec58bd7af3c47c5946f62b24421f1d5b0",
-        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.2/kubectl-kopiur_0.11.2_linux_amd64.tar.gz"
+        "sha256": "e6aa59872846c76c53ec64a120e062b779212991cafadca003f131eca08b8475",
+        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.3/kubectl-kopiur_0.11.3_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.11.2"
+    "version": "v0.11.3"
   },
   "kor": {
     "description": "Kor is a tool to discover unused K8s resources.",
@@ -13023,8 +13023,8 @@
             "to": "."
           }
         ],
-        "sha256": "4f7c2201ef649cc36ea5f7c3ed7ec2a1ade7e89665751a1c9f58ffd1ad83530e",
-        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.4/preflight_darwin_all.tar.gz"
+        "sha256": "1fdb1de7fdb51710a42196125cb810ae29e7d116a6904cf0a4b9f3feae0d368f",
+        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/preflight_darwin_all.tar.gz"
       },
       "aarch64-linux": {
         "bin": "preflight",
@@ -13038,8 +13038,8 @@
             "to": "."
           }
         ],
-        "sha256": "1bfe5585b290350cbb8c681a931c40554a6253827a78b6a34284ac65e72f7595",
-        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.4/preflight_linux_arm64.tar.gz"
+        "sha256": "8bc7c3c66b7548c0bbec9bc4cd0a8d2e2b76917cc391dfd64644b27c2c923e36",
+        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/preflight_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "preflight",
@@ -13053,8 +13053,8 @@
             "to": "."
           }
         ],
-        "sha256": "4f7c2201ef649cc36ea5f7c3ed7ec2a1ade7e89665751a1c9f58ffd1ad83530e",
-        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.4/preflight_darwin_all.tar.gz"
+        "sha256": "1fdb1de7fdb51710a42196125cb810ae29e7d116a6904cf0a4b9f3feae0d368f",
+        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/preflight_darwin_all.tar.gz"
       },
       "x86_64-linux": {
         "bin": "preflight",
@@ -13068,11 +13068,11 @@
             "to": "."
           }
         ],
-        "sha256": "53633128c3e7a5ccf0dd9dbb1de7b73915a502a48d4f6b662c02eab8c98d31b8",
-        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.4/preflight_linux_amd64.tar.gz"
+        "sha256": "e89364aa682dbf0823c4c069a60dfe99c333c52661694534167a823208529449",
+        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/preflight_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.134.4"
+    "version": "v0.134.5"
   },
   "preq": {
     "description": "Use common reliability enumerations (CREs) to detect problems",
@@ -13422,29 +13422,29 @@
       "aarch64-darwin": {
         "bin": "pv-migrate",
         "files": null,
-        "sha256": "d17221ae91696f37928e31e21b951d52feb621eadda8655377aad942ff2b883b",
-        "url": "https://github.com/utkuozdemir/pv-migrate/releases/download/v3.8.0/pv-migrate_v3.8.0_darwin_arm64.tar.gz"
+        "sha256": "9abad7e7b1b823d967b141faa1f551e26d28aa64276f78bcff7105fede10ffed",
+        "url": "https://github.com/utkuozdemir/pv-migrate/releases/download/v3.8.1/pv-migrate_v3.8.1_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "pv-migrate",
         "files": null,
-        "sha256": "6163e57c0035d80e652bd3552ff621cbbb7f0ddd62715346714d561cbe2e4d6f",
-        "url": "https://github.com/utkuozdemir/pv-migrate/releases/download/v3.8.0/pv-migrate_v3.8.0_linux_arm64.tar.gz"
+        "sha256": "dc2d51e3d2c337709b70c7d99d65b55c8f133366b8e872fc991002a66edbba48",
+        "url": "https://github.com/utkuozdemir/pv-migrate/releases/download/v3.8.1/pv-migrate_v3.8.1_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "pv-migrate",
         "files": null,
-        "sha256": "cb15173fda41719d953b5ca8a6a9336e074de2127bfe5ab96c00dedae8fa9921",
-        "url": "https://github.com/utkuozdemir/pv-migrate/releases/download/v3.8.0/pv-migrate_v3.8.0_darwin_x86_64.tar.gz"
+        "sha256": "92333cfa7e65a1c02225af0af530c6f2c8cd2780af269c69468b47a7af5cca69",
+        "url": "https://github.com/utkuozdemir/pv-migrate/releases/download/v3.8.1/pv-migrate_v3.8.1_darwin_x86_64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "pv-migrate",
         "files": null,
-        "sha256": "8bb14641fc4d7e0b0d6f555d106a3c639ba05ed7f0df95502a879f225a9f364b",
-        "url": "https://github.com/utkuozdemir/pv-migrate/releases/download/v3.8.0/pv-migrate_v3.8.0_linux_x86_64.tar.gz"
+        "sha256": "d7330284aa71795b7dcb1c5d561a441a4d1898147b2fc9ae970bda284366c395",
+        "url": "https://github.com/utkuozdemir/pv-migrate/releases/download/v3.8.1/pv-migrate_v3.8.1_linux_x86_64.tar.gz"
       }
     },
-    "version": "v3.8.0"
+    "version": "v3.8.1"
   },
   "pv-mounter": {
     "description": "Mount PVC locally using SSHFS or NFS",
@@ -13659,8 +13659,8 @@
             "to": "."
           }
         ],
-        "sha256": "15f11d8554958c4a34aed6f6ce7ca8441d0c2ed110a06a20af718515db048cde",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.1/radar_v1.22.1_darwin_arm64.tar.gz"
+        "sha256": "ec793de3b09802901ad5ba34b62319b07ed0ad9c858d2bc954d44308de39ff09",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.2/radar_v1.22.2_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-radar",
@@ -13674,8 +13674,8 @@
             "to": "."
           }
         ],
-        "sha256": "a9f3c1a072386a1eb055e5e1ab0b32e476d80c096c17f8e1a8017a8ccd4df2fd",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.1/radar_v1.22.1_linux_arm64.tar.gz"
+        "sha256": "f790033c4c8837ca7e6576014eb261717e2f2c41a6e66b779c2a3e5a6b728cca",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.2/radar_v1.22.2_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-radar",
@@ -13689,8 +13689,8 @@
             "to": "."
           }
         ],
-        "sha256": "dd27365f8079f1e162fc077e445b1b9bcfe6edb0fbd0a7a368bb36ffe6dbc86c",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.1/radar_v1.22.1_darwin_amd64.tar.gz"
+        "sha256": "8c59b4450fd70e5bc581349a7e5777694b4ed2aa97df61ea3a7062598a87c0a1",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.2/radar_v1.22.2_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-radar",
@@ -13704,11 +13704,11 @@
             "to": "."
           }
         ],
-        "sha256": "6147479f11fa69f13e68294a47f3dd6913b6117120aee940051d10591ea163ad",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.1/radar_v1.22.1_linux_amd64.tar.gz"
+        "sha256": "a9a09257e1500b207212439a5221d33a4aac66c8bc36a593bee1507b77ec320c",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.2/radar_v1.22.2_linux_amd64.tar.gz"
       }
     },
-    "version": "v1.22.1"
+    "version": "v1.22.2"
   },
   "ray": {
     "description": "Ray kubectl plugin",
@@ -16680,8 +16680,8 @@
             "to": "."
           }
         ],
-        "sha256": "45347ca8378c469200a49b1271a182b5a86ffe0660cc2fbf40a16a0d3c0ef917",
-        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.4/support-bundle_darwin_all.tar.gz"
+        "sha256": "4b8ea755df3f53b94910ac143d9e7bd88b64da5e80d7754ad27bd696e8ca0fab",
+        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/support-bundle_darwin_all.tar.gz"
       },
       "aarch64-linux": {
         "bin": "support-bundle",
@@ -16695,8 +16695,8 @@
             "to": "."
           }
         ],
-        "sha256": "50ec9a581ca71374d59801ba08657d063ab98a5d3c73f510a06dd5c7ece5a221",
-        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.4/support-bundle_linux_arm64.tar.gz"
+        "sha256": "3897ed4ee4daf32c52e7081856b28c06c3a34403d77cb5f321f45bf3e990799f",
+        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/support-bundle_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "support-bundle",
@@ -16710,8 +16710,8 @@
             "to": "."
           }
         ],
-        "sha256": "45347ca8378c469200a49b1271a182b5a86ffe0660cc2fbf40a16a0d3c0ef917",
-        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.4/support-bundle_darwin_all.tar.gz"
+        "sha256": "4b8ea755df3f53b94910ac143d9e7bd88b64da5e80d7754ad27bd696e8ca0fab",
+        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/support-bundle_darwin_all.tar.gz"
       },
       "x86_64-linux": {
         "bin": "support-bundle",
@@ -16725,11 +16725,11 @@
             "to": "."
           }
         ],
-        "sha256": "120ffd7d641f608202a134d788b693c16edeec1fd09ff0882a85a1c21e8cf5e1",
-        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.4/support-bundle_linux_amd64.tar.gz"
+        "sha256": "bb0d85898d621e8d2d7ecf1ebf49561c4a6258d1d964bc29acb7002a72c14190",
+        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/support-bundle_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.134.4"
+    "version": "v0.134.5"
   },
   "survive-zone": {
     "description": "Show which workloads die when a zone is lost",
