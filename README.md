@@ -64,7 +64,7 @@ revision matches.
 
 <!-- BEGIN GENERATED PLUGIN LIST -->
 
-435 plugins.
+437 plugins.
 
 <details>
 <summary><strong>access-matrix</strong> — Show an RBAC access matrix for server resources</summary>
@@ -397,6 +397,17 @@ revision matches.
 
 </details>
 <details>
+<summary><strong>belay</strong> — Hold an AI agent's cluster writes for your yes</summary>
+
+- **Version**: v0.3.0
+- **Homepage**: https://github.com/andronaft/kube-belay
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#belay`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#belay`, then `kubectl belay`
+- **Binary**: `kubectl-belay`
+
+</details>
+<details>
 <summary><strong>blame</strong> — Show who edited resource fields.</summary>
 
 - **Version**: v0.1.1
@@ -460,6 +471,17 @@ revision matches.
 - **Run**: `nix run github:n-at-han-k/krew.nix#cache`
 - **Install**: `nix profile install github:n-at-han-k/krew.nix#cache`, then `kubectl cache`
 - **Binary**: `kubectl-cache`
+
+</details>
+<details>
+<summary><strong>can-i-lose-data</strong> — Find PVCs a credential can destroy beyond recovery</summary>
+
+- **Version**: v0.5.1
+- **Homepage**: https://github.com/mochiwright/can-i-lose-data
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#can-i-lose-data`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#can-i-lose-data`, then `kubectl can-i-lose-data`
+- **Binary**: `kubectl-can_i_lose_data`
 
 </details>
 <details>
@@ -564,7 +586,7 @@ revision matches.
 <details>
 <summary><strong>cisco-vk</strong> — Run read-only IOS-XE commands through CVK</summary>
 
-- **Version**: v2026.11.1
+- **Version**: v2026.12.0
 - **Homepage**: https://github.com/cisco-open/cisco-virtual-kubelet
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#cisco-vk`
@@ -1741,7 +1763,7 @@ revision matches.
 <details>
 <summary><strong>gs</strong> — Handle custom resources with Giant Swarm</summary>
 
-- **Version**: v8.0.1
+- **Version**: v8.0.3
 - **Homepage**: https://github.com/giantswarm/kubectl-gs
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#gs`
@@ -3281,7 +3303,7 @@ revision matches.
 <details>
 <summary><strong>podtrace</strong> — eBPF diagnostics for Kubernetes pods</summary>
 
-- **Version**: v0.15.6
+- **Version**: v0.15.7
 - **Homepage**: https://github.com/gma1k/podtrace
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#podtrace`
@@ -3490,7 +3512,7 @@ revision matches.
 <details>
 <summary><strong>radar</strong> — Cluster dashboard with topology and traffic maps</summary>
 
-- **Version**: v1.22.2
+- **Version**: v1.23.0
 - **Homepage**: https://github.com/skyhook-io/radar
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#radar`
