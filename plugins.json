@@ -1588,29 +1588,29 @@
       "aarch64-darwin": {
         "bin": "can-i-lose-data",
         "files": null,
-        "sha256": "35055f0b90f53c31a59d8f1753fa57f4777d1542c3dfcf8f5ee7c9825fd85b71",
-        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.5.1/can-i-lose-data_v0.5.1_darwin_arm64.tar.gz"
+        "sha256": "bb684bcf696663deb739e159f587d813124794a6f98a8e42981d7be1feab9d7f",
+        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.6.0/can-i-lose-data_v0.6.0_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "can-i-lose-data",
         "files": null,
-        "sha256": "459c735b4874a44bcd70ff5ff4415bad7eb0d2a124e16c51c13ff5de93fdf906",
-        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.5.1/can-i-lose-data_v0.5.1_linux_arm64.tar.gz"
+        "sha256": "a145cebd4ab0af99a62e3fe37b1cd2eaf5b54316d44783742e0de75987ff328f",
+        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.6.0/can-i-lose-data_v0.6.0_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "can-i-lose-data",
         "files": null,
-        "sha256": "0658fb01eeaff4a201538650f86af2e569e9f039808eb903515e6493bee0e7a5",
-        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.5.1/can-i-lose-data_v0.5.1_darwin_amd64.tar.gz"
+        "sha256": "8b2f7495e3fe24e603832ea929d44a2ae0c94708d23a9e842b2700e6addcc67b",
+        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.6.0/can-i-lose-data_v0.6.0_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "can-i-lose-data",
         "files": null,
-        "sha256": "84985490f5d3eba2ade8e5658cc9ff2261c52e67dabddec72a4ee7f0a0c824f9",
-        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.5.1/can-i-lose-data_v0.5.1_linux_amd64.tar.gz"
+        "sha256": "08402002a32d822a04bc3eaa3b01dd71d144250e781347389c2d82112261fb47",
+        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.6.0/can-i-lose-data_v0.6.0_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.5.1"
+    "version": "v0.6.0"
   },
   "can-schedule": {
     "description": "Check whether workloads fit on a cluster",
@@ -6875,29 +6875,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-gs",
         "files": null,
-        "sha256": "a0318c27d7231bdf9a77b122b41f0092aafeba17f110deaa615885d889519361",
-        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.3/kubectl-gs-v8.0.3-darwin-arm64.tar.gz"
+        "sha256": "8b1688cd980c8d6433adcdf83db278379c57848aaa5ea5c2a5136600af1ac1e2",
+        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.4/kubectl-gs-v8.0.4-darwin-arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-gs",
         "files": null,
-        "sha256": "fa0cbb7b513f004e219abfb7fbb2214c4117e5bf5e1afd8c68cb29252721b25f",
-        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.3/kubectl-gs-v8.0.3-linux-arm64.tar.gz"
+        "sha256": "d3ca2efe293308e1b459c20cfda05b95594eef58805f04e7409351480ce325d1",
+        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.4/kubectl-gs-v8.0.4-linux-arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-gs",
         "files": null,
-        "sha256": "518a47475389a4d1a4c76b2ff98a2e0aed0ee30783c2cb13e9a7d860523ae004",
-        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.3/kubectl-gs-v8.0.3-darwin-amd64.tar.gz"
+        "sha256": "704720e03b95bcc0a1cbe05436ef7dcfc31f8cddadde6f00a8fcdc1f2d59bce3",
+        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.4/kubectl-gs-v8.0.4-darwin-amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-gs",
         "files": null,
-        "sha256": "2300d38a28e7cb9e01c7ba82e43fbe82b6ab6b8338c6bc25a2a21852517e5013",
-        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.3/kubectl-gs-v8.0.3-linux-amd64.tar.gz"
+        "sha256": "8f2b9115c68d651ad2699cb55f761bf339f0b884b70ee59c346a48fd4a809ebf",
+        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.4/kubectl-gs-v8.0.4-linux-amd64.tar.gz"
       }
     },
-    "version": "v8.0.3"
+    "version": "v8.0.4"
   },
   "health": {
     "description": "Determine the health of Kubernetes resources",
@@ -9101,8 +9101,8 @@
             "to": "."
           }
         ],
-        "sha256": "9c5b0e8cb58df5a5d4a5268f95dfc943fd73a4be6187638dfbfd8e79c1616ede",
-        "url": "https://github.com/0hardik1/kubesplaining/releases/download/v1.4.0/kubesplaining_1.4.0_Darwin_arm64.tar.gz"
+        "sha256": "c92d1b0f24528efa90bc550b0391f31529fb4ad376c647e7d8cf7aa487ab792a",
+        "url": "https://github.com/0hardik1/kubesplaining/releases/download/v1.6.0/kubesplaining_1.6.0_Darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubesplaining",
@@ -9116,8 +9116,8 @@
             "to": "."
           }
         ],
-        "sha256": "70cba89dc711264b0c30ce6505af37679580a9889acff20fd05cb0d628fb195c",
-        "url": "https://github.com/0hardik1/kubesplaining/releases/download/v1.4.0/kubesplaining_1.4.0_Linux_arm64.tar.gz"
+        "sha256": "ac24bcb61810020c1eca41c0be50011516e55c8ea3cece8061b8ced992ea1ea6",
+        "url": "https://github.com/0hardik1/kubesplaining/releases/download/v1.6.0/kubesplaining_1.6.0_Linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubesplaining",
@@ -9131,8 +9131,8 @@
             "to": "."
           }
         ],
-        "sha256": "f1319c560ffb5a4b3c6e00c92d482649017cf02dd8a44923f5404175a8b15b25",
-        "url": "https://github.com/0hardik1/kubesplaining/releases/download/v1.4.0/kubesplaining_1.4.0_Darwin_x86_64.tar.gz"
+        "sha256": "a1d5b815abe7a12ef1e12b73ab9dbe84e7059f1680394c11a3cb51daf8f8b0a4",
+        "url": "https://github.com/0hardik1/kubesplaining/releases/download/v1.6.0/kubesplaining_1.6.0_Darwin_x86_64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubesplaining",
@@ -9146,11 +9146,11 @@
             "to": "."
           }
         ],
-        "sha256": "975eff19ab0483d8166bfd922ecc865df1c2aa3df25886bfd5f328e82416a132",
-        "url": "https://github.com/0hardik1/kubesplaining/releases/download/v1.4.0/kubesplaining_1.4.0_Linux_x86_64.tar.gz"
+        "sha256": "8edb62b0efdcc5dcfe5a5acee296cb0b6c09d9c5d878e726ae36c4371c071238",
+        "url": "https://github.com/0hardik1/kubesplaining/releases/download/v1.6.0/kubesplaining_1.6.0_Linux_x86_64.tar.gz"
       }
     },
-    "version": "v1.4.0"
+    "version": "v1.6.0"
   },
   "kubetail": {
     "description": "Logging tool for Kubernetes with real-time web dashboard",
@@ -13721,8 +13721,8 @@
             "to": "."
           }
         ],
-        "sha256": "25c449774aa97db25b649b9d6b9437ccc7b801d3a77c163ee030b97201220a9f",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.23.0/radar_v1.23.0_darwin_arm64.tar.gz"
+        "sha256": "9b7bb4970a7ee054f84a92719adc8e38302fd42032f333beba5539afbb204421",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.23.1/radar_v1.23.1_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-radar",
@@ -13736,8 +13736,8 @@
             "to": "."
           }
         ],
-        "sha256": "e8d6248510d7cd4b852005a6b51d5046fc06b071a041c213fed120cec1b16a91",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.23.0/radar_v1.23.0_linux_arm64.tar.gz"
+        "sha256": "f923346fe9896bad17947641a0e3e699e377684246293fdcee4929d79c44ffc0",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.23.1/radar_v1.23.1_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-radar",
@@ -13751,8 +13751,8 @@
             "to": "."
           }
         ],
-        "sha256": "5e5607e54e683166dad290d6f19b497cfaf213fbaa865a8db42b922faa9a188d",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.23.0/radar_v1.23.0_darwin_amd64.tar.gz"
+        "sha256": "edd99cf82a59ea73120ac53aa6e15ab71df8aafc6e116767b0aacd3dde6b4be9",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.23.1/radar_v1.23.1_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-radar",
@@ -13766,11 +13766,11 @@
             "to": "."
           }
         ],
-        "sha256": "846d10e55a59595d755ca15b3a4c243ffaf27bf8e3d43a136abfa27fa7833793",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.23.0/radar_v1.23.0_linux_amd64.tar.gz"
+        "sha256": "5b5b37d4c93ce50f33e767fe67dcd0217300c21ee2717fb91caf93eb15fa21d1",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.23.1/radar_v1.23.1_linux_amd64.tar.gz"
       }
     },
-    "version": "v1.23.0"
+    "version": "v1.23.1"
   },
   "ray": {
     "description": "Ray kubectl plugin",
