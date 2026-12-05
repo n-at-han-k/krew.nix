@@ -476,7 +476,7 @@ revision matches.
 <details>
 <summary><strong>can-i-lose-data</strong> — Find PVCs a credential can destroy beyond recovery</summary>
 
-- **Version**: v0.5.1
+- **Version**: v0.6.0
 - **Homepage**: https://github.com/mochiwright/can-i-lose-data
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#can-i-lose-data`
@@ -1763,7 +1763,7 @@ revision matches.
 <details>
 <summary><strong>gs</strong> — Handle custom resources with Giant Swarm</summary>
 
-- **Version**: v8.0.3
+- **Version**: v8.0.4
 - **Homepage**: https://github.com/giantswarm/kubectl-gs
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#gs`
@@ -2379,7 +2379,7 @@ revision matches.
 <details>
 <summary><strong>kubesplaining</strong> — Scan for security risks and RBAC escalation paths</summary>
 
-- **Version**: v1.4.0
+- **Version**: v1.6.0
 - **Homepage**: https://github.com/0hardik1/kubesplaining
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#kubesplaining`
@@ -3512,7 +3512,7 @@ revision matches.
 <details>
 <summary><strong>radar</strong> — Cluster dashboard with topology and traffic maps</summary>
 
-- **Version**: v1.23.0
+- **Version**: v1.23.1
 - **Homepage**: https://github.com/skyhook-io/radar
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#radar`
