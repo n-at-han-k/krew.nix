@@ -1763,7 +1763,7 @@ revision matches.
 <details>
 <summary><strong>gs</strong> — Handle custom resources with Giant Swarm</summary>
 
-- **Version**: v8.0.4
+- **Version**: v8.0.5
 - **Homepage**: https://github.com/giantswarm/kubectl-gs
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#gs`
@@ -2269,7 +2269,7 @@ revision matches.
 <details>
 <summary><strong>kopiur</strong> — Operate the kopiur backup operator</summary>
 
-- **Version**: v0.11.3
+- **Version**: v0.11.4
 - **Homepage**: https://kopiur.home-operations.com/cli/
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#kopiur`
@@ -2390,7 +2390,7 @@ revision matches.
 <details>
 <summary><strong>kubetail</strong> — Logging tool for Kubernetes with real-time web dashboard</summary>
 
-- **Version**: v0.18.1
+- **Version**: v0.18.3
 - **Homepage**: https://github.com/kubetail-org/kubetail
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#kubetail`
@@ -2753,7 +2753,7 @@ revision matches.
 <details>
 <summary><strong>mtv</strong> — Migrate VMs to KubeVirt using Forklift</summary>
 
-- **Version**: v0.3.36
+- **Version**: v0.3.37
 - **Homepage**: https://github.com/yaacov/kubectl-mtv
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#mtv`
@@ -4436,7 +4436,7 @@ revision matches.
 <details>
 <summary><strong>tunnel</strong> — Reverse tunneling between cluster and your machine</summary>
 
-- **Version**: v2.5.0
+- **Version**: v2.6.0
 - **Homepage**: https://github.com/omrikiei/ktunnel
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#tunnel`
