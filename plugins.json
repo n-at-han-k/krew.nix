@@ -6875,29 +6875,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-gs",
         "files": null,
-        "sha256": "8b1688cd980c8d6433adcdf83db278379c57848aaa5ea5c2a5136600af1ac1e2",
-        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.4/kubectl-gs-v8.0.4-darwin-arm64.tar.gz"
+        "sha256": "30c0037f1ee4eb8f392a8515cb4178879e4e239e8e641caf8e0b0af1d568f078",
+        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.5/kubectl-gs-v8.0.5-darwin-arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-gs",
         "files": null,
-        "sha256": "d3ca2efe293308e1b459c20cfda05b95594eef58805f04e7409351480ce325d1",
-        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.4/kubectl-gs-v8.0.4-linux-arm64.tar.gz"
+        "sha256": "2055a024ecc9d165e35b69b010a52bd69c6ac162fa4008693b584e4f93f6a41b",
+        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.5/kubectl-gs-v8.0.5-linux-arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-gs",
         "files": null,
-        "sha256": "704720e03b95bcc0a1cbe05436ef7dcfc31f8cddadde6f00a8fcdc1f2d59bce3",
-        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.4/kubectl-gs-v8.0.4-darwin-amd64.tar.gz"
+        "sha256": "3f50f5a98e4ce413fbec9e2641793830f3d427b930e1757570810ebab1e38d52",
+        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.5/kubectl-gs-v8.0.5-darwin-amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-gs",
         "files": null,
-        "sha256": "8f2b9115c68d651ad2699cb55f761bf339f0b884b70ee59c346a48fd4a809ebf",
-        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.4/kubectl-gs-v8.0.4-linux-amd64.tar.gz"
+        "sha256": "6b1d71c8304a83d2dc72cadfaa0f845b261b4b982b06de455198a29b40d4bfcd",
+        "url": "https://github.com/giantswarm/kubectl-gs/releases/download/v8.0.5/kubectl-gs-v8.0.5-linux-amd64.tar.gz"
       }
     },
-    "version": "v8.0.4"
+    "version": "v8.0.5"
   },
   "health": {
     "description": "Determine the health of Kubernetes resources",
@@ -8587,8 +8587,8 @@
             "to": "."
           }
         ],
-        "sha256": "c12daac46c9fd0e2ad17aad49f7fc498cdb4e957ee13b2572559ccb0e3ddfd0a",
-        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.3/kubectl-kopiur_0.11.3_darwin_arm64.tar.gz"
+        "sha256": "002e1040168d4fd9789fe197ad553dd9159deb732e77d58413be8a6db9bb9f46",
+        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.4/kubectl-kopiur_0.11.4_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kopiur",
@@ -8602,8 +8602,8 @@
             "to": "."
           }
         ],
-        "sha256": "2ab83a93673e2e0a48d238a0c93f11d1579d079ff4431d7d1dc3255aec812b20",
-        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.3/kubectl-kopiur_0.11.3_linux_arm64.tar.gz"
+        "sha256": "d7f765559ac208fc89d08173b454f408c3e3287f98fd790fe42020a633f2b295",
+        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.4/kubectl-kopiur_0.11.4_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kopiur",
@@ -8617,8 +8617,8 @@
             "to": "."
           }
         ],
-        "sha256": "eac9f6000049fb5df5521f46de326cfd26c2b669b3a2995a455b707943fe8727",
-        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.3/kubectl-kopiur_0.11.3_darwin_amd64.tar.gz"
+        "sha256": "8924983ec532db0b3b0d4f5d71ae65a7716ef423f1f3298be879d63608462054",
+        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.4/kubectl-kopiur_0.11.4_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kopiur",
@@ -8632,11 +8632,11 @@
             "to": "."
           }
         ],
-        "sha256": "e6aa59872846c76c53ec64a120e062b779212991cafadca003f131eca08b8475",
-        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.3/kubectl-kopiur_0.11.3_linux_amd64.tar.gz"
+        "sha256": "150e9393793176cbb92760eca194ff5d4ea6ea583d34b3062a1debdba8121af4",
+        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.4/kubectl-kopiur_0.11.4_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.11.3"
+    "version": "v0.11.4"
   },
   "kor": {
     "description": "Kor is a tool to discover unused K8s resources.",
@@ -9159,29 +9159,29 @@
       "aarch64-darwin": {
         "bin": "kubetail",
         "files": null,
-        "sha256": "61e9ac5b53384c9e305233886f3b907838bcb21019f6cf8d43354c6285966193",
-        "url": "https://github.com/kubetail-org/kubetail/releases/download/cli%2Fv0.18.1/kubetail-darwin-arm64.tar.gz"
+        "sha256": "ab72967e1188bd1cd21607bdab76f8a263d83774512f53fabf3d349ab8cd48d8",
+        "url": "https://github.com/kubetail-org/kubetail/releases/download/cli%2Fv0.18.3/kubetail-darwin-arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubetail",
         "files": null,
-        "sha256": "2360af8b0d7f665e9b01f0518c1a9f2398cc4558a7edac169f76889e9583b49c",
-        "url": "https://github.com/kubetail-org/kubetail/releases/download/cli%2Fv0.18.1/kubetail-linux-arm64.tar.gz"
+        "sha256": "d67ea13d3e7eeac1fb4ac5d2477aad4d09a4a68574e9bb75490b471b008a6fc8",
+        "url": "https://github.com/kubetail-org/kubetail/releases/download/cli%2Fv0.18.3/kubetail-linux-arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubetail",
         "files": null,
-        "sha256": "98e7a54a755fabcd51910ca8d65d1d227ca33e849c130cfab7d89d211bb935fd",
-        "url": "https://github.com/kubetail-org/kubetail/releases/download/cli%2Fv0.18.1/kubetail-darwin-amd64.tar.gz"
+        "sha256": "5efa25ee28283be9f04448e77bbc9f028798840d5368fe35b88b245f8355382a",
+        "url": "https://github.com/kubetail-org/kubetail/releases/download/cli%2Fv0.18.3/kubetail-darwin-amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubetail",
         "files": null,
-        "sha256": "9841ffedbc5bccdde7268a845af2528b96e5cf114e622a07b2e35c1e391091d2",
-        "url": "https://github.com/kubetail-org/kubetail/releases/download/cli%2Fv0.18.1/kubetail-linux-amd64.tar.gz"
+        "sha256": "117edb75443fdfa1f3a9b9674e5d8aa4cab9fd4a4c1cf8069c3f645f46e045fc",
+        "url": "https://github.com/kubetail-org/kubetail/releases/download/cli%2Fv0.18.3/kubetail-linux-amd64.tar.gz"
       }
     },
-    "version": "v0.18.1"
+    "version": "v0.18.3"
   },
   "kudo": {
     "description": "Declaratively build, install, and run operators using KUDO.",
@@ -10595,8 +10595,8 @@
             "to": "."
           }
         ],
-        "sha256": "f7d42aa33cba715a9e447aee89c6933000f3a4d60acdd46b8a415ba828ff2f8d",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.36/kubectl-mtv-v0.3.36-darwin-arm64.tar.gz"
+        "sha256": "015c3f8e76dd758da29b7e3d2ae37034205e3f3d91cee8586754bbe6b7d896d5",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.37/kubectl-mtv-v0.3.37-darwin-arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-mtv",
@@ -10610,8 +10610,8 @@
             "to": "."
           }
         ],
-        "sha256": "c6e6e7c5d840501ff9589f3a7fb5037282a5805ef31241a961f516d48f505e5d",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.36/kubectl-mtv-v0.3.36-linux-arm64.tar.gz"
+        "sha256": "fce03b2f6fdecf763bc7393ec1042c1e9b8ccfe49524d4680602ab2c1e95f29c",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.37/kubectl-mtv-v0.3.37-linux-arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-mtv",
@@ -10625,8 +10625,8 @@
             "to": "."
           }
         ],
-        "sha256": "6d525893eb37124bceaf242be4261f4be68819e68a3d2cf930fd7900ddaa39e5",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.36/kubectl-mtv-v0.3.36-darwin-amd64.tar.gz"
+        "sha256": "a9592d0dd7ca089e09e07c7d8b64c47276b0774ce803d4bad55e59fc2aad9e0a",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.37/kubectl-mtv-v0.3.37-darwin-amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-mtv",
@@ -10640,11 +10640,11 @@
             "to": "."
           }
         ],
-        "sha256": "25c82e0a6f366798d13055a1abf344cb4cbfa2e2671ef3c032c4f70a6628e692",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.36/kubectl-mtv-v0.3.36-linux-amd64.tar.gz"
+        "sha256": "7e3ae15767173a3727c91112c34184285f6832a96a886f3c9d0b381738f9ef07",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.37/kubectl-mtv-v0.3.37-linux-amd64.tar.gz"
       }
     },
-    "version": "v0.3.36"
+    "version": "v0.3.37"
   },
   "mtv-metrics": {
     "description": "Query Prometheus/Thanos metrics for Kubernetes MTV/Forklift",
@@ -17495,29 +17495,29 @@
       "aarch64-darwin": {
         "bin": "ktunnel",
         "files": null,
-        "sha256": "b53403297af2cfb24447ce01675c8510356d7963e37447d71798e819c01b5cc9",
-        "url": "https://github.com/omrikiei/ktunnel/releases/download/v2.5.0/ktunnel_2.5.0_Darwin_arm64.tar.gz"
+        "sha256": "1eeed4224b4cf7b3da8ea360e28d287461318c74175ad3885ba5402c84f9f201",
+        "url": "https://github.com/omrikiei/ktunnel/releases/download/v2.6.0/ktunnel_2.6.0_Darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "ktunnel",
         "files": null,
-        "sha256": "1bc22f3d851a74513f5f4a8cef9146de0c0ef5f5c7297f47d9493117ef17ae44",
-        "url": "https://github.com/omrikiei/ktunnel/releases/download/v2.5.0/ktunnel_2.5.0_Linux_arm64.tar.gz"
+        "sha256": "597ec6c643f5111ee176c94acbd507d98319391fb7fd23ce3865cca1438e94a3",
+        "url": "https://github.com/omrikiei/ktunnel/releases/download/v2.6.0/ktunnel_2.6.0_Linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "ktunnel",
         "files": null,
-        "sha256": "58bb2ed906bc455e3fefb44fe053d666eaceae11d1f825604f6869c6c20f8a15",
-        "url": "https://github.com/omrikiei/ktunnel/releases/download/v2.5.0/ktunnel_2.5.0_Darwin_x86_64.tar.gz"
+        "sha256": "7a8f0964cdca55480428bd6ea259beb11e5dfe88450c54f1e7ec0cfb115daafd",
+        "url": "https://github.com/omrikiei/ktunnel/releases/download/v2.6.0/ktunnel_2.6.0_Darwin_x86_64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "ktunnel",
         "files": null,
-        "sha256": "c5a591aea62930fadd416b35ce5318a1870f2554459b4ea12abb49e1f9a52422",
-        "url": "https://github.com/omrikiei/ktunnel/releases/download/v2.5.0/ktunnel_2.5.0_Linux_x86_64.tar.gz"
+        "sha256": "a31634709278be86706d207f4f1367c7a25bb10c6c68342d94e11cece401b710",
+        "url": "https://github.com/omrikiei/ktunnel/releases/download/v2.6.0/ktunnel_2.6.0_Linux_x86_64.tar.gz"
       }
     },
-    "version": "v2.5.0"
+    "version": "v2.6.0"
   },
   "unitconv": {
     "description": "Convert resource quantities between units",
