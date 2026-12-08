@@ -531,7 +531,7 @@ revision matches.
 <details>
 <summary><strong>cfgd</strong> — Manage cfgd modules on pods and workloads.</summary>
 
-- **Version**: v0.12.0
+- **Version**: v0.12.1
 - **Homepage**: https://github.com/tj-smith47/cfgd
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#cfgd`
@@ -1543,7 +1543,7 @@ revision matches.
 <details>
 <summary><strong>fieldlord</strong> — Explain SSA field ownership, drift & clobber</summary>
 
-- **Version**: v0.1.5
+- **Version**: v0.1.6
 - **Homepage**: https://github.com/alexremn/kubectl-fieldlord
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#fieldlord`
@@ -1565,7 +1565,7 @@ revision matches.
 <details>
 <summary><strong>finalizer-doctor</strong> — Safely diagnose & clear stuck finalizers</summary>
 
-- **Version**: v0.1.8
+- **Version**: v0.1.9
 - **Homepage**: https://github.com/alexremn/finalizer-doctor
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#finalizer-doctor`
@@ -3303,7 +3303,7 @@ revision matches.
 <details>
 <summary><strong>podtrace</strong> — eBPF diagnostics for Kubernetes pods</summary>
 
-- **Version**: v0.15.7
+- **Version**: v0.15.8
 - **Homepage**: https://github.com/gma1k/podtrace
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#podtrace`
@@ -3688,7 +3688,7 @@ revision matches.
 <details>
 <summary><strong>resource-backup</strong> — Save Kubernetes resources to disk</summary>
 
-- **Version**: v0.3.6
+- **Version**: v0.3.7
 - **Homepage**: https://github.com/zak905/kubectl-resource-backup
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#resource-backup`
@@ -3754,7 +3754,7 @@ revision matches.
 <details>
 <summary><strong>retina</strong> — Distributed network captures and telemetry</summary>
 
-- **Version**: v1.3.3
+- **Version**: v1.3.4
 - **Homepage**: https://github.com/microsoft/retina
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#retina`
