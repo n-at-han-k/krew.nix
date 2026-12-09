@@ -10595,8 +10595,8 @@
             "to": "."
           }
         ],
-        "sha256": "015c3f8e76dd758da29b7e3d2ae37034205e3f3d91cee8586754bbe6b7d896d5",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.37/kubectl-mtv-v0.3.37-darwin-arm64.tar.gz"
+        "sha256": "86a5089345baaa32ba5f8cbf7f52201eb222d19d187d55ebde7fde2f2dcc6520",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.38/kubectl-mtv-v0.3.38-darwin-arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-mtv",
@@ -10610,8 +10610,8 @@
             "to": "."
           }
         ],
-        "sha256": "fce03b2f6fdecf763bc7393ec1042c1e9b8ccfe49524d4680602ab2c1e95f29c",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.37/kubectl-mtv-v0.3.37-linux-arm64.tar.gz"
+        "sha256": "3472a747c3cd9b866ca1364ffa5c07697225a1739c9f972542c40fe3832afb57",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.38/kubectl-mtv-v0.3.38-linux-arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-mtv",
@@ -10625,8 +10625,8 @@
             "to": "."
           }
         ],
-        "sha256": "a9592d0dd7ca089e09e07c7d8b64c47276b0774ce803d4bad55e59fc2aad9e0a",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.37/kubectl-mtv-v0.3.37-darwin-amd64.tar.gz"
+        "sha256": "330d1dfd5ca6b47f574312b6ac231387618538c4993faad99bf181bdd2c1ddbb",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.38/kubectl-mtv-v0.3.38-darwin-amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-mtv",
@@ -10640,11 +10640,11 @@
             "to": "."
           }
         ],
-        "sha256": "7e3ae15767173a3727c91112c34184285f6832a96a886f3c9d0b381738f9ef07",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.37/kubectl-mtv-v0.3.37-linux-amd64.tar.gz"
+        "sha256": "14cd3d983d9951a39b9e0a317348e911e0bb428fa63c09e41ec64ac96a60a4d9",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.38/kubectl-mtv-v0.3.38-linux-amd64.tar.gz"
       }
     },
-    "version": "v0.3.37"
+    "version": "v0.3.38"
   },
   "mtv-metrics": {
     "description": "Query Prometheus/Thanos metrics for Kubernetes MTV/Forklift",
@@ -13484,29 +13484,29 @@
       "aarch64-darwin": {
         "bin": "pv-migrate",
         "files": null,
-        "sha256": "9abad7e7b1b823d967b141faa1f551e26d28aa64276f78bcff7105fede10ffed",
-        "url": "https://github.com/utkuozdemir/pv-migrate/releases/download/v3.8.1/pv-migrate_v3.8.1_darwin_arm64.tar.gz"
+        "sha256": "59d86c1b6c5c35b361be2f0139e23b60829b278e6eb4e68572b5a15bcd0ad119",
+        "url": "https://github.com/utkuozdemir/pv-migrate/releases/download/v3.9.0/pv-migrate_v3.9.0_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "pv-migrate",
         "files": null,
-        "sha256": "dc2d51e3d2c337709b70c7d99d65b55c8f133366b8e872fc991002a66edbba48",
-        "url": "https://github.com/utkuozdemir/pv-migrate/releases/download/v3.8.1/pv-migrate_v3.8.1_linux_arm64.tar.gz"
+        "sha256": "d9ddf5c5b05c4e4025ca0f6f5271692d65093925d7aa41a6774bf37ed0c5cfdc",
+        "url": "https://github.com/utkuozdemir/pv-migrate/releases/download/v3.9.0/pv-migrate_v3.9.0_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "pv-migrate",
         "files": null,
-        "sha256": "92333cfa7e65a1c02225af0af530c6f2c8cd2780af269c69468b47a7af5cca69",
-        "url": "https://github.com/utkuozdemir/pv-migrate/releases/download/v3.8.1/pv-migrate_v3.8.1_darwin_x86_64.tar.gz"
+        "sha256": "251fe2b2688055a6b7d32c59a451c52665e75f983e6c0ea22c72a99408a8f832",
+        "url": "https://github.com/utkuozdemir/pv-migrate/releases/download/v3.9.0/pv-migrate_v3.9.0_darwin_x86_64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "pv-migrate",
         "files": null,
-        "sha256": "d7330284aa71795b7dcb1c5d561a441a4d1898147b2fc9ae970bda284366c395",
-        "url": "https://github.com/utkuozdemir/pv-migrate/releases/download/v3.8.1/pv-migrate_v3.8.1_linux_x86_64.tar.gz"
+        "sha256": "c46b28288abcfba8b7754a80d0b738e210b18eadb52734175eee7e19d360426c",
+        "url": "https://github.com/utkuozdemir/pv-migrate/releases/download/v3.9.0/pv-migrate_v3.9.0_linux_x86_64.tar.gz"
       }
     },
-    "version": "v3.8.1"
+    "version": "v3.9.0"
   },
   "pv-mounter": {
     "description": "Mount PVC locally using SSHFS or NFS",
