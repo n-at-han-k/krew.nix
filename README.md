@@ -2753,7 +2753,7 @@ revision matches.
 <details>
 <summary><strong>mtv</strong> — Migrate VMs to KubeVirt using Forklift</summary>
 
-- **Version**: v0.3.37
+- **Version**: v0.3.38
 - **Homepage**: https://github.com/yaacov/kubectl-mtv
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#mtv`
@@ -3446,7 +3446,7 @@ revision matches.
 <details>
 <summary><strong>pv-migrate</strong> — Migrate data across persistent volumes</summary>
 
-- **Version**: v3.8.1
+- **Version**: v3.9.0
 - **Homepage**: https://github.com/utkuozdemir/pv-migrate
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#pv-migrate`
