@@ -943,29 +943,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-attune",
         "files": null,
-        "sha256": "a309d2a86cade7d571f0995aa43cfed1e17304c3f7bd13ce8037586ebcfd9925",
-        "url": "https://github.com/attune-io/attune/releases/download/v0.1.40/kubectl-attune_darwin_arm64.tar.gz"
+        "sha256": "adebfa7ab6f1127f45bdbd2b5d00daaf5a14da920a3f35f61b237441006154d1",
+        "url": "https://github.com/attune-io/attune/releases/download/v0.1.41/kubectl-attune_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-attune",
         "files": null,
-        "sha256": "8dc77fbeb7fa7f615c714390b0c31f489060c27d6e13563c56ee37ea56484a91",
-        "url": "https://github.com/attune-io/attune/releases/download/v0.1.40/kubectl-attune_linux_arm64.tar.gz"
+        "sha256": "6bddc90ef596ca4e517d3a20c6e5aafd422efba3413b72a888f05e3e94c90c33",
+        "url": "https://github.com/attune-io/attune/releases/download/v0.1.41/kubectl-attune_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-attune",
         "files": null,
-        "sha256": "2531d330c10f9c4316285cb1a802f26a2fd420a26d54892eec337c4a8789cb03",
-        "url": "https://github.com/attune-io/attune/releases/download/v0.1.40/kubectl-attune_darwin_amd64.tar.gz"
+        "sha256": "4fcfbb8d3d440993bf0d3a61326a924f938a36544f5a41b6e29f6268b06585f1",
+        "url": "https://github.com/attune-io/attune/releases/download/v0.1.41/kubectl-attune_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-attune",
         "files": null,
-        "sha256": "a2072cffd319586280f2a8196d72def9e3feba54d2cb4bf459fc9d8b8f180a62",
-        "url": "https://github.com/attune-io/attune/releases/download/v0.1.40/kubectl-attune_linux_amd64.tar.gz"
+        "sha256": "ef0c1acd6fbb4a26d6245179fbefe06e6eb95be86501f9e1f242bd1c2de6c80f",
+        "url": "https://github.com/attune-io/attune/releases/download/v0.1.41/kubectl-attune_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.1.40"
+    "version": "v0.1.41"
   },
   "auth-proxy": {
     "description": "Authentication proxy to a pod or service",
@@ -2499,29 +2499,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-cnpg",
         "files": null,
-        "sha256": "0861f0176fef5985765c72c5afd25928b335c6aebd3b8b4afce6fb44f2b2fe16",
-        "url": "https://github.com/cloudnative-pg/cloudnative-pg/releases/download/v1.30.2/kubectl-cnpg_1.30.2_darwin_arm64.tar.gz"
+        "sha256": "c8ba9908f561d67ae8ff7eba541fcdf513282154ceefb3439f62356f67955440",
+        "url": "https://github.com/cloudnative-pg/cloudnative-pg/releases/download/v1.31.0/kubectl-cnpg_1.31.0_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-cnpg",
         "files": null,
-        "sha256": "2882241ec1e2ba8ed32a7a3735de278adb34349b570729b8bb867eedc1f57e64",
-        "url": "https://github.com/cloudnative-pg/cloudnative-pg/releases/download/v1.30.2/kubectl-cnpg_1.30.2_linux_arm64.tar.gz"
+        "sha256": "c84e4dfe7b2b36a6444920ab6d7c14a6da96ebd3c274c92593bbb5dcdab68f49",
+        "url": "https://github.com/cloudnative-pg/cloudnative-pg/releases/download/v1.31.0/kubectl-cnpg_1.31.0_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-cnpg",
         "files": null,
-        "sha256": "2f6d388f8f1df6b8d4dd2504cecb9dc894645c22e8abe79c00a50fe770fcfa8c",
-        "url": "https://github.com/cloudnative-pg/cloudnative-pg/releases/download/v1.30.2/kubectl-cnpg_1.30.2_darwin_x86_64.tar.gz"
+        "sha256": "08d9f902783b75c0e5f4955be5b5438d17d1a9151b43b51410e7f39bf0126145",
+        "url": "https://github.com/cloudnative-pg/cloudnative-pg/releases/download/v1.31.0/kubectl-cnpg_1.31.0_darwin_x86_64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-cnpg",
         "files": null,
-        "sha256": "a926584a2506f2beff624af03d22eb742d6227e259e364e603ea2f88a791a507",
-        "url": "https://github.com/cloudnative-pg/cloudnative-pg/releases/download/v1.30.2/kubectl-cnpg_1.30.2_linux_x86_64.tar.gz"
+        "sha256": "b2da505c3d06dc0bf6149fa69bc20aca96ec4ad2c6a8c53bbc7c0ba110ce3fe3",
+        "url": "https://github.com/cloudnative-pg/cloudnative-pg/releases/download/v1.31.0/kubectl-cnpg_1.31.0_linux_x86_64.tar.gz"
       }
     },
-    "version": "v1.30.2"
+    "version": "v1.31.0"
   },
   "colorize-applied": {
     "description": "Colorize results of apply/dry-run",
@@ -6044,29 +6044,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-fieldlord",
         "files": null,
-        "sha256": "a008135f6c7b71490d05921b5a041b11a074fda26d133b26ca6d3cb3bda2c541",
-        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.6/kubectl-fieldlord_darwin_arm64.tar.gz"
+        "sha256": "6272cbbadafa619ffdcf762f8efb87e37aed665f6837818eff3aedf692e004ea",
+        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.7/kubectl-fieldlord_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-fieldlord",
         "files": null,
-        "sha256": "65d0c231a382cf79a00c28f18f7680fdd06a837f53cbe083951b64d0bfbb8100",
-        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.6/kubectl-fieldlord_linux_arm64.tar.gz"
+        "sha256": "be2867d4d78e27b6a3f131aee9a7e06d9b719789c60e84a6bce13c497761f145",
+        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.7/kubectl-fieldlord_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-fieldlord",
         "files": null,
-        "sha256": "903c752aec68995d1e8b21f286a2ffc9049d953fa2313581d241c8e89d301804",
-        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.6/kubectl-fieldlord_darwin_amd64.tar.gz"
+        "sha256": "236109991a459d9fb88bc98234de3263cafec763026f222bb048642505e9e896",
+        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.7/kubectl-fieldlord_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-fieldlord",
         "files": null,
-        "sha256": "398aef1f3183632cbfdb96d8a6f67693712cc0700cef34c86bef3d87f5039477",
-        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.6/kubectl-fieldlord_linux_amd64.tar.gz"
+        "sha256": "00f198434d889c5e31d92ac99bfeb590a889dacabcf50e37870899401409b58e",
+        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.7/kubectl-fieldlord_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.1.6"
+    "version": "v0.1.7"
   },
   "fields": {
     "description": "Grep resources hierarchy by field name",
@@ -6100,29 +6100,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-finalizer_doctor",
         "files": null,
-        "sha256": "2fc6fdd1b1a008029c5433f05a57b9712d8b3324c2dfcd493805faf5a87f9767",
-        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.9/finalizer-doctor_darwin_arm64.tar.gz"
+        "sha256": "cdb7bf874f76a9d52b6ff0c5857c0a535ecc95045e845acb7966ea3d57d4a764",
+        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.10/finalizer-doctor_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-finalizer_doctor",
         "files": null,
-        "sha256": "d0d1c7a5fc15c396b333c3c5b8eaf6639b6ee5a3eabb210b40300bd218c89562",
-        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.9/finalizer-doctor_linux_arm64.tar.gz"
+        "sha256": "59d0dbf463e5b9262fbe83343816da13a4ec11e9509e41d79b27ce7709214432",
+        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.10/finalizer-doctor_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-finalizer_doctor",
         "files": null,
-        "sha256": "2fc6bdaa7a9e795278d68f8a779c44b615f26812cbde004b55500bb50d1a5e17",
-        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.9/finalizer-doctor_darwin_amd64.tar.gz"
+        "sha256": "27c594d0860dcdbaae44db9cc5e73c14f4f100ae7c46188a9f301a5f08eac9fe",
+        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.10/finalizer-doctor_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-finalizer_doctor",
         "files": null,
-        "sha256": "7d79d667b086ccec4ed42d93eb684b59fb134d8345dc31897fa239dc1383faea",
-        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.9/finalizer-doctor_linux_amd64.tar.gz"
+        "sha256": "8a9776228629808cb699b9d9fb9120986af902a52824fa47b5d255d6c94c4802",
+        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.10/finalizer-doctor_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.1.9"
+    "version": "v0.1.10"
   },
   "finalizers": {
     "description": "Evicts the given pod",
@@ -8645,29 +8645,29 @@
       "aarch64-darwin": {
         "bin": "kor",
         "files": null,
-        "sha256": "6ac7849459e83d708e472716e4d05233f1a2229020fba3ef30c7bda64277447c",
-        "url": "https://github.com/yonahd/kor/releases/download/v0.7.1/kor_Darwin_arm64.tar.gz"
+        "sha256": "844e4f080013693a750af5f8c0fdb9c466e16f3f0cbb8f343a025b0f55f66f85",
+        "url": "https://github.com/yonahd/kor/releases/download/v0.7.2/kor_Darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kor",
         "files": null,
-        "sha256": "146328dc0f37b4139b0ac767e900d5cd1e5825f78278ddefb29bdd2f3383d61d",
-        "url": "https://github.com/yonahd/kor/releases/download/v0.7.1/kor_Linux_arm64.tar.gz"
+        "sha256": "5a31e5e8598ab11f867fb38217014864bde974340e7ebecb1686352412161511",
+        "url": "https://github.com/yonahd/kor/releases/download/v0.7.2/kor_Linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kor",
         "files": null,
-        "sha256": "1b6a65ff78c2c976533d736216dc34fcbc2a1f7d97c85395d2b627088d2c2f5e",
-        "url": "https://github.com/yonahd/kor/releases/download/v0.7.1/kor_Darwin_x86_64.tar.gz"
+        "sha256": "d85b0fbdb344ddb5af5494b6d9d79094fcd3ee85debf461e0f7950bb3593909c",
+        "url": "https://github.com/yonahd/kor/releases/download/v0.7.2/kor_Darwin_x86_64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kor",
         "files": null,
-        "sha256": "226bf7566b87e1c88f7fa872cb9abaf51d8bb78b0720dceb5837d1ccfed582a1",
-        "url": "https://github.com/yonahd/kor/releases/download/v0.7.1/kor_Linux_x86_64.tar.gz"
+        "sha256": "42418d448f2f6378eb90e2ec781dcef6fbe4d2a58aed0a969759424c7fda4958",
+        "url": "https://github.com/yonahd/kor/releases/download/v0.7.2/kor_Linux_x86_64.tar.gz"
       }
     },
-    "version": "v0.7.1"
+    "version": "v0.7.2"
   },
   "kpil": {
     "description": "Run Copilot CLI with a scoped kubeconfig",
@@ -9219,29 +9219,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-kueue",
         "files": null,
-        "sha256": "05312cd2436b58ed43dff4431c8bf9d892b35d325f9b05c9e39be8c82603d48a",
-        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.0/kubectl-kueue-darwin-arm64.tar.gz"
+        "sha256": "7fe04faa063a729ff5d0f13c6d8069b193f5ad8d80c2062a132a9af0120c2986",
+        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.1/kubectl-kueue-darwin-arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-kueue",
         "files": null,
-        "sha256": "9c6336c8e46b8d15804eb62b6fc6f5c1486fccaa7eee8c981401d9438b5fd6cd",
-        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.0/kubectl-kueue-linux-arm64.tar.gz"
+        "sha256": "5edbc9ba9262446bbbe5d7bdee19a969e6c14f2bca3af0af7e2097cbab62a3ad",
+        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.1/kubectl-kueue-linux-arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-kueue",
         "files": null,
-        "sha256": "1ec75f0debfe36aaef3f1ba5abc3f49a69240b6d418cecfe282f08439b32a729",
-        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.0/kubectl-kueue-darwin-amd64.tar.gz"
+        "sha256": "9217667c3d2c50e8fa8b915639a4d97aad40552f91a159e112f5628b39ea8ebc",
+        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.1/kubectl-kueue-darwin-amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-kueue",
         "files": null,
-        "sha256": "47077f14739883b6cdb02fca5ca47f87923c2ab7889598c5760e78e22e14afc2",
-        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.0/kubectl-kueue-linux-amd64.tar.gz"
+        "sha256": "a8b67acdeed0454adfbbe30790de7522b46c93762f7c8c642393dfe6a4811842",
+        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.1/kubectl-kueue-linux-amd64.tar.gz"
       }
     },
-    "version": "v0.21.0"
+    "version": "v0.21.1"
   },
   "kuota-calc": {
     "description": "Calculate needed quota to perform rolling updates.",
@@ -16265,8 +16265,8 @@
             "to": "."
           }
         ],
-        "sha256": "ac84368220dcd457a16a35c52d83dfc7f78fc5be1e0beed0325379162e43c2c4",
-        "url": "https://github.com/jjo/kubectl-sshuttle/releases/download/v0.2.6/kubectl-sshuttle_v0.2.6_darwin_arm64.tar.gz"
+        "sha256": "718c20d5d7912fd48fca65f8e3c1d8cb047cdea458063cc308f81b04d9f39744",
+        "url": "https://github.com/jjo/kubectl-sshuttle/releases/download/v0.2.7/kubectl-sshuttle_v0.2.7_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-sshuttle",
@@ -16284,8 +16284,8 @@
             "to": "."
           }
         ],
-        "sha256": "dd8b90aeb00ecb826dbbfcf9fec85017352cb865fd4f63e4d134104f0c742aef",
-        "url": "https://github.com/jjo/kubectl-sshuttle/releases/download/v0.2.6/kubectl-sshuttle_v0.2.6_linux_arm64.tar.gz"
+        "sha256": "a38c340589a0f5f877d3379a0080c21448fa7f4e6f7219fc674a5baa5cf5774f",
+        "url": "https://github.com/jjo/kubectl-sshuttle/releases/download/v0.2.7/kubectl-sshuttle_v0.2.7_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-sshuttle",
@@ -16303,8 +16303,8 @@
             "to": "."
           }
         ],
-        "sha256": "719e32f9563327c92c4e8ada593c20aead39eab1bd77eb2f113c9cd9d18b6f62",
-        "url": "https://github.com/jjo/kubectl-sshuttle/releases/download/v0.2.6/kubectl-sshuttle_v0.2.6_darwin_amd64.tar.gz"
+        "sha256": "eba6ec792cf1abddd23c4ed3b72ae3511275ce4cd007edd05f4b2a03e5374bc3",
+        "url": "https://github.com/jjo/kubectl-sshuttle/releases/download/v0.2.7/kubectl-sshuttle_v0.2.7_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-sshuttle",
@@ -16322,11 +16322,11 @@
             "to": "."
           }
         ],
-        "sha256": "23e57f9adf7ae93bac3e789fe36bfdeb8e7c0257001cc5b7ed488dfc1c3e8765",
-        "url": "https://github.com/jjo/kubectl-sshuttle/releases/download/v0.2.6/kubectl-sshuttle_v0.2.6_linux_amd64.tar.gz"
+        "sha256": "e099a190d76122624dd460ef8a2daa9f4e2e3c25233a42f11d79892e6367088d",
+        "url": "https://github.com/jjo/kubectl-sshuttle/releases/download/v0.2.7/kubectl-sshuttle_v0.2.7_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.2.6"
+    "version": "v0.2.7"
   },
   "ssm-secret": {
     "description": "Import/export secrets from/to AWS SSM param store",
