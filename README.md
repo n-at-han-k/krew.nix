@@ -64,7 +64,7 @@ revision matches.
 
 <!-- BEGIN GENERATED PLUGIN LIST -->
 
-437 plugins.
+439 plugins.
 
 <details>
 <summary><strong>access-matrix</strong> — Show an RBAC access matrix for server resources</summary>
@@ -1046,6 +1046,17 @@ revision matches.
 
 </details>
 <details>
+<summary><strong>curio</strong> — Browse resource schemas as a tree and edit manifests</summary>
+
+- **Version**: v0.2.0
+- **Homepage**: https://github.com/ninlil/kubectl-curio
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#curio`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#curio`, then `kubectl curio`
+- **Binary**: `kubectl-curio`
+
+</details>
+<details>
 <summary><strong>curl</strong> — Make curl requests to in-cluster domains and IPs using system curl</summary>
 
 - **Version**: v0.0.2
@@ -1642,7 +1653,7 @@ revision matches.
 <details>
 <summary><strong>gadget</strong> — Gadgets for debugging and introspecting apps</summary>
 
-- **Version**: v0.59.0
+- **Version**: v0.59.1
 - **Homepage**: https://github.com/inspektor-gadget/inspektor-gadget
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#gadget`
@@ -1697,7 +1708,7 @@ revision matches.
 <details>
 <summary><strong>glance</strong> — View cluster resource allocation and usage.</summary>
 
-- **Version**: v0.4.3
+- **Version**: v0.5.1
 - **Homepage**: https://gitlab.com/davidxarnold/glance
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#glance`
@@ -2269,7 +2280,7 @@ revision matches.
 <details>
 <summary><strong>kopiur</strong> — Operate the kopiur backup operator</summary>
 
-- **Version**: v0.11.4
+- **Version**: v0.11.5
 - **Homepage**: https://kopiur.home-operations.com/cli/
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#kopiur`
@@ -2687,7 +2698,7 @@ revision matches.
 <details>
 <summary><strong>moco</strong> — Interact with MySQL operator MOCO.</summary>
 
-- **Version**: v0.38.0
+- **Version**: v0.39.0
 - **Homepage**: https://github.com/cybozu-go/moco
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#moco`
@@ -2940,7 +2951,7 @@ revision matches.
 <details>
 <summary><strong>node-shell</strong> — Spawn a root shell on a node via kubectl</summary>
 
-- **Version**: v1.11.0
+- **Version**: v1.12.0
 - **Homepage**: https://github.com/kvaps/kubectl-node-shell
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#node-shell`
@@ -4172,7 +4183,7 @@ revision matches.
 <details>
 <summary><strong>status</strong> — Show status of Kubernetes resources at a glance.</summary>
 
-- **Version**: v0.7.29
+- **Version**: v0.7.30
 - **Homepage**: https://github.com/bergerx/kubectl-status
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#status`
@@ -4442,6 +4453,17 @@ revision matches.
 - **Run**: `nix run github:n-at-han-k/krew.nix#tunnel`
 - **Install**: `nix profile install github:n-at-han-k/krew.nix#tunnel`, then `kubectl tunnel`
 - **Binary**: `kubectl-tunnel`
+
+</details>
+<details>
+<summary><strong>udp-forward</strong> — Forward UDP to pods, even to loopback listeners</summary>
+
+- **Version**: v0.3.0
+- **Homepage**: https://github.com/Hexay/kubectl-udp-forward
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#udp-forward`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#udp-forward`, then `kubectl udp-forward`
+- **Binary**: `kubectl-udp_forward`
 
 </details>
 <details>
