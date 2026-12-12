@@ -1588,29 +1588,29 @@
       "aarch64-darwin": {
         "bin": "can-i-lose-data",
         "files": null,
-        "sha256": "bb684bcf696663deb739e159f587d813124794a6f98a8e42981d7be1feab9d7f",
-        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.6.0/can-i-lose-data_v0.6.0_darwin_arm64.tar.gz"
+        "sha256": "6ceb5b54585acbfe58f2040b25bb6bcfba8576fe88d27c8cfc937aea3827fc83",
+        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.7.0/can-i-lose-data_v0.7.0_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "can-i-lose-data",
         "files": null,
-        "sha256": "a145cebd4ab0af99a62e3fe37b1cd2eaf5b54316d44783742e0de75987ff328f",
-        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.6.0/can-i-lose-data_v0.6.0_linux_arm64.tar.gz"
+        "sha256": "e8ba244051dbdb61f0785bc188070405f007142e5cfe405e14b5dfb27d6dfb6f",
+        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.7.0/can-i-lose-data_v0.7.0_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "can-i-lose-data",
         "files": null,
-        "sha256": "8b2f7495e3fe24e603832ea929d44a2ae0c94708d23a9e842b2700e6addcc67b",
-        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.6.0/can-i-lose-data_v0.6.0_darwin_amd64.tar.gz"
+        "sha256": "9150ddf02e39637073f4b20103482f6e8378bb83979cdb10e4d693b6deb72512",
+        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.7.0/can-i-lose-data_v0.7.0_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "can-i-lose-data",
         "files": null,
-        "sha256": "08402002a32d822a04bc3eaa3b01dd71d144250e781347389c2d82112261fb47",
-        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.6.0/can-i-lose-data_v0.6.0_linux_amd64.tar.gz"
+        "sha256": "15a4ffaa4ab59dd4436224e45517e0007983c1d3773737933af93281774149c3",
+        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.7.0/can-i-lose-data_v0.7.0_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.6.0"
+    "version": "v0.7.0"
   },
   "can-schedule": {
     "description": "Check whether workloads fit on a cluster",
@@ -7178,29 +7178,29 @@
       "aarch64-darwin": {
         "bin": "kx/kx",
         "files": null,
-        "sha256": "1843f1a2af0a917febe49d64dee67b41c59d2cc20786827c32e7679d514017ac",
-        "url": "https://github.com/jzills/kx/releases/download/v0.15.0/kx_v0.15.0_darwin_arm64.tar.gz"
+        "sha256": "0abc4c506e2e356a2bcc1a06b3e67c91e4b3706a3faf59e57302881c3727e45f",
+        "url": "https://github.com/jzills/kx/releases/download/v0.15.1/kx_v0.15.1_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kx/kx",
         "files": null,
-        "sha256": "c0a4894c000ce7ac10e4a60ddc96b14f474ed5c814612d6cb407b35846f207cc",
-        "url": "https://github.com/jzills/kx/releases/download/v0.15.0/kx_v0.15.0_linux_arm64.tar.gz"
+        "sha256": "9f7c9fd5fdb05f810ca1082b26792188dd3e2bc4aa36b2e86904c236764b5185",
+        "url": "https://github.com/jzills/kx/releases/download/v0.15.1/kx_v0.15.1_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kx/kx",
         "files": null,
-        "sha256": "159b7ab35286651bba9c568b712704087e07da294f21f5e712929985ef248e11",
-        "url": "https://github.com/jzills/kx/releases/download/v0.15.0/kx_v0.15.0_darwin_amd64.tar.gz"
+        "sha256": "5bc8ab6455a2a5105ddacb11ab6523334a76ef899ab011b2d3d94a556a098916",
+        "url": "https://github.com/jzills/kx/releases/download/v0.15.1/kx_v0.15.1_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kx/kx",
         "files": null,
-        "sha256": "3e188942ce4b1c1c1ea7687069cc0572b8d58344f8a1bc2fd47a83f82b756d1e",
-        "url": "https://github.com/jzills/kx/releases/download/v0.15.0/kx_v0.15.0_linux_amd64.tar.gz"
+        "sha256": "19cc975ee9aeed099cf905eb37bea8a19c3f4c449454fcfba20d8edcae228bd9",
+        "url": "https://github.com/jzills/kx/releases/download/v0.15.1/kx_v0.15.1_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.15.0"
+    "version": "v0.15.1"
   },
   "iexec": {
     "description": "Interactive selection tool for `kubectl exec`",
@@ -8618,8 +8618,8 @@
             "to": "."
           }
         ],
-        "sha256": "5c2e2ccaa751e2ad092424103741819c2c5d359f1dc6e72d3595b39976f097c5",
-        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.5/kubectl-kopiur_0.11.5_darwin_arm64.tar.gz"
+        "sha256": "008370d9c8670e00d063e79687d2c17410a3a2ba8df4b69e9a9b0598fbc83c03",
+        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.6/kubectl-kopiur_0.11.6_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kopiur",
@@ -8633,8 +8633,8 @@
             "to": "."
           }
         ],
-        "sha256": "23af7bd55a2fd1a90c83355f09f18a91a1b6be234ab1787de8d3019a43f7391d",
-        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.5/kubectl-kopiur_0.11.5_linux_arm64.tar.gz"
+        "sha256": "6933cbafb9167690ffc8f83a5f870ae0230b748a5bde3c5c8239b07a819c1d04",
+        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.6/kubectl-kopiur_0.11.6_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kopiur",
@@ -8648,8 +8648,8 @@
             "to": "."
           }
         ],
-        "sha256": "fa62121ccbd0394a5514a8fac861ed558032f6f6623fbb5c0cc2d1acc6d01af4",
-        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.5/kubectl-kopiur_0.11.5_darwin_amd64.tar.gz"
+        "sha256": "fc3f449c7ae5846a9e219f6b5a6bf50260001e38120f9c9b9ef0672c4ddbc478",
+        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.6/kubectl-kopiur_0.11.6_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kopiur",
@@ -8663,11 +8663,11 @@
             "to": "."
           }
         ],
-        "sha256": "88c2b23c6eb0b851fdc9bb02a7bae4f233b60f765e5050d8adc59229223b3a3d",
-        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.5/kubectl-kopiur_0.11.5_linux_amd64.tar.gz"
+        "sha256": "d0b65853a25bd2288dd81ca00f5396861c3419af79c411e43e833538000833ad",
+        "url": "https://github.com/home-operations/kopiur/releases/download/0.11.6/kubectl-kopiur_0.11.6_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.11.5"
+    "version": "v0.11.6"
   },
   "kor": {
     "description": "Kor is a tool to discover unused K8s resources.",
@@ -17557,29 +17557,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-udp_forward",
         "files": null,
-        "sha256": "487842487e4adea7b966fd36224fc52689668c0862aec0ff19c4691a54dbf517",
-        "url": "https://github.com/Hexay/kubectl-udp-forward/releases/download/v0.3.0/kubectl-udp-forward_v0.3.0_darwin_arm64.tar.gz"
+        "sha256": "7f7c3bccb592265c18ac2d4fedd515dbc79f60490bac3de63e0fb480d36bd415",
+        "url": "https://github.com/Hexay/kubectl-udp-forward/releases/download/v0.4.0/kubectl-udp-forward_v0.4.0_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-udp_forward",
         "files": null,
-        "sha256": "ba8d7ee23365d7213af041da800607e82a400af6a0a44ca5a27b02861906ad3a",
-        "url": "https://github.com/Hexay/kubectl-udp-forward/releases/download/v0.3.0/kubectl-udp-forward_v0.3.0_linux_arm64.tar.gz"
+        "sha256": "379abaa58ae7a0e872dcd6cef4a5eaee43d7d096eed927e1378f2b1a6f607ed7",
+        "url": "https://github.com/Hexay/kubectl-udp-forward/releases/download/v0.4.0/kubectl-udp-forward_v0.4.0_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-udp_forward",
         "files": null,
-        "sha256": "3bb85e9c446734600ac980d9f52c9e1b7416f43accf3747cda54df51fc4973f1",
-        "url": "https://github.com/Hexay/kubectl-udp-forward/releases/download/v0.3.0/kubectl-udp-forward_v0.3.0_darwin_amd64.tar.gz"
+        "sha256": "e8a5603d5f77edb519931eac0cd06bb27db4d5aab3c13776bfcc13a2fc3a1e81",
+        "url": "https://github.com/Hexay/kubectl-udp-forward/releases/download/v0.4.0/kubectl-udp-forward_v0.4.0_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-udp_forward",
         "files": null,
-        "sha256": "742972c1a782d48b26e6c8f2fccd384495a382ad4baa27019484b7388e017470",
-        "url": "https://github.com/Hexay/kubectl-udp-forward/releases/download/v0.3.0/kubectl-udp-forward_v0.3.0_linux_amd64.tar.gz"
+        "sha256": "1c369560660355e2c8b0c10dcd534dd9b00861c3fd74e78702e445e2364da6cc",
+        "url": "https://github.com/Hexay/kubectl-udp-forward/releases/download/v0.4.0/kubectl-udp-forward_v0.4.0_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.3.0"
+    "version": "v0.4.0"
   },
   "unitconv": {
     "description": "Convert resource quantities between units",

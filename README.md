@@ -476,7 +476,7 @@ revision matches.
 <details>
 <summary><strong>can-i-lose-data</strong> — Find PVCs a credential can destroy beyond recovery</summary>
 
-- **Version**: v0.6.0
+- **Version**: v0.7.0
 - **Homepage**: https://github.com/mochiwright/can-i-lose-data
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#can-i-lose-data`
@@ -1862,7 +1862,7 @@ revision matches.
 <details>
 <summary><strong>idx</strong> — Select resources by index instead of typing names</summary>
 
-- **Version**: v0.15.0
+- **Version**: v0.15.1
 - **Homepage**: https://github.com/jzills/kx
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#idx`
@@ -2280,7 +2280,7 @@ revision matches.
 <details>
 <summary><strong>kopiur</strong> — Operate the kopiur backup operator</summary>
 
-- **Version**: v0.11.5
+- **Version**: v0.11.6
 - **Homepage**: https://kopiur.home-operations.com/cli/
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#kopiur`
@@ -4458,7 +4458,7 @@ revision matches.
 <details>
 <summary><strong>udp-forward</strong> — Forward UDP to pods, even to loopback listeners</summary>
 
-- **Version**: v0.3.0
+- **Version**: v0.4.0
 - **Homepage**: https://github.com/Hexay/kubectl-udp-forward
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#udp-forward`
