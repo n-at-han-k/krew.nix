@@ -421,7 +421,7 @@ revision matches.
 <details>
 <summary><strong>broadcast</strong> — Send an HTTP request to every ready pod</summary>
 
-- **Version**: v0.1.2
+- **Version**: v0.1.3
 - **Homepage**: https://github.com/kumarprabhashanand/pod-broadcast
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#broadcast`
@@ -531,7 +531,7 @@ revision matches.
 <details>
 <summary><strong>cfgd</strong> — Manage cfgd modules on pods and workloads.</summary>
 
-- **Version**: v0.12.1
+- **Version**: v0.13.0
 - **Homepage**: https://github.com/tj-smith47/cfgd
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#cfgd`

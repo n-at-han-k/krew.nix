@@ -1334,8 +1334,8 @@
             "to": "."
           }
         ],
-        "sha256": "a4634124c11cf00b2776c450f5f8605a14977b87141c8f11c7c44d431582a380",
-        "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.2/kubectl-broadcast_v0.1.2_darwin_arm64.tar.gz"
+        "sha256": "0ce89db377310baa71021829e6df940b500b70931dda77a9fc112c15cce33226",
+        "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.3/kubectl-broadcast_v0.1.3_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-broadcast",
@@ -1349,8 +1349,8 @@
             "to": "."
           }
         ],
-        "sha256": "f11a6e8b5187f28326e4378d4759a030766e68428b81c2b646a1216d4bcebc99",
-        "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.2/kubectl-broadcast_v0.1.2_linux_arm64.tar.gz"
+        "sha256": "73aefbb29fb053c381b6e5aa3eb99d1487d30c94d93c870bee294ae0fde0270a",
+        "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.3/kubectl-broadcast_v0.1.3_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-broadcast",
@@ -1364,8 +1364,8 @@
             "to": "."
           }
         ],
-        "sha256": "95ae01fec438020552492b9c8760110bee42cc76c78f80d4ba52408531684547",
-        "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.2/kubectl-broadcast_v0.1.2_darwin_amd64.tar.gz"
+        "sha256": "47f7c300440fe6ed4becf0c42cd53c22f0c25d142c0b65285b5bd0fd66c7b61a",
+        "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.3/kubectl-broadcast_v0.1.3_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-broadcast",
@@ -1379,11 +1379,11 @@
             "to": "."
           }
         ],
-        "sha256": "4b3fcfbca3ec99eb3b858824398348ce85d94cf35c550b803ffff6b50a1af54d",
-        "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.2/kubectl-broadcast_v0.1.2_linux_amd64.tar.gz"
+        "sha256": "fed66ac00957f8ed9d93326229a14f3974b4067dc396596985a3343650c7babc",
+        "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.3/kubectl-broadcast_v0.1.3_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.1.2"
+    "version": "v0.1.3"
   },
   "browse-pvc": {
     "description": "Browse PVC contents from the command line.",
@@ -1750,8 +1750,8 @@
             "to": "."
           }
         ],
-        "sha256": "df31e4800a9716b455f0c3ecaeb585e2a9234e29a96c0600d46dd6d24b05bd94",
-        "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.12.1/cfgd-0.12.1-darwin-arm64.tar.gz"
+        "sha256": "175c8c020f4794b3c4921c343f042efa42e4a795bf62f682b9dd1b530e727683",
+        "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.13.0/cfgd-0.13.0-darwin-arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "cfgd",
@@ -1769,8 +1769,8 @@
             "to": "."
           }
         ],
-        "sha256": "c0ace431d783f6c74b0f641ace95c952db12ac7cad550343afc02c953ae08b54",
-        "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.12.1/cfgd-0.12.1-linux-arm64.tar.gz"
+        "sha256": "d325534d638dea4fdb9b518fd738c5e721d444698f011e7670422c2821247649",
+        "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.13.0/cfgd-0.13.0-linux-arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "cfgd",
@@ -1788,8 +1788,8 @@
             "to": "."
           }
         ],
-        "sha256": "73c6c7778f55587126e429d13f5083187429f4b10bdab2c4c66fbf3a5ae9a0c7",
-        "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.12.1/cfgd-0.12.1-darwin-amd64.tar.gz"
+        "sha256": "da262ff6fa2e9ae6685166ca562b7cab840c5a90f3b17a08571f6d8ffa1a9bc0",
+        "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.13.0/cfgd-0.13.0-darwin-amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "cfgd",
@@ -1807,11 +1807,11 @@
             "to": "."
           }
         ],
-        "sha256": "da2cc89946c20b423207d45dbddee74dabd473e9daa3c95b532ba71368498300",
-        "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.12.1/cfgd-0.12.1-linux-amd64.tar.gz"
+        "sha256": "c46d7ff8fa0da200b27d976ec748152d2fdbf3b10bed7c26c8135f0bf227a9cb",
+        "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.13.0/cfgd-0.13.0-linux-amd64.tar.gz"
       }
     },
-    "version": "v0.12.1"
+    "version": "v0.13.0"
   },
   "change-ns": {
     "description": "View or change the current namespace via kubectl.",
