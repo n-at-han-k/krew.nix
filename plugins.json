@@ -317,29 +317,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-aibom",
         "files": null,
-        "sha256": "bcc7c25b0c21fc462067aba5b6eb5a7057dc4d30f2701b0277d393e5948a39e9",
-        "url": "https://github.com/GoogleCloudPlatform/k8s-aibom/releases/download/v1.7.0/kubectl-aibom_v1.7.0_darwin_arm64.tar.gz"
+        "sha256": "5a28d384d14a67330f156fbf9af4f2d1f933b4e35c2e76f33fdbdcd5c009715a",
+        "url": "https://github.com/GoogleCloudPlatform/k8s-aibom/releases/download/v1.7.1/kubectl-aibom_v1.7.1_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-aibom",
         "files": null,
-        "sha256": "795169cd3a8359643d50cbe9d6fe67372a9ad4a220b3c6c0433f31657ea9832e",
-        "url": "https://github.com/GoogleCloudPlatform/k8s-aibom/releases/download/v1.7.0/kubectl-aibom_v1.7.0_linux_arm64.tar.gz"
+        "sha256": "fd7b7dafd4abe24989fba880afb49ceb1cb981e3ea7723c9d1ac61a54c2ad125",
+        "url": "https://github.com/GoogleCloudPlatform/k8s-aibom/releases/download/v1.7.1/kubectl-aibom_v1.7.1_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-aibom",
         "files": null,
-        "sha256": "c9114f6c068bbe27b93b996049f25f498af4a530911fdd591eeed7267299a254",
-        "url": "https://github.com/GoogleCloudPlatform/k8s-aibom/releases/download/v1.7.0/kubectl-aibom_v1.7.0_darwin_amd64.tar.gz"
+        "sha256": "b8e20c54cb2be243396a06cd5f9450e20e891d057f9d9521f069379bcd1a80c0",
+        "url": "https://github.com/GoogleCloudPlatform/k8s-aibom/releases/download/v1.7.1/kubectl-aibom_v1.7.1_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-aibom",
         "files": null,
-        "sha256": "5e1ca42bc2a7a1cb7787d33518e54bea84b9cc374effd7ecde97a84bf1e3d4f2",
-        "url": "https://github.com/GoogleCloudPlatform/k8s-aibom/releases/download/v1.7.0/kubectl-aibom_v1.7.0_linux_amd64.tar.gz"
+        "sha256": "6a08ef968f0d59cd44e8f8a005fdcfdd4628181a07dff5f64ef536b9edef4f0f",
+        "url": "https://github.com/GoogleCloudPlatform/k8s-aibom/releases/download/v1.7.1/kubectl-aibom_v1.7.1_linux_amd64.tar.gz"
       }
     },
-    "version": "v1.7.0"
+    "version": "v1.7.1"
   },
   "aks": {
     "description": "Interact with and debug AKS clusters",
@@ -10626,8 +10626,8 @@
             "to": "."
           }
         ],
-        "sha256": "86a5089345baaa32ba5f8cbf7f52201eb222d19d187d55ebde7fde2f2dcc6520",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.38/kubectl-mtv-v0.3.38-darwin-arm64.tar.gz"
+        "sha256": "3a613af95d37d05b62183103c2560e7964ce45acebd3e83b910b6f1173fc4aef",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.39/kubectl-mtv-v0.3.39-darwin-arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-mtv",
@@ -10641,8 +10641,8 @@
             "to": "."
           }
         ],
-        "sha256": "3472a747c3cd9b866ca1364ffa5c07697225a1739c9f972542c40fe3832afb57",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.38/kubectl-mtv-v0.3.38-linux-arm64.tar.gz"
+        "sha256": "576d1263385b8db02b6f4ed8e1e295bb1c715110cdb67df0b7ac51db736d8712",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.39/kubectl-mtv-v0.3.39-linux-arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-mtv",
@@ -10656,8 +10656,8 @@
             "to": "."
           }
         ],
-        "sha256": "330d1dfd5ca6b47f574312b6ac231387618538c4993faad99bf181bdd2c1ddbb",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.38/kubectl-mtv-v0.3.38-darwin-amd64.tar.gz"
+        "sha256": "42da5b22ea3e877bb8d86f99d93f10ec44c54a864f4f8e3d85270a874c6b8268",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.39/kubectl-mtv-v0.3.39-darwin-amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-mtv",
@@ -10671,11 +10671,11 @@
             "to": "."
           }
         ],
-        "sha256": "14cd3d983d9951a39b9e0a317348e911e0bb428fa63c09e41ec64ac96a60a4d9",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.38/kubectl-mtv-v0.3.38-linux-amd64.tar.gz"
+        "sha256": "6e23d3ad5d85d0930b3be220a80b58f836a0f824bd9f71789cba41cd4b1bddc9",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.39/kubectl-mtv-v0.3.39-linux-amd64.tar.gz"
       }
     },
-    "version": "v0.3.38"
+    "version": "v0.3.39"
   },
   "mtv-metrics": {
     "description": "Query Prometheus/Thanos metrics for Kubernetes MTV/Forklift",
@@ -16473,8 +16473,8 @@
             "to": "."
           }
         ],
-        "sha256": "0b55c67a9bc3f4c87fe25ef54a7009e27d92199fe1b4f0d4b6360740353ea724",
-        "url": "https://github.com/bergerx/kubectl-status/releases/download/v0.7.30/status_darwin_arm64.tar.gz"
+        "sha256": "62e8e90b48ab20149e5ddaf4ca526ad8fb8dad43121d1824554ade6c670c5030",
+        "url": "https://github.com/bergerx/kubectl-status/releases/download/v0.7.31/status_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "status",
@@ -16488,8 +16488,8 @@
             "to": "."
           }
         ],
-        "sha256": "b844b15b666b05c679059a8772aaaa794caad0272f5d335a6b64f2a20dfe41e2",
-        "url": "https://github.com/bergerx/kubectl-status/releases/download/v0.7.30/status_linux_arm64.tar.gz"
+        "sha256": "403ae1e787a73734cd371c27d6b1069447ea82a2afe4c0881b3078e42e286c07",
+        "url": "https://github.com/bergerx/kubectl-status/releases/download/v0.7.31/status_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "status",
@@ -16503,8 +16503,8 @@
             "to": "."
           }
         ],
-        "sha256": "72ae52088a15eddb109c0473f0a3c714ac6e7fd9a95e56c1b80079652612ec12",
-        "url": "https://github.com/bergerx/kubectl-status/releases/download/v0.7.30/status_darwin_amd64.tar.gz"
+        "sha256": "76e588c18730970a839bbfadbc2476b150447eaf50f4d605f8539a865794f721",
+        "url": "https://github.com/bergerx/kubectl-status/releases/download/v0.7.31/status_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "status",
@@ -16518,11 +16518,11 @@
             "to": "."
           }
         ],
-        "sha256": "0fffa4cb96226fccdbe89554b8c9ebf2512602e6b463f952294877ee0c75184c",
-        "url": "https://github.com/bergerx/kubectl-status/releases/download/v0.7.30/status_linux_amd64.tar.gz"
+        "sha256": "53ed499a00a94514219b5f8b15a37a80c0bfe817bc65d738e8a854d43e181ed2",
+        "url": "https://github.com/bergerx/kubectl-status/releases/download/v0.7.31/status_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.7.30"
+    "version": "v0.7.31"
   },
   "stern": {
     "description": "Multi pod and container log tailing",
@@ -17696,8 +17696,8 @@
             "to": "."
           }
         ],
-        "sha256": "48028a73f61ed65ef4edcfe075a351bf5dc1bc3545bf83fc70cc2a42a0dcf08f",
-        "url": "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.1.7/kube-upgrade-check_0.1.7_darwin_arm64.tar.gz"
+        "sha256": "0bb267d28ef103f6450814efa5e930bf2599915baa511d60aec2f32fafd1ba8b",
+        "url": "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.2.0/kube-upgrade-check_0.2.0_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kube-upgrade-check",
@@ -17711,8 +17711,8 @@
             "to": "."
           }
         ],
-        "sha256": "749a3d80f3f2ad17c031872ab83d80f5aa9945cbf88977bb661deead7a16f491",
-        "url": "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.1.7/kube-upgrade-check_0.1.7_linux_arm64.tar.gz"
+        "sha256": "a979156b217ca0ece8aa49af07b4ff022abdc305bf6cc6b4a2f4531bb49a23e5",
+        "url": "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.2.0/kube-upgrade-check_0.2.0_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kube-upgrade-check",
@@ -17726,8 +17726,8 @@
             "to": "."
           }
         ],
-        "sha256": "00205fad03087328ace0027635ab47511eb0d86bb5a3990d9acc0566c7e2cd61",
-        "url": "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.1.7/kube-upgrade-check_0.1.7_darwin_amd64.tar.gz"
+        "sha256": "26f7f9d87849ad79b8d807aa73020f6ea0a46be90a3aedbaf103c21c0a5f977e",
+        "url": "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.2.0/kube-upgrade-check_0.2.0_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kube-upgrade-check",
@@ -17741,11 +17741,11 @@
             "to": "."
           }
         ],
-        "sha256": "f6460dface4871a81d8992108f4e6163763d495a185ec41334bdc5e86b2ed752",
-        "url": "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.1.7/kube-upgrade-check_0.1.7_linux_amd64.tar.gz"
+        "sha256": "95590534f63157f5a6f2548f3100acdfa3675a99352acc83f1bfc0dc936c1057",
+        "url": "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.2.0/kube-upgrade-check_0.2.0_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.1.7"
+    "version": "v0.2.0"
   },
   "validate": {
     "description": "Validation of resources for native Kubernetes types and CRDs.",
@@ -17825,8 +17825,8 @@
             "to": "."
           }
         ],
-        "sha256": "71f50031f95b664598743498626e8c6d915298f94cd57af2cc14a1e3ddadc8dd",
-        "url": "https://github.com/oam-dev/kubevela/releases/download/v1.11.2/kubectl-vela-v1.11.2-darwin-amd64.tar.gz"
+        "sha256": "7bf8b4064f4e35cee05fc2fd4eab692a9e3325b894ce482dd6085cdf18a2c68a",
+        "url": "https://github.com/oam-dev/kubevela/releases/download/v1.12.0/kubectl-vela-v1.12.0-darwin-amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-vela",
@@ -17840,11 +17840,11 @@
             "to": "."
           }
         ],
-        "sha256": "a2a623eb0c62dbfdff6da56bd165b99ec884532f4bfaef118a8300ded36f6b4e",
-        "url": "https://github.com/oam-dev/kubevela/releases/download/v1.11.2/kubectl-vela-v1.11.2-linux-amd64.tar.gz"
+        "sha256": "25360abd2a8763dc3e2721236446f75c07d32b69991997433a87ae638c6fffee",
+        "url": "https://github.com/oam-dev/kubevela/releases/download/v1.12.0/kubectl-vela-v1.12.0-linux-amd64.tar.gz"
       }
     },
-    "version": "v1.11.2"
+    "version": "v1.12.0"
   },
   "view-allocations": {
     "description": "List allocations per resources, nodes, pods.",

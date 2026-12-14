@@ -157,7 +157,7 @@ revision matches.
 <details>
 <summary><strong>aibom</strong> — Read, summarize, and verify AIBOM resources</summary>
 
-- **Version**: v1.7.0
+- **Version**: v1.7.1
 - **Homepage**: https://github.com/GoogleCloudPlatform/k8s-aibom
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#aibom`
@@ -2764,7 +2764,7 @@ revision matches.
 <details>
 <summary><strong>mtv</strong> — Migrate VMs to KubeVirt using Forklift</summary>
 
-- **Version**: v0.3.38
+- **Version**: v0.3.39
 - **Homepage**: https://github.com/yaacov/kubectl-mtv
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#mtv`
@@ -4183,7 +4183,7 @@ revision matches.
 <details>
 <summary><strong>status</strong> — Show status of Kubernetes resources at a glance.</summary>
 
-- **Version**: v0.7.30
+- **Version**: v0.7.31
 - **Homepage**: https://github.com/bergerx/kubectl-status
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#status`
@@ -4502,7 +4502,7 @@ revision matches.
 <details>
 <summary><strong>upgrade-check</strong> — Find what breaks before you upgrade</summary>
 
-- **Version**: v0.1.7
+- **Version**: v0.2.0
 - **Homepage**: https://github.com/runtimez-com/kube-upgrade-check
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#upgrade-check`
@@ -4535,7 +4535,7 @@ revision matches.
 <details>
 <summary><strong>vela</strong> — Easily interact with KubeVela</summary>
 
-- **Version**: v1.11.2
+- **Version**: v1.12.0
 - **Homepage**: https://kubevela.io
 - **Platforms**: x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#vela`
