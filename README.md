@@ -64,7 +64,7 @@ revision matches.
 
 <!-- BEGIN GENERATED PLUGIN LIST -->
 
-439 plugins.
+442 plugins.
 
 <details>
 <summary><strong>access-matrix</strong> — Show an RBAC access matrix for server resources</summary>
@@ -408,6 +408,17 @@ revision matches.
 
 </details>
 <details>
+<summary><strong>bind</strong> — Bind a service provider's APIs into your cluster</summary>
+
+- **Version**: v2.0.0
+- **Homepage**: https://github.com/kbind-dev/kbind
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#bind`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#bind`, then `kubectl bind`
+- **Binary**: `kubectl-bind`
+
+</details>
+<details>
 <summary><strong>blame</strong> — Show who edited resource fields.</summary>
 
 - **Version**: v0.1.1
@@ -691,6 +702,17 @@ revision matches.
 - **Run**: `nix run github:n-at-han-k/krew.nix#cnf`
 - **Install**: `nix profile install github:n-at-han-k/krew.nix#cnf`, then `kubectl cnf`
 - **Binary**: `kubectl-cnf`
+
+</details>
+<details>
+<summary><strong>cnmsql</strong> — Manage MySQL clusters run by the CNMSQL operator</summary>
+
+- **Version**: v0.11.0
+- **Homepage**: https://cnmsql.co
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#cnmsql`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#cnmsql`, then `kubectl cnmsql`
+- **Binary**: `kubectl-cnmsql`
 
 </details>
 <details>
@@ -980,6 +1002,17 @@ revision matches.
 
 </details>
 <details>
+<summary><strong>crossplane-doctor</strong> — Find and unstick stuck Crossplane resources</summary>
+
+- **Version**: v0.6.0
+- **Homepage**: https://github.com/efekaya-devops/crossplane-doctor
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#crossplane-doctor`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#crossplane-doctor`, then `kubectl crossplane-doctor`
+- **Binary**: `kubectl-crossplane_doctor`
+
+</details>
+<details>
 <summary><strong>crust-gather</strong> — Collect cluster state and serve it via an API server</summary>
 
 - **Version**: v0.18.2
@@ -1081,7 +1114,7 @@ revision matches.
 <details>
 <summary><strong>cwide</strong> — Customize wide kubectl get output</summary>
 
-- **Version**: v0.9.6
+- **Version**: v0.9.7
 - **Homepage**: https://github.com/reborn1867/kubectl-cwide
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#cwide`
@@ -2346,7 +2379,7 @@ revision matches.
 <details>
 <summary><strong>ktop</strong> — A top tool to display workload metrics</summary>
 
-- **Version**: v0.8.0
+- **Version**: v0.8.1
 - **Homepage**: https://github.com/vladimirvivien/ktop
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#ktop`

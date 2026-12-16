@@ -1287,6 +1287,37 @@
     },
     "version": "v0.3.0"
   },
+  "bind": {
+    "description": "Bind a service provider's APIs into your cluster",
+    "homepage": "https://github.com/kbind-dev/kbind",
+    "systems": {
+      "aarch64-darwin": {
+        "bin": "kubectl-bind",
+        "files": null,
+        "sha256": "22cdeab658067723128a0cfdf70ce9fd391d4abecb9991634b4bd7aa7e4048aa",
+        "url": "https://github.com/kbind-dev/kbind/releases/download/v2.0.0/kubectl-bind_v2.0.0_darwin_arm64.tar.gz"
+      },
+      "aarch64-linux": {
+        "bin": "kubectl-bind",
+        "files": null,
+        "sha256": "3281149f52cb445b5159efa22aa704931795c927c301edca74c772279ef5c83e",
+        "url": "https://github.com/kbind-dev/kbind/releases/download/v2.0.0/kubectl-bind_v2.0.0_linux_arm64.tar.gz"
+      },
+      "x86_64-darwin": {
+        "bin": "kubectl-bind",
+        "files": null,
+        "sha256": "71f1500bc489664f0fc14d2693973a7cf7eeee05b74095fbdfc29fe0cea1b630",
+        "url": "https://github.com/kbind-dev/kbind/releases/download/v2.0.0/kubectl-bind_v2.0.0_darwin_amd64.tar.gz"
+      },
+      "x86_64-linux": {
+        "bin": "kubectl-bind",
+        "files": null,
+        "sha256": "339f0abbe3885c3d8625a530ec9dc8c3d86c78d60775d209689f46c0241d9c5a",
+        "url": "https://github.com/kbind-dev/kbind/releases/download/v2.0.0/kubectl-bind_v2.0.0_linux_amd64.tar.gz"
+      }
+    },
+    "version": "v2.0.0"
+  },
   "blame": {
     "description": "Show who edited resource fields.",
     "homepage": "https://github.com/knight42/kubectl-blame",
@@ -2424,6 +2455,37 @@
       }
     },
     "version": "v0.0.7"
+  },
+  "cnmsql": {
+    "description": "Manage MySQL clusters run by the CNMSQL operator",
+    "homepage": "https://cnmsql.co",
+    "systems": {
+      "aarch64-darwin": {
+        "bin": "kubectl-cnmsql",
+        "files": null,
+        "sha256": "6249f1cf8944d51ced565715e8a0b9653c2ec9e816c8c89e49b9058a8efc32a0",
+        "url": "https://github.com/cnmsql/cnmsql/releases/download/v0.11.0/kubectl-cnmsql_0.11.0_darwin_arm64.tar.gz"
+      },
+      "aarch64-linux": {
+        "bin": "kubectl-cnmsql",
+        "files": null,
+        "sha256": "1fa88f458734298e062ce8e26c4339a05169f3ed75f2fb641f975562e5886c9d",
+        "url": "https://github.com/cnmsql/cnmsql/releases/download/v0.11.0/kubectl-cnmsql_0.11.0_linux_arm64.tar.gz"
+      },
+      "x86_64-darwin": {
+        "bin": "kubectl-cnmsql",
+        "files": null,
+        "sha256": "818dcea309460554b1f7fefccae0cbf252fde9afeb0c5b5eb41328970e445b5d",
+        "url": "https://github.com/cnmsql/cnmsql/releases/download/v0.11.0/kubectl-cnmsql_0.11.0_darwin_amd64.tar.gz"
+      },
+      "x86_64-linux": {
+        "bin": "kubectl-cnmsql",
+        "files": null,
+        "sha256": "c4e241d9f6e51c47118458375812577eab0d5ec472bd891be82bfb9962c95ea2",
+        "url": "https://github.com/cnmsql/cnmsql/releases/download/v0.11.0/kubectl-cnmsql_0.11.0_linux_amd64.tar.gz"
+      }
+    },
+    "version": "v0.11.0"
   },
   "cnp-viz": {
     "description": "Visualize Cilium Network Policies without leaving the terminal",
@@ -3654,6 +3716,73 @@
     },
     "version": "v0.0.3"
   },
+  "crossplane-doctor": {
+    "description": "Find and unstick stuck Crossplane resources",
+    "homepage": "https://github.com/efekaya-devops/crossplane-doctor",
+    "systems": {
+      "aarch64-darwin": {
+        "bin": "crossplane-doctor",
+        "files": [
+          {
+            "from": "crossplane-doctor",
+            "to": "."
+          },
+          {
+            "from": "LICENSE",
+            "to": "."
+          }
+        ],
+        "sha256": "071019241a2e2113800a1094fd4da9f234722fb2c2b527a68f188a88b0707fd5",
+        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.6.0/crossplane-doctor_v0.6.0_darwin_arm64.tar.gz"
+      },
+      "aarch64-linux": {
+        "bin": "crossplane-doctor",
+        "files": [
+          {
+            "from": "crossplane-doctor",
+            "to": "."
+          },
+          {
+            "from": "LICENSE",
+            "to": "."
+          }
+        ],
+        "sha256": "2fea93ce22d4563323da8ca98a23be9e45721a152db3bdb597963cf29a8f4cc3",
+        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.6.0/crossplane-doctor_v0.6.0_linux_arm64.tar.gz"
+      },
+      "x86_64-darwin": {
+        "bin": "crossplane-doctor",
+        "files": [
+          {
+            "from": "crossplane-doctor",
+            "to": "."
+          },
+          {
+            "from": "LICENSE",
+            "to": "."
+          }
+        ],
+        "sha256": "12d6c8d22c034e6a2e63984e0799d1a57db366a036d9d50fddfe80cc4618f2e8",
+        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.6.0/crossplane-doctor_v0.6.0_darwin_amd64.tar.gz"
+      },
+      "x86_64-linux": {
+        "bin": "crossplane-doctor",
+        "files": [
+          {
+            "from": "crossplane-doctor",
+            "to": "."
+          },
+          {
+            "from": "LICENSE",
+            "to": "."
+          }
+        ],
+        "sha256": "1b1ef222ac6c7036576e3fb465c8d74daac20106282ddcacd099c56df64efac2",
+        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.6.0/crossplane-doctor_v0.6.0_linux_amd64.tar.gz"
+      }
+    },
+    "version": "v0.6.0"
+  },
   "crust-gather": {
     "description": "Collect cluster state and serve it via an API server",
     "homepage": "https://github.com/crust-gather/crust-gather",
@@ -4109,8 +4238,8 @@
             "to": "."
           }
         ],
-        "sha256": "5ef9f6320ebe084608371ae3498684b070cfb1f88021ccc01df0e7aedff86f37",
-        "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.6/kubectl-cwide_Darwin_arm64.tar.gz"
+        "sha256": "63a0376aa40b5128c313e360540069812de5f8a21d720c204cd46db54f638828",
+        "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.7/kubectl-cwide_Darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-cwide",
@@ -4124,8 +4253,8 @@
             "to": "."
           }
         ],
-        "sha256": "8a689f7e99cf458e03d5634685557d5fb0bc0635eaf3ac263ecc6b92fe95031a",
-        "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.6/kubectl-cwide_Linux_arm64.tar.gz"
+        "sha256": "c3fa94cf46cc1997bb21f7916794e9034ad9940256581a75e9801409fedc4683",
+        "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.7/kubectl-cwide_Linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-cwide",
@@ -4139,8 +4268,8 @@
             "to": "."
           }
         ],
-        "sha256": "7ef1d4fcf16b50b30660fa5684ab7ecc51db2108118118ff7c3e7fbc47e9ae10",
-        "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.6/kubectl-cwide_Darwin_x86_64.tar.gz"
+        "sha256": "5d824bbaddc01a22123767b78fe647f189bf87be2d09a027a1d68ff43527af1c",
+        "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.7/kubectl-cwide_Darwin_x86_64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-cwide",
@@ -4154,11 +4283,11 @@
             "to": "."
           }
         ],
-        "sha256": "1539099cb4343125410b32577de6e3a2c9f1634f318f8383a47a5268e510447a",
-        "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.6/kubectl-cwide_Linux_x86_64.tar.gz"
+        "sha256": "8caf0058e48b7725a6a7dfd12854c0017e9071b11ebc64ef67f45cfc72e818ca",
+        "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.7/kubectl-cwide_Linux_x86_64.tar.gz"
       }
     },
-    "version": "v0.9.6"
+    "version": "v0.9.7"
   },
   "cyclonus": {
     "description": "NetworkPolicy analysis tool suite",
@@ -8927,29 +9056,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-ktop",
         "files": null,
-        "sha256": "a40f3e04185f7f30fbae585a963df55acd846921f36d383f4cb5da31c424ed15",
-        "url": "https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/kubectl-ktop_v0.8.0_darwin_arm64.tar.gz"
+        "sha256": "9ce23b5dbe49710b9b7af29c4d02aad99df298b7c5850a71f53983df090eef52",
+        "url": "https://github.com/vladimirvivien/ktop/releases/download/v0.8.1/kubectl-ktop_v0.8.1_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-ktop",
         "files": null,
-        "sha256": "2a5bae397d845f5bea2b88027ecf5e8cd6ebb2f049c3233f127f281f943252c4",
-        "url": "https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/kubectl-ktop_v0.8.0_linux_arm64.tar.gz"
+        "sha256": "d16e741b09b4449b68f326a30fb5fd81798298bc2447bc5885287be876c694e2",
+        "url": "https://github.com/vladimirvivien/ktop/releases/download/v0.8.1/kubectl-ktop_v0.8.1_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-ktop",
         "files": null,
-        "sha256": "7da87c13a8ea8f2be34f9b6f3d26394b317d40b51a4d1ad360680fb99d141fe0",
-        "url": "https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/kubectl-ktop_v0.8.0_darwin_amd64.tar.gz"
+        "sha256": "96c5758919b1bfc4929872da2f3b6f3f3fc0ad0cad084cbaea444baa3cfaf57b",
+        "url": "https://github.com/vladimirvivien/ktop/releases/download/v0.8.1/kubectl-ktop_v0.8.1_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-ktop",
         "files": null,
-        "sha256": "b597f8c6703729939beaaa9597619c25844c33f924aa0acbc21ca00da7e760d4",
-        "url": "https://github.com/vladimirvivien/ktop/releases/download/v0.8.0/kubectl-ktop_v0.8.0_linux_amd64.tar.gz"
+        "sha256": "402f38c43b1a46c608c04c9ed2ca9f019fc0d5b62b50046afbfe6a0058b36a97",
+        "url": "https://github.com/vladimirvivien/ktop/releases/download/v0.8.1/kubectl-ktop_v0.8.1_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.8.0"
+    "version": "v0.8.1"
   },
   "kuberecord": {
     "description": "Query recorded state changes",
