@@ -1004,7 +1004,7 @@ revision matches.
 <details>
 <summary><strong>crossplane-doctor</strong> — Find and unstick stuck Crossplane resources</summary>
 
-- **Version**: v0.6.0
+- **Version**: v0.6.2
 - **Homepage**: https://github.com/efekaya-devops/crossplane-doctor
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#crossplane-doctor`
@@ -1587,7 +1587,7 @@ revision matches.
 <details>
 <summary><strong>fieldlord</strong> — Explain SSA field ownership, drift & clobber</summary>
 
-- **Version**: v0.1.7
+- **Version**: v0.1.8
 - **Homepage**: https://github.com/alexremn/kubectl-fieldlord
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#fieldlord`
@@ -1609,7 +1609,7 @@ revision matches.
 <details>
 <summary><strong>finalizer-doctor</strong> — Safely diagnose & clear stuck finalizers</summary>
 
-- **Version**: v0.1.10
+- **Version**: v0.1.11
 - **Homepage**: https://github.com/alexremn/finalizer-doctor
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#finalizer-doctor`
@@ -3556,7 +3556,7 @@ revision matches.
 <details>
 <summary><strong>radar</strong> — Cluster dashboard with topology and traffic maps</summary>
 
-- **Version**: v1.23.1
+- **Version**: v1.24.0
 - **Homepage**: https://github.com/skyhook-io/radar
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#radar`
@@ -3798,7 +3798,7 @@ revision matches.
 <details>
 <summary><strong>retina</strong> — Distributed network captures and telemetry</summary>
 
-- **Version**: v1.3.4
+- **Version**: v1.3.6
 - **Homepage**: https://github.com/microsoft/retina
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#retina`

@@ -3732,8 +3732,8 @@
             "to": "."
           }
         ],
-        "sha256": "071019241a2e2113800a1094fd4da9f234722fb2c2b527a68f188a88b0707fd5",
-        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.6.0/crossplane-doctor_v0.6.0_darwin_arm64.tar.gz"
+        "sha256": "1d61719f639141ab144f3b48c8fc19fccad16827f923d28d221bbcd6be57d2fc",
+        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.6.2/crossplane-doctor_v0.6.2_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "crossplane-doctor",
@@ -3747,8 +3747,8 @@
             "to": "."
           }
         ],
-        "sha256": "2fea93ce22d4563323da8ca98a23be9e45721a152db3bdb597963cf29a8f4cc3",
-        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.6.0/crossplane-doctor_v0.6.0_linux_arm64.tar.gz"
+        "sha256": "8010cf6b569cba1f2787658c788074babf617c7bd3e36e0bfb6841c8771854bb",
+        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.6.2/crossplane-doctor_v0.6.2_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "crossplane-doctor",
@@ -3762,8 +3762,8 @@
             "to": "."
           }
         ],
-        "sha256": "12d6c8d22c034e6a2e63984e0799d1a57db366a036d9d50fddfe80cc4618f2e8",
-        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.6.0/crossplane-doctor_v0.6.0_darwin_amd64.tar.gz"
+        "sha256": "c6a0d722528f973995be0faf7e601d4fcf99551e844856bbc2fe528537753a30",
+        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.6.2/crossplane-doctor_v0.6.2_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "crossplane-doctor",
@@ -3777,11 +3777,11 @@
             "to": "."
           }
         ],
-        "sha256": "1b1ef222ac6c7036576e3fb465c8d74daac20106282ddcacd099c56df64efac2",
-        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.6.0/crossplane-doctor_v0.6.0_linux_amd64.tar.gz"
+        "sha256": "653199a2d427054f4edf2d1c992f93cdc42b2dc3e23a246aa27190e07ca14f03",
+        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.6.2/crossplane-doctor_v0.6.2_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.6.0"
+    "version": "v0.6.2"
   },
   "crust-gather": {
     "description": "Collect cluster state and serve it via an API server",
@@ -6204,29 +6204,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-fieldlord",
         "files": null,
-        "sha256": "6272cbbadafa619ffdcf762f8efb87e37aed665f6837818eff3aedf692e004ea",
-        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.7/kubectl-fieldlord_darwin_arm64.tar.gz"
+        "sha256": "7de17d6a59dd58eb34d23ff31969d34a856a6bdd06d8a5841b6856fd16565d63",
+        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.8/kubectl-fieldlord_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-fieldlord",
         "files": null,
-        "sha256": "be2867d4d78e27b6a3f131aee9a7e06d9b719789c60e84a6bce13c497761f145",
-        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.7/kubectl-fieldlord_linux_arm64.tar.gz"
+        "sha256": "31322723af861e3bd68dc1b880502f8023a343b257e20e6c471d7305f0f7e6ee",
+        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.8/kubectl-fieldlord_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-fieldlord",
         "files": null,
-        "sha256": "236109991a459d9fb88bc98234de3263cafec763026f222bb048642505e9e896",
-        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.7/kubectl-fieldlord_darwin_amd64.tar.gz"
+        "sha256": "defa03d1537b5aadd75e675bbbe3c17cf5ca2ed6bfd38495795f74c243ace7db",
+        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.8/kubectl-fieldlord_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-fieldlord",
         "files": null,
-        "sha256": "00f198434d889c5e31d92ac99bfeb590a889dacabcf50e37870899401409b58e",
-        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.7/kubectl-fieldlord_linux_amd64.tar.gz"
+        "sha256": "70ea78fc11ca41a33e07e9eef968389b7b6d2e3324c088c8d0ecfc0d89a17511",
+        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.8/kubectl-fieldlord_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.1.7"
+    "version": "v0.1.8"
   },
   "fields": {
     "description": "Grep resources hierarchy by field name",
@@ -6260,29 +6260,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-finalizer_doctor",
         "files": null,
-        "sha256": "cdb7bf874f76a9d52b6ff0c5857c0a535ecc95045e845acb7966ea3d57d4a764",
-        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.10/finalizer-doctor_darwin_arm64.tar.gz"
+        "sha256": "dc7c60e47940b5790255220c653a080d775d3fda3248209fd54869ed7a41188e",
+        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.11/finalizer-doctor_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-finalizer_doctor",
         "files": null,
-        "sha256": "59d0dbf463e5b9262fbe83343816da13a4ec11e9509e41d79b27ce7709214432",
-        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.10/finalizer-doctor_linux_arm64.tar.gz"
+        "sha256": "b2364b7b70a54e9323a43a3e933720f0741dd186bc613f8d89fcd291d8cceab2",
+        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.11/finalizer-doctor_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-finalizer_doctor",
         "files": null,
-        "sha256": "27c594d0860dcdbaae44db9cc5e73c14f4f100ae7c46188a9f301a5f08eac9fe",
-        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.10/finalizer-doctor_darwin_amd64.tar.gz"
+        "sha256": "5ba488f61b7bd4fb020f55f4c986a3ea69ef2d2e839cef14d9102790abbb9175",
+        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.11/finalizer-doctor_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-finalizer_doctor",
         "files": null,
-        "sha256": "8a9776228629808cb699b9d9fb9120986af902a52824fa47b5d255d6c94c4802",
-        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.10/finalizer-doctor_linux_amd64.tar.gz"
+        "sha256": "0c4f4a7a671ee16be86fcd1ea50e4bc799a3b0a6bea340e4eefd00f943eec78a",
+        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.11/finalizer-doctor_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.1.10"
+    "version": "v0.1.11"
   },
   "finalizers": {
     "description": "Evicts the given pod",
@@ -13881,8 +13881,8 @@
             "to": "."
           }
         ],
-        "sha256": "9b7bb4970a7ee054f84a92719adc8e38302fd42032f333beba5539afbb204421",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.23.1/radar_v1.23.1_darwin_arm64.tar.gz"
+        "sha256": "ba2e4bbef4953696d5aa6959cbcf3713aa4a35da7dd94178eef419750ffbd626",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.0/radar_v1.24.0_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-radar",
@@ -13896,8 +13896,8 @@
             "to": "."
           }
         ],
-        "sha256": "f923346fe9896bad17947641a0e3e699e377684246293fdcee4929d79c44ffc0",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.23.1/radar_v1.23.1_linux_arm64.tar.gz"
+        "sha256": "692f80db82624ffb9f277be705632fbe1c740124b2ca72c78a4804cdd2c7b58e",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.0/radar_v1.24.0_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-radar",
@@ -13911,8 +13911,8 @@
             "to": "."
           }
         ],
-        "sha256": "edd99cf82a59ea73120ac53aa6e15ab71df8aafc6e116767b0aacd3dde6b4be9",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.23.1/radar_v1.23.1_darwin_amd64.tar.gz"
+        "sha256": "b9a10049582fae6347e3a3bcc2f4128e7284c951476bd5ecc04a4df15c99b797",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.0/radar_v1.24.0_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-radar",
@@ -13926,11 +13926,11 @@
             "to": "."
           }
         ],
-        "sha256": "5b5b37d4c93ce50f33e767fe67dcd0217300c21ee2717fb91caf93eb15fa21d1",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.23.1/radar_v1.23.1_linux_amd64.tar.gz"
+        "sha256": "b3b5e0190cf732ace86395a7052067f54943df56f33b14d91577460d550ce6ca",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.0/radar_v1.24.0_linux_amd64.tar.gz"
       }
     },
-    "version": "v1.23.1"
+    "version": "v1.24.0"
   },
   "ray": {
     "description": "Ray kubectl plugin",
@@ -14706,29 +14706,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-retina-darwin-arm64",
         "files": null,
-        "sha256": "f14efed77ca08f5bbea46b8933b6468bc4500ed0cedae7c2c9ef568c13be1a02",
-        "url": "https://github.com/microsoft/retina/releases/download/v1.3.4/kubectl-retina-darwin-arm64-v1.3.4.tar.gz"
+        "sha256": "a2f73b8fbbda015ac9bfbd54668671abb5b67ad57755f1f0298d7a4b8a9f3bfa",
+        "url": "https://github.com/microsoft/retina/releases/download/v1.3.6/kubectl-retina-darwin-arm64-v1.3.6.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-retina-linux-arm64",
         "files": null,
-        "sha256": "de482dc214ca639c1df659a33dfd846004879d1323b59ef7aba94d229d947ccb",
-        "url": "https://github.com/microsoft/retina/releases/download/v1.3.4/kubectl-retina-linux-arm64-v1.3.4.tar.gz"
+        "sha256": "faecdad35fb8bb774f7605788bd449666d3cd4d1ee3e582c81da26265594eade",
+        "url": "https://github.com/microsoft/retina/releases/download/v1.3.6/kubectl-retina-linux-arm64-v1.3.6.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-retina-darwin-amd64",
         "files": null,
-        "sha256": "20b328312e6bf87fb8f9510caa8fbc06a114fa1c4dbfc3596e20d15f1acd3d51",
-        "url": "https://github.com/microsoft/retina/releases/download/v1.3.4/kubectl-retina-darwin-amd64-v1.3.4.tar.gz"
+        "sha256": "43197b45714f96414bcab5494a55cc38173e9e9d07975137ab4384bc2f2b1068",
+        "url": "https://github.com/microsoft/retina/releases/download/v1.3.6/kubectl-retina-darwin-amd64-v1.3.6.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-retina-linux-amd64",
         "files": null,
-        "sha256": "0cd335bde84103eab9853c67237a7fe3db5b2c76060cb25c097a34d5983243f0",
-        "url": "https://github.com/microsoft/retina/releases/download/v1.3.4/kubectl-retina-linux-amd64-v1.3.4.tar.gz"
+        "sha256": "0a257da243ae3c3aa5ec300cec9d8848bb6b5fb0be60646faee9262056d37f65",
+        "url": "https://github.com/microsoft/retina/releases/download/v1.3.6/kubectl-retina-linux-amd64-v1.3.6.tar.gz"
       }
     },
-    "version": "v1.3.4"
+    "version": "v1.3.6"
   },
   "reverse-proxy": {
     "description": "Start reverse proxy for the Service Pods.",
