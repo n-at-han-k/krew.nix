@@ -67,8 +67,8 @@
             "to": "."
           }
         ],
-        "sha256": "075eaefdeca90c8ca71bb19eca3c5013df6aab4f1e9f050bb3393ccc351250ba",
-        "url": "https://github.com/cybozu-go/accurate/releases/download/v2.1.0/kubectl-accurate_v2.1.0_darwin_arm64.tar.gz"
+        "sha256": "35e1bb1b1a84fac96d7c8fec3a69c0902b4d177796a8ca64f5dc3f36886f4c81",
+        "url": "https://github.com/cybozu-go/accurate/releases/download/v2.2.0/kubectl-accurate_v2.2.0_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-accurate",
@@ -82,8 +82,8 @@
             "to": "."
           }
         ],
-        "sha256": "2f663fcdb0feec03a67803816a88f8a0d6ff9e6005585eb6f107a15e1679f903",
-        "url": "https://github.com/cybozu-go/accurate/releases/download/v2.1.0/kubectl-accurate_v2.1.0_linux_arm64.tar.gz"
+        "sha256": "ceae4bba46d19828167547e5c16c2345eb643352bdd7014ebb3705e909310f76",
+        "url": "https://github.com/cybozu-go/accurate/releases/download/v2.2.0/kubectl-accurate_v2.2.0_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-accurate",
@@ -97,8 +97,8 @@
             "to": "."
           }
         ],
-        "sha256": "b0845d6a69b20d7d4886128b3d5b28ba5d7f6c31c1bc1e18b37fe2bd14fe4b1a",
-        "url": "https://github.com/cybozu-go/accurate/releases/download/v2.1.0/kubectl-accurate_v2.1.0_darwin_amd64.tar.gz"
+        "sha256": "b860d84020af045e133e0a5a1512bde69f108f6340241853201d719d3c903b3d",
+        "url": "https://github.com/cybozu-go/accurate/releases/download/v2.2.0/kubectl-accurate_v2.2.0_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-accurate",
@@ -112,11 +112,11 @@
             "to": "."
           }
         ],
-        "sha256": "eb4b50f2ac8c1ed25989dde56a009c096b6a607b356f551ac6b1e120fd5776d2",
-        "url": "https://github.com/cybozu-go/accurate/releases/download/v2.1.0/kubectl-accurate_v2.1.0_linux_amd64.tar.gz"
+        "sha256": "34c0a9eaf5dad12a71ef9cd419ef4dfcb05055b0b7f7ad8a82c5a7879e67afa3",
+        "url": "https://github.com/cybozu-go/accurate/releases/download/v2.2.0/kubectl-accurate_v2.2.0_linux_amd64.tar.gz"
       }
     },
-    "version": "v2.1.0"
+    "version": "v2.2.0"
   },
   "ack-conditions": {
     "description": "Show ACK resource sync and terminal conditions",
@@ -943,29 +943,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-attune",
         "files": null,
-        "sha256": "adebfa7ab6f1127f45bdbd2b5d00daaf5a14da920a3f35f61b237441006154d1",
-        "url": "https://github.com/attune-io/attune/releases/download/v0.1.41/kubectl-attune_darwin_arm64.tar.gz"
+        "sha256": "783ea7fed1aea86bfd402a611668a28ff8345c97628d838231a0cd516faf5b66",
+        "url": "https://github.com/attune-io/attune/releases/download/v0.1.42/kubectl-attune_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-attune",
         "files": null,
-        "sha256": "6bddc90ef596ca4e517d3a20c6e5aafd422efba3413b72a888f05e3e94c90c33",
-        "url": "https://github.com/attune-io/attune/releases/download/v0.1.41/kubectl-attune_linux_arm64.tar.gz"
+        "sha256": "2468a932ff1c87030aaec394410d66fd5e0b11064d5363e05f8ffef5d7148115",
+        "url": "https://github.com/attune-io/attune/releases/download/v0.1.42/kubectl-attune_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-attune",
         "files": null,
-        "sha256": "4fcfbb8d3d440993bf0d3a61326a924f938a36544f5a41b6e29f6268b06585f1",
-        "url": "https://github.com/attune-io/attune/releases/download/v0.1.41/kubectl-attune_darwin_amd64.tar.gz"
+        "sha256": "f0ab6a06d22c4ee7897a97952fa01cde56f322f8ce001797462d51e03946d1f5",
+        "url": "https://github.com/attune-io/attune/releases/download/v0.1.42/kubectl-attune_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-attune",
         "files": null,
-        "sha256": "ef0c1acd6fbb4a26d6245179fbefe06e6eb95be86501f9e1f242bd1c2de6c80f",
-        "url": "https://github.com/attune-io/attune/releases/download/v0.1.41/kubectl-attune_linux_amd64.tar.gz"
+        "sha256": "2f78bd0dc67918f2afcbb7fed8202ce97b4689c1228b7e0bdf81e09377dd60a5",
+        "url": "https://github.com/attune-io/attune/releases/download/v0.1.42/kubectl-attune_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.1.41"
+    "version": "v0.1.42"
   },
   "auth-proxy": {
     "description": "Authentication proxy to a pod or service",
@@ -1619,29 +1619,29 @@
       "aarch64-darwin": {
         "bin": "can-i-lose-data",
         "files": null,
-        "sha256": "6ceb5b54585acbfe58f2040b25bb6bcfba8576fe88d27c8cfc937aea3827fc83",
-        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.7.0/can-i-lose-data_v0.7.0_darwin_arm64.tar.gz"
+        "sha256": "96e0f3acb74c828f91095dcab1047593bf20ccdc620bac9bc9804c06cec3c76d",
+        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.7.1/can-i-lose-data_v0.7.1_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "can-i-lose-data",
         "files": null,
-        "sha256": "e8ba244051dbdb61f0785bc188070405f007142e5cfe405e14b5dfb27d6dfb6f",
-        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.7.0/can-i-lose-data_v0.7.0_linux_arm64.tar.gz"
+        "sha256": "826eedb64093f5170198362d8726c3f8d3853ee75dd8a4a48cc1e7be6af71cfd",
+        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.7.1/can-i-lose-data_v0.7.1_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "can-i-lose-data",
         "files": null,
-        "sha256": "9150ddf02e39637073f4b20103482f6e8378bb83979cdb10e4d693b6deb72512",
-        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.7.0/can-i-lose-data_v0.7.0_darwin_amd64.tar.gz"
+        "sha256": "d41801b45d8c42367f6dc89d886e9b602c4e551ceaf726885ffd63c6fe048b4e",
+        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.7.1/can-i-lose-data_v0.7.1_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "can-i-lose-data",
         "files": null,
-        "sha256": "15a4ffaa4ab59dd4436224e45517e0007983c1d3773737933af93281774149c3",
-        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.7.0/can-i-lose-data_v0.7.0_linux_amd64.tar.gz"
+        "sha256": "140a27ed64cac33dcd6edb8049bb399975a886a348e615eade0468fe99df831f",
+        "url": "https://github.com/mochiwright/can-i-lose-data/releases/download/v0.7.1/can-i-lose-data_v0.7.1_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.7.0"
+    "version": "v0.7.1"
   },
   "can-schedule": {
     "description": "Check whether workloads fit on a cluster",

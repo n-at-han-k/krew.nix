@@ -80,7 +80,7 @@ revision matches.
 <details>
 <summary><strong>accurate</strong> — Manage Accurate, a multi-tenancy controller</summary>
 
-- **Version**: v2.1.0
+- **Version**: v2.2.0
 - **Homepage**: https://github.com/cybozu-go/accurate
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#accurate`
@@ -311,7 +311,7 @@ revision matches.
 <details>
 <summary><strong>attune</strong> — Inspect and explain Attune pod right-sizing policies</summary>
 
-- **Version**: v0.1.41
+- **Version**: v0.1.42
 - **Homepage**: https://github.com/attune-io/attune
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#attune`
@@ -487,7 +487,7 @@ revision matches.
 <details>
 <summary><strong>can-i-lose-data</strong> — Find PVCs a credential can destroy beyond recovery</summary>
 
-- **Version**: v0.7.0
+- **Version**: v0.7.1
 - **Homepage**: https://github.com/mochiwright/can-i-lose-data
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#can-i-lose-data`
