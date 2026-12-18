@@ -9154,29 +9154,29 @@
       "aarch64-darwin": {
         "bin": "kubescape",
         "files": null,
-        "sha256": "cf9ff1364050923a98377a750436abff5bea41f3d6293593bbbddb1e0f4fa011",
-        "url": "https://github.com/kubescape/kubescape/releases/download/v4.0.21/kubescape_4.0.21_darwin_arm64.tar.gz"
+        "sha256": "97100c5bbf113186df4bbfe4072c78beaaafe2ac9f7d0b6c25fc0e2697e3bea7",
+        "url": "https://github.com/kubescape/kubescape/releases/download/v4.0.23/kubescape_4.0.23_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubescape",
         "files": null,
-        "sha256": "ebb3e2793c7e5a42c3fceff17b9541e4046fa5cd914c4a5fc6c15f42034de039",
-        "url": "https://github.com/kubescape/kubescape/releases/download/v4.0.21/kubescape_4.0.21_linux_arm64.tar.gz"
+        "sha256": "cbce4069c52d9ad8b82354525e52d315341cb0f2f8e1984723e4c36b2d8dda7e",
+        "url": "https://github.com/kubescape/kubescape/releases/download/v4.0.23/kubescape_4.0.23_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubescape",
         "files": null,
-        "sha256": "e7a2e5db699e098a72a6ba4fce1435c70d722141d540d00e2ccdff3494243983",
-        "url": "https://github.com/kubescape/kubescape/releases/download/v4.0.21/kubescape_4.0.21_darwin_amd64.tar.gz"
+        "sha256": "2be7378744dd37651acd7bdd134050c84acab19ca6749094c352e6a7822d7cc2",
+        "url": "https://github.com/kubescape/kubescape/releases/download/v4.0.23/kubescape_4.0.23_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubescape",
         "files": null,
-        "sha256": "f901b27b3143441eff8a1c57216794b0765df6e322fd62fb82f81c1c314086ae",
-        "url": "https://github.com/kubescape/kubescape/releases/download/v4.0.21/kubescape_4.0.21_linux_amd64.tar.gz"
+        "sha256": "4b390827894f0543d83dc9bd1744907074eb034c7c40d4b803784a44b1c03563",
+        "url": "https://github.com/kubescape/kubescape/releases/download/v4.0.23/kubescape_4.0.23_linux_amd64.tar.gz"
       }
     },
-    "version": "v4.0.21"
+    "version": "v4.0.23"
   },
   "kubesec-scan": {
     "description": "Scan Kubernetes resources with kubesec.io.",
@@ -9379,29 +9379,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-kueue",
         "files": null,
-        "sha256": "7fe04faa063a729ff5d0f13c6d8069b193f5ad8d80c2062a132a9af0120c2986",
-        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.1/kubectl-kueue-darwin-arm64.tar.gz"
+        "sha256": "8508bd2197f4578588000cf2fad8f1c1a90b2613255bb446127430a8f8cb9ba7",
+        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.2/kubectl-kueue-darwin-arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-kueue",
         "files": null,
-        "sha256": "5edbc9ba9262446bbbe5d7bdee19a969e6c14f2bca3af0af7e2097cbab62a3ad",
-        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.1/kubectl-kueue-linux-arm64.tar.gz"
+        "sha256": "a1ebdb7635ee852d75f012b331098b765560f5dec8572c1301b2fdfb4ff12a31",
+        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.2/kubectl-kueue-linux-arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-kueue",
         "files": null,
-        "sha256": "9217667c3d2c50e8fa8b915639a4d97aad40552f91a159e112f5628b39ea8ebc",
-        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.1/kubectl-kueue-darwin-amd64.tar.gz"
+        "sha256": "96ff1d298ce117d406a8a762ac35b543845586f9c4d66c78641aaa033ac0e71b",
+        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.2/kubectl-kueue-darwin-amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-kueue",
         "files": null,
-        "sha256": "a8b67acdeed0454adfbbe30790de7522b46c93762f7c8c642393dfe6a4811842",
-        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.1/kubectl-kueue-linux-amd64.tar.gz"
+        "sha256": "989d120c8eca10e25390c3baa2af640a7ddc0b1374cfafbb79f39106c50be98a",
+        "url": "https://github.com/kubernetes-sigs/kueue/releases/download/v0.21.2/kubectl-kueue-linux-amd64.tar.gz"
       }
     },
-    "version": "v0.21.1"
+    "version": "v0.21.2"
   },
   "kuota-calc": {
     "description": "Calculate needed quota to perform rolling updates.",
@@ -12118,8 +12118,23 @@
             "to": "."
           }
         ],
-        "sha256": "58b4afc3415889d5fc066eea41b1aa610ac242c9859d99ca1f1c817584d111f4",
-        "url": "https://github.com/jdockerty/kubectl-oomd/releases/download/v0.0.7/oomd_darwin_arm64.tar.gz"
+        "sha256": "df4dc3a1b70b590b8db4544a61b7db7caba3d1796a16a91c83a1ac29b71c51de",
+        "url": "https://github.com/jdockerty/kubectl-oomd/releases/download/v0.0.8/oomd_darwin_arm64.tar.gz"
+      },
+      "aarch64-linux": {
+        "bin": "oomd",
+        "files": [
+          {
+            "from": "./oomd",
+            "to": "."
+          },
+          {
+            "from": "LICENSE",
+            "to": "."
+          }
+        ],
+        "sha256": "710754eb240d3afbc3a6456a627490a4d43265f8abd4ccb102fc8114f6a31e5c",
+        "url": "https://github.com/jdockerty/kubectl-oomd/releases/download/v0.0.8/oomd_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "oomd",
@@ -12133,8 +12148,8 @@
             "to": "."
           }
         ],
-        "sha256": "cd5d7111e58d8b8310985005d4edf3eed90135e20510ef852c0d56f96aa9c68a",
-        "url": "https://github.com/jdockerty/kubectl-oomd/releases/download/v0.0.7/oomd_darwin_amd64.tar.gz"
+        "sha256": "89578616afd084a033e89094f897a1c5533c9f10a0224dd6d6eabef0cda79c20",
+        "url": "https://github.com/jdockerty/kubectl-oomd/releases/download/v0.0.8/oomd_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "oomd",
@@ -12148,11 +12163,11 @@
             "to": "."
           }
         ],
-        "sha256": "2124665b85b4b96bfafc369bbc45c4b9380a2a8f6c72ec3ea9c65cadb5a5bfee",
-        "url": "https://github.com/jdockerty/kubectl-oomd/releases/download/v0.0.7/oomd_linux_amd64.tar.gz"
+        "sha256": "9e69013fe9dd11b4f843bd6b4bf3b30ab32315231170dc4134afa2fd8cfc758f",
+        "url": "https://github.com/jdockerty/kubectl-oomd/releases/download/v0.0.8/oomd_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.0.7"
+    "version": "v0.0.8"
   },
   "open-svc": {
     "description": "Open the Kubernetes URL(s) for the specified service in your browser.",
@@ -13881,8 +13896,8 @@
             "to": "."
           }
         ],
-        "sha256": "ba2e4bbef4953696d5aa6959cbcf3713aa4a35da7dd94178eef419750ffbd626",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.0/radar_v1.24.0_darwin_arm64.tar.gz"
+        "sha256": "5a635f8612a47b5896409a3c26343e8760c92fffc58d36c92ccb426e33c5f18c",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.1/radar_v1.24.1_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-radar",
@@ -13896,8 +13911,8 @@
             "to": "."
           }
         ],
-        "sha256": "692f80db82624ffb9f277be705632fbe1c740124b2ca72c78a4804cdd2c7b58e",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.0/radar_v1.24.0_linux_arm64.tar.gz"
+        "sha256": "6cd8fb377d623586779a9ba1a8f76dd61150865e9ea17d01611062cfe190ed8f",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.1/radar_v1.24.1_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-radar",
@@ -13911,8 +13926,8 @@
             "to": "."
           }
         ],
-        "sha256": "b9a10049582fae6347e3a3bcc2f4128e7284c951476bd5ecc04a4df15c99b797",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.0/radar_v1.24.0_darwin_amd64.tar.gz"
+        "sha256": "4851e78b0ee9ae9a8b20db39033680e95a796817004d69eed88274673bd1a1e8",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.1/radar_v1.24.1_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-radar",
@@ -13926,11 +13941,11 @@
             "to": "."
           }
         ],
-        "sha256": "b3b5e0190cf732ace86395a7052067f54943df56f33b14d91577460d550ce6ca",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.0/radar_v1.24.0_linux_amd64.tar.gz"
+        "sha256": "e38c82c0950c7d398621f6857cfa3e02ebc8db8d7283771683f7e6ed1423648b",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.1/radar_v1.24.1_linux_amd64.tar.gz"
       }
     },
-    "version": "v1.24.0"
+    "version": "v1.24.1"
   },
   "ray": {
     "description": "Ray kubectl plugin",

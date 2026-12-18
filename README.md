@@ -2401,7 +2401,7 @@ revision matches.
 <details>
 <summary><strong>kubescape</strong> — Scan resources and cluster configs against security frameworks.</summary>
 
-- **Version**: v4.0.21
+- **Version**: v4.0.23
 - **Homepage**: https://kubescape.io/
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#kubescape`
@@ -2456,7 +2456,7 @@ revision matches.
 <details>
 <summary><strong>kueue</strong> — Controls Kueue queueing manager.</summary>
 
-- **Version**: v0.21.1
+- **Version**: v0.21.2
 - **Homepage**: https://kueue.sigs.k8s.io/docs/reference/kubectl-kueue/
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#kueue`
@@ -3083,9 +3083,9 @@ revision matches.
 <details>
 <summary><strong>oomd</strong> — Show recently OOMKilled pods</summary>
 
-- **Version**: v0.0.7
+- **Version**: v0.0.8
 - **Homepage**: https://github.com/jdockerty/kubectl-oomd
-- **Platforms**: aarch64-darwin, x86_64-darwin, x86_64-linux
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#oomd`
 - **Install**: `nix profile install github:n-at-han-k/krew.nix#oomd`, then `kubectl oomd`
 - **Binary**: `kubectl-oomd`
@@ -3556,7 +3556,7 @@ revision matches.
 <details>
 <summary><strong>radar</strong> — Cluster dashboard with topology and traffic maps</summary>
 
-- **Version**: v1.24.0
+- **Version**: v1.24.1
 - **Homepage**: https://github.com/skyhook-io/radar
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#radar`
