@@ -7307,29 +7307,29 @@
       "aarch64-darwin": {
         "bin": "kx/kx",
         "files": null,
-        "sha256": "0abc4c506e2e356a2bcc1a06b3e67c91e4b3706a3faf59e57302881c3727e45f",
-        "url": "https://github.com/jzills/kx/releases/download/v0.15.1/kx_v0.15.1_darwin_arm64.tar.gz"
+        "sha256": "227df9b16227c81eb7b1b58b141dc86f2f61c72b206c6872aedaa7b66074eb6a",
+        "url": "https://github.com/jzills/kx/releases/download/v0.15.2/kx_v0.15.2_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kx/kx",
         "files": null,
-        "sha256": "9f7c9fd5fdb05f810ca1082b26792188dd3e2bc4aa36b2e86904c236764b5185",
-        "url": "https://github.com/jzills/kx/releases/download/v0.15.1/kx_v0.15.1_linux_arm64.tar.gz"
+        "sha256": "ef1478bbc4c57d450cc2ec8364c8dabbefcaeadacec01af693ccf0263fb368f1",
+        "url": "https://github.com/jzills/kx/releases/download/v0.15.2/kx_v0.15.2_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kx/kx",
         "files": null,
-        "sha256": "5bc8ab6455a2a5105ddacb11ab6523334a76ef899ab011b2d3d94a556a098916",
-        "url": "https://github.com/jzills/kx/releases/download/v0.15.1/kx_v0.15.1_darwin_amd64.tar.gz"
+        "sha256": "132bb83ae4fc7a34cd31625630c111573956fac2471a9be465d8bbf927fb0ae3",
+        "url": "https://github.com/jzills/kx/releases/download/v0.15.2/kx_v0.15.2_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kx/kx",
         "files": null,
-        "sha256": "19cc975ee9aeed099cf905eb37bea8a19c3f4c449454fcfba20d8edcae228bd9",
-        "url": "https://github.com/jzills/kx/releases/download/v0.15.1/kx_v0.15.1_linux_amd64.tar.gz"
+        "sha256": "442273bf1eeda23e729045a3f77d0d5434b7a645092628d0a2b1c510677636d1",
+        "url": "https://github.com/jzills/kx/releases/download/v0.15.2/kx_v0.15.2_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.15.1"
+    "version": "v0.15.2"
   },
   "iexec": {
     "description": "Interactive selection tool for `kubectl exec`",
@@ -13260,8 +13260,8 @@
             "to": "."
           }
         ],
-        "sha256": "1fdb1de7fdb51710a42196125cb810ae29e7d116a6904cf0a4b9f3feae0d368f",
-        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/preflight_darwin_all.tar.gz"
+        "sha256": "251e23a7a4db6475d162b1db008c824d288364d86d45b0a5e08a5ad00b6bf8eb",
+        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/preflight_darwin_all.tar.gz"
       },
       "aarch64-linux": {
         "bin": "preflight",
@@ -13275,8 +13275,8 @@
             "to": "."
           }
         ],
-        "sha256": "8bc7c3c66b7548c0bbec9bc4cd0a8d2e2b76917cc391dfd64644b27c2c923e36",
-        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/preflight_linux_arm64.tar.gz"
+        "sha256": "5e8319f0e13ab9d9836034de38f37cfe885bbb4811c4ece6a1614a3ab83c6c98",
+        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/preflight_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "preflight",
@@ -13290,8 +13290,8 @@
             "to": "."
           }
         ],
-        "sha256": "1fdb1de7fdb51710a42196125cb810ae29e7d116a6904cf0a4b9f3feae0d368f",
-        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/preflight_darwin_all.tar.gz"
+        "sha256": "251e23a7a4db6475d162b1db008c824d288364d86d45b0a5e08a5ad00b6bf8eb",
+        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/preflight_darwin_all.tar.gz"
       },
       "x86_64-linux": {
         "bin": "preflight",
@@ -13305,11 +13305,11 @@
             "to": "."
           }
         ],
-        "sha256": "e89364aa682dbf0823c4c069a60dfe99c333c52661694534167a823208529449",
-        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/preflight_linux_amd64.tar.gz"
+        "sha256": "2d7f8772a1e92a888c9b81bf5b7b7fdf6d6b52e2678bdd42c8fdb90cb9b07e4c",
+        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/preflight_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.134.5"
+    "version": "v0.135.0"
   },
   "preq": {
     "description": "Use common reliability enumerations (CREs) to detect problems",
@@ -16917,8 +16917,8 @@
             "to": "."
           }
         ],
-        "sha256": "4b8ea755df3f53b94910ac143d9e7bd88b64da5e80d7754ad27bd696e8ca0fab",
-        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/support-bundle_darwin_all.tar.gz"
+        "sha256": "4b5beab8f3bb3b01823db75956b6623b84b76c00aa1e569567c3940742808d6f",
+        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/support-bundle_darwin_all.tar.gz"
       },
       "aarch64-linux": {
         "bin": "support-bundle",
@@ -16932,8 +16932,8 @@
             "to": "."
           }
         ],
-        "sha256": "3897ed4ee4daf32c52e7081856b28c06c3a34403d77cb5f321f45bf3e990799f",
-        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/support-bundle_linux_arm64.tar.gz"
+        "sha256": "24970970fd41eed943d664c8492b7ac39574b70a5bdaf10223507d631fbd58cc",
+        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/support-bundle_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "support-bundle",
@@ -16947,8 +16947,8 @@
             "to": "."
           }
         ],
-        "sha256": "4b8ea755df3f53b94910ac143d9e7bd88b64da5e80d7754ad27bd696e8ca0fab",
-        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/support-bundle_darwin_all.tar.gz"
+        "sha256": "4b5beab8f3bb3b01823db75956b6623b84b76c00aa1e569567c3940742808d6f",
+        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/support-bundle_darwin_all.tar.gz"
       },
       "x86_64-linux": {
         "bin": "support-bundle",
@@ -16962,11 +16962,11 @@
             "to": "."
           }
         ],
-        "sha256": "bb0d85898d621e8d2d7ecf1ebf49561c4a6258d1d964bc29acb7002a72c14190",
-        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/support-bundle_linux_amd64.tar.gz"
+        "sha256": "f10d28249a3b637110e1b513b0aa7068cd21ea4ec2f5c62cf81da53c203b3be8",
+        "url": "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/support-bundle_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.134.5"
+    "version": "v0.135.0"
   },
   "survive-zone": {
     "description": "Show which workloads die when a zone is lost",

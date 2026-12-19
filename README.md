@@ -1895,7 +1895,7 @@ revision matches.
 <details>
 <summary><strong>idx</strong> — Select resources by index instead of typing names</summary>
 
-- **Version**: v0.15.1
+- **Version**: v0.15.2
 - **Homepage**: https://github.com/jzills/kx
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#idx`
@@ -3391,7 +3391,7 @@ revision matches.
 <details>
 <summary><strong>preflight</strong> — Executes application preflight tests in a cluster</summary>
 
-- **Version**: v0.134.5
+- **Version**: v0.135.0
 - **Homepage**: https://github.com/replicatedhq/troubleshoot
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#preflight`
@@ -4282,7 +4282,7 @@ revision matches.
 <details>
 <summary><strong>support-bundle</strong> — Creates support bundles for off-cluster analysis</summary>
 
-- **Version**: v0.134.5
+- **Version**: v0.135.0
 - **Homepage**: https://github.com/replicatedhq/troubleshoot
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#support-bundle`
