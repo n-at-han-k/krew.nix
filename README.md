@@ -1136,7 +1136,7 @@ revision matches.
 <details>
 <summary><strong>cypher</strong> — Query your clusters using the Cyphernetes query language</summary>
 
-- **Version**: v0.18.2
+- **Version**: v1.0.0
 - **Homepage**: https://github.com/avitaltamir/cyphernetes
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#cypher`

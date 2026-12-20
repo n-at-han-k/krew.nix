@@ -4348,29 +4348,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-cypher",
         "files": null,
-        "sha256": "e576a972a709f7bf6a65e2742b476d8ea49e0055c2e987968c93af2633d87fef",
-        "url": "https://github.com/AvitalTamir/cyphernetes/releases/download/v0.18.2/kubectl-cypher-darwin-arm64.tar.gz"
+        "sha256": "0a4b7aade2bcd70ac759fb906c9065994dc1b48d9577d56fad39559c61f523bd",
+        "url": "https://github.com/AvitalTamir/cyphernetes/releases/download/v1.0.0/kubectl-cypher-darwin-arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-cypher",
         "files": null,
-        "sha256": "7306a0052038ec4a627080e1cda958f0ffc33e9b75ad162add93cec9ee265473",
-        "url": "https://github.com/AvitalTamir/cyphernetes/releases/download/v0.18.2/kubectl-cypher-linux-arm64.tar.gz"
+        "sha256": "66f6c5954d3ef821568e91e6bc1eb1abf563a6c195af6ead7b383593f3cc2151",
+        "url": "https://github.com/AvitalTamir/cyphernetes/releases/download/v1.0.0/kubectl-cypher-linux-arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-cypher",
         "files": null,
-        "sha256": "0b05369d075b2a43856afa6da0c8a17792e0a5d8e1d350acb00028b69b7f3df4",
-        "url": "https://github.com/AvitalTamir/cyphernetes/releases/download/v0.18.2/kubectl-cypher-darwin-amd64.tar.gz"
+        "sha256": "4296ff5d18815df73e24986839a8b9a130860e74e144f366e4a135f29bea5e08",
+        "url": "https://github.com/AvitalTamir/cyphernetes/releases/download/v1.0.0/kubectl-cypher-darwin-amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-cypher",
         "files": null,
-        "sha256": "69932381e9b9285ad95865496d42889356bc600e1665617604876b33c7a1d5fc",
-        "url": "https://github.com/AvitalTamir/cyphernetes/releases/download/v0.18.2/kubectl-cypher-linux-amd64.tar.gz"
+        "sha256": "f8a498f59a5a4c8d99068276012b1e3fa28b32768f4fadbd428973e13f48fb92",
+        "url": "https://github.com/AvitalTamir/cyphernetes/releases/download/v1.0.0/kubectl-cypher-linux-amd64.tar.gz"
       }
     },
-    "version": "v0.18.2"
+    "version": "v1.0.0"
   },
   "datadiff": {
     "description": "Show kubectl diff as changed fields, not lines",
