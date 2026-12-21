@@ -542,7 +542,7 @@ revision matches.
 <details>
 <summary><strong>cfgd</strong> — Manage cfgd modules on pods and workloads.</summary>
 
-- **Version**: v0.13.0
+- **Version**: v0.13.1
 - **Homepage**: https://github.com/tj-smith47/cfgd
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#cfgd`
@@ -1587,7 +1587,7 @@ revision matches.
 <details>
 <summary><strong>fieldlord</strong> — Explain SSA field ownership, drift & clobber</summary>
 
-- **Version**: v0.1.8
+- **Version**: v0.2.0
 - **Homepage**: https://github.com/alexremn/kubectl-fieldlord
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#fieldlord`
@@ -1609,7 +1609,7 @@ revision matches.
 <details>
 <summary><strong>finalizer-doctor</strong> — Safely diagnose & clear stuck finalizers</summary>
 
-- **Version**: v0.1.11
+- **Version**: v0.2.0
 - **Homepage**: https://github.com/alexremn/finalizer-doctor
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#finalizer-doctor`
@@ -2324,7 +2324,7 @@ revision matches.
 <details>
 <summary><strong>kor</strong> — Kor is a tool to discover unused K8s resources.</summary>
 
-- **Version**: v0.7.2
+- **Version**: v0.8.0
 - **Homepage**: https://github.com/yonahd/kor
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#kor`

@@ -1781,8 +1781,8 @@
             "to": "."
           }
         ],
-        "sha256": "175c8c020f4794b3c4921c343f042efa42e4a795bf62f682b9dd1b530e727683",
-        "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.13.0/cfgd-0.13.0-darwin-arm64.tar.gz"
+        "sha256": "ddfb5bf34e17eb03f7c38858cac26496a5c5b298116738e64e1c274f2d85b02b",
+        "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.13.1/cfgd-0.13.1-darwin-arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "cfgd",
@@ -1800,8 +1800,8 @@
             "to": "."
           }
         ],
-        "sha256": "d325534d638dea4fdb9b518fd738c5e721d444698f011e7670422c2821247649",
-        "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.13.0/cfgd-0.13.0-linux-arm64.tar.gz"
+        "sha256": "d9025a178783660b809b327302f8a02af25ae638e92b3ac87cced41f8a1cb378",
+        "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.13.1/cfgd-0.13.1-linux-arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "cfgd",
@@ -1819,8 +1819,8 @@
             "to": "."
           }
         ],
-        "sha256": "da262ff6fa2e9ae6685166ca562b7cab840c5a90f3b17a08571f6d8ffa1a9bc0",
-        "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.13.0/cfgd-0.13.0-darwin-amd64.tar.gz"
+        "sha256": "1929640e0ba2bca785227a872afe5aee98cf2918a4aea1b3bb1c42d4eae5f850",
+        "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.13.1/cfgd-0.13.1-darwin-amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "cfgd",
@@ -1838,11 +1838,11 @@
             "to": "."
           }
         ],
-        "sha256": "c46d7ff8fa0da200b27d976ec748152d2fdbf3b10bed7c26c8135f0bf227a9cb",
-        "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.13.0/cfgd-0.13.0-linux-amd64.tar.gz"
+        "sha256": "fc6cacce43a37e0a5d231d3971e8bbfba5392fba12c35fac2ae5110d3d55c116",
+        "url": "https://github.com/tj-smith47/cfgd/releases/download/v0.13.1/cfgd-0.13.1-linux-amd64.tar.gz"
       }
     },
-    "version": "v0.13.0"
+    "version": "v0.13.1"
   },
   "change-ns": {
     "description": "View or change the current namespace via kubectl.",
@@ -6204,29 +6204,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-fieldlord",
         "files": null,
-        "sha256": "7de17d6a59dd58eb34d23ff31969d34a856a6bdd06d8a5841b6856fd16565d63",
-        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.8/kubectl-fieldlord_darwin_arm64.tar.gz"
+        "sha256": "4c7beac3cbb781d2754f1f53d9fac9c057003fa4e60d0b6189b454014097c7b0",
+        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.2.0/kubectl-fieldlord_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-fieldlord",
         "files": null,
-        "sha256": "31322723af861e3bd68dc1b880502f8023a343b257e20e6c471d7305f0f7e6ee",
-        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.8/kubectl-fieldlord_linux_arm64.tar.gz"
+        "sha256": "6196fe3db161e685ff0c3f7a2d265b2e010f0cb39b00b36bc60ba401f9678cc3",
+        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.2.0/kubectl-fieldlord_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-fieldlord",
         "files": null,
-        "sha256": "defa03d1537b5aadd75e675bbbe3c17cf5ca2ed6bfd38495795f74c243ace7db",
-        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.8/kubectl-fieldlord_darwin_amd64.tar.gz"
+        "sha256": "485ac770371fd9823cd8e42a62f0b62c54009ca73a6f63be5a9e3f35810d8c54",
+        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.2.0/kubectl-fieldlord_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-fieldlord",
         "files": null,
-        "sha256": "70ea78fc11ca41a33e07e9eef968389b7b6d2e3324c088c8d0ecfc0d89a17511",
-        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.1.8/kubectl-fieldlord_linux_amd64.tar.gz"
+        "sha256": "13c7a7c83794a3daff1ee198d20f225cc3771ae2997a8957c7ac2cc2dc3f65a0",
+        "url": "https://github.com/alexremn/kubectl-fieldlord/releases/download/v0.2.0/kubectl-fieldlord_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.1.8"
+    "version": "v0.2.0"
   },
   "fields": {
     "description": "Grep resources hierarchy by field name",
@@ -6260,29 +6260,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-finalizer_doctor",
         "files": null,
-        "sha256": "dc7c60e47940b5790255220c653a080d775d3fda3248209fd54869ed7a41188e",
-        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.11/finalizer-doctor_darwin_arm64.tar.gz"
+        "sha256": "83734763c07a096551978e0ec2cdb87d62cfd669dc5c45ba18227216f8ef07c0",
+        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.2.0/finalizer-doctor_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-finalizer_doctor",
         "files": null,
-        "sha256": "b2364b7b70a54e9323a43a3e933720f0741dd186bc613f8d89fcd291d8cceab2",
-        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.11/finalizer-doctor_linux_arm64.tar.gz"
+        "sha256": "5cf281408d220416b5ab85d095b5162f69d3ca7807c4acaf4bd4d59b2f88584d",
+        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.2.0/finalizer-doctor_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-finalizer_doctor",
         "files": null,
-        "sha256": "5ba488f61b7bd4fb020f55f4c986a3ea69ef2d2e839cef14d9102790abbb9175",
-        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.11/finalizer-doctor_darwin_amd64.tar.gz"
+        "sha256": "33901343f439090dca54f42ee1a7b08441566a334b1f023618ebe135c26ba683",
+        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.2.0/finalizer-doctor_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-finalizer_doctor",
         "files": null,
-        "sha256": "0c4f4a7a671ee16be86fcd1ea50e4bc799a3b0a6bea340e4eefd00f943eec78a",
-        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.1.11/finalizer-doctor_linux_amd64.tar.gz"
+        "sha256": "a9d340396d0f3df1092e29364b79ef2da40dfae5def3a1af6cec0729cace0b30",
+        "url": "https://github.com/alexremn/finalizer-doctor/releases/download/v0.2.0/finalizer-doctor_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.1.11"
+    "version": "v0.2.0"
   },
   "finalizers": {
     "description": "Evicts the given pod",
@@ -8805,29 +8805,29 @@
       "aarch64-darwin": {
         "bin": "kor",
         "files": null,
-        "sha256": "844e4f080013693a750af5f8c0fdb9c466e16f3f0cbb8f343a025b0f55f66f85",
-        "url": "https://github.com/yonahd/kor/releases/download/v0.7.2/kor_Darwin_arm64.tar.gz"
+        "sha256": "7677a5d820d8336e07c68576743f57cfb0b4dd6e8d923b40f6164e6f8f0b153b",
+        "url": "https://github.com/yonahd/kor/releases/download/v0.8.0/kor_Darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kor",
         "files": null,
-        "sha256": "5a31e5e8598ab11f867fb38217014864bde974340e7ebecb1686352412161511",
-        "url": "https://github.com/yonahd/kor/releases/download/v0.7.2/kor_Linux_arm64.tar.gz"
+        "sha256": "7bc1a907e2a12188586ca0cd9466ec3e579185c34455f2b67ed35dac4d19134a",
+        "url": "https://github.com/yonahd/kor/releases/download/v0.8.0/kor_Linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kor",
         "files": null,
-        "sha256": "d85b0fbdb344ddb5af5494b6d9d79094fcd3ee85debf461e0f7950bb3593909c",
-        "url": "https://github.com/yonahd/kor/releases/download/v0.7.2/kor_Darwin_x86_64.tar.gz"
+        "sha256": "72b69293564820cc469126f0627d9e5a7e8fdeb2a5d61b452de9a777bea54249",
+        "url": "https://github.com/yonahd/kor/releases/download/v0.8.0/kor_Darwin_x86_64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kor",
         "files": null,
-        "sha256": "42418d448f2f6378eb90e2ec781dcef6fbe4d2a58aed0a969759424c7fda4958",
-        "url": "https://github.com/yonahd/kor/releases/download/v0.7.2/kor_Linux_x86_64.tar.gz"
+        "sha256": "fbcbde26de2d61cc984ff358f80a10d81ad150b8091554ed911c0e6bc8a8d2ef",
+        "url": "https://github.com/yonahd/kor/releases/download/v0.8.0/kor_Linux_x86_64.tar.gz"
       }
     },
-    "version": "v0.7.2"
+    "version": "v0.8.0"
   },
   "kpil": {
     "description": "Run Copilot CLI with a scoped kubeconfig",
