@@ -1158,7 +1158,7 @@ revision matches.
 <details>
 <summary><strong>datadog</strong> — Manage the Datadog Operator</summary>
 
-- **Version**: v1.32.0
+- **Version**: v1.33.0
 - **Homepage**: https://github.com/DataDog/datadog-operator
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#datadog`
@@ -1587,7 +1587,7 @@ revision matches.
 <details>
 <summary><strong>fieldlord</strong> — Explain SSA field ownership, drift & clobber</summary>
 
-- **Version**: v0.2.0
+- **Version**: v0.7.0
 - **Homepage**: https://github.com/alexremn/kubectl-fieldlord
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#fieldlord`
@@ -3347,7 +3347,7 @@ revision matches.
 <details>
 <summary><strong>podtrace</strong> — eBPF diagnostics for Kubernetes pods</summary>
 
-- **Version**: v0.15.8
+- **Version**: v0.15.9
 - **Homepage**: https://github.com/gma1k/podtrace
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#podtrace`
@@ -3391,7 +3391,7 @@ revision matches.
 <details>
 <summary><strong>preflight</strong> — Executes application preflight tests in a cluster</summary>
 
-- **Version**: v0.135.0
+- **Version**: v0.135.2
 - **Homepage**: https://github.com/replicatedhq/troubleshoot
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#preflight`
@@ -3556,7 +3556,7 @@ revision matches.
 <details>
 <summary><strong>radar</strong> — Cluster dashboard with topology and traffic maps</summary>
 
-- **Version**: v1.24.1
+- **Version**: v1.24.2
 - **Homepage**: https://github.com/skyhook-io/radar
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#radar`
@@ -3919,7 +3919,7 @@ revision matches.
 <details>
 <summary><strong>safe</strong> — Prompts before running edit commands</summary>
 
-- **Version**: v0.0.5
+- **Version**: v0.1.1
 - **Homepage**: https://github.com/rumstead/kubectl-safe
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#safe`
@@ -4282,7 +4282,7 @@ revision matches.
 <details>
 <summary><strong>support-bundle</strong> — Creates support bundles for off-cluster analysis</summary>
 
-- **Version**: v0.135.0
+- **Version**: v0.135.2
 - **Homepage**: https://github.com/replicatedhq/troubleshoot
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#support-bundle`
@@ -4535,7 +4535,7 @@ revision matches.
 <details>
 <summary><strong>upgrade-check</strong> — Find what breaks before you upgrade</summary>
 
-- **Version**: v0.2.0
+- **Version**: v0.2.1
 - **Homepage**: https://github.com/runtimez-com/kube-upgrade-check
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#upgrade-check`
