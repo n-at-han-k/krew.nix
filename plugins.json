@@ -4238,8 +4238,8 @@
             "to": "."
           }
         ],
-        "sha256": "63a0376aa40b5128c313e360540069812de5f8a21d720c204cd46db54f638828",
-        "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.7/kubectl-cwide_Darwin_arm64.tar.gz"
+        "sha256": "9565b3f4c5be47cb0c4a23aa21b395e8f7e35e9ffac447d4d457be987737b7f6",
+        "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.8/kubectl-cwide_Darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-cwide",
@@ -4253,8 +4253,8 @@
             "to": "."
           }
         ],
-        "sha256": "c3fa94cf46cc1997bb21f7916794e9034ad9940256581a75e9801409fedc4683",
-        "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.7/kubectl-cwide_Linux_arm64.tar.gz"
+        "sha256": "9615c00876a4ba41a3f1920e956f96069056cca4932d730c3fb6a24687ac04bf",
+        "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.8/kubectl-cwide_Linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-cwide",
@@ -4268,8 +4268,8 @@
             "to": "."
           }
         ],
-        "sha256": "5d824bbaddc01a22123767b78fe647f189bf87be2d09a027a1d68ff43527af1c",
-        "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.7/kubectl-cwide_Darwin_x86_64.tar.gz"
+        "sha256": "7e620ed926fd8e3903fa429c9aa5b6eee904753ed15f8d48d17d63ff94f77898",
+        "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.8/kubectl-cwide_Darwin_x86_64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-cwide",
@@ -4283,11 +4283,11 @@
             "to": "."
           }
         ],
-        "sha256": "8caf0058e48b7725a6a7dfd12854c0017e9071b11ebc64ef67f45cfc72e818ca",
-        "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.7/kubectl-cwide_Linux_x86_64.tar.gz"
+        "sha256": "5d4fa04bd6bb2e3b47128e5278e813b04f400c57edec376255b6de75a3bda641",
+        "url": "https://github.com/reborn1867/kubectl-cwide/releases/download/v0.9.8/kubectl-cwide_Linux_x86_64.tar.gz"
       }
     },
-    "version": "v0.9.7"
+    "version": "v0.9.8"
   },
   "cyclonus": {
     "description": "NetworkPolicy analysis tool suite",
@@ -6173,29 +6173,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-fd",
         "files": null,
-        "sha256": "65439cc84bcfae8de79194cc18725b54ebafa47e73c7767330e13e558455419d",
-        "url": "https://github.com/alikhil/kubectl-find/releases/download/v0.19.4/kubectl-fd_Darwin_arm64.tar.gz"
+        "sha256": "4c27103a9e888fbfe51dbc6f68e391b5f9009d7e17f588ed5443554fcc4947ec",
+        "url": "https://github.com/alikhil/kubectl-find/releases/download/v0.19.5/kubectl-fd_Darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-fd",
         "files": null,
-        "sha256": "f3eb7617201ae68501df53bd0549ed3ab6041968f9310b5e496cbb14dec47e42",
-        "url": "https://github.com/alikhil/kubectl-find/releases/download/v0.19.4/kubectl-fd_Linux_arm64.tar.gz"
+        "sha256": "8e5d3cba23438d987e408f7697f7ba0759170029979e791d767ba3ac4a61df0f",
+        "url": "https://github.com/alikhil/kubectl-find/releases/download/v0.19.5/kubectl-fd_Linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-fd",
         "files": null,
-        "sha256": "2f63023951993ab472cce69d06ecbe279474c5c9c5404b22f585dd3e2deb0fbd",
-        "url": "https://github.com/alikhil/kubectl-find/releases/download/v0.19.4/kubectl-fd_Darwin_x86_64.tar.gz"
+        "sha256": "6cb117942e5aa4b4c19437fcb48c90b5aacfcc42a427bf8a1920ac98240e2784",
+        "url": "https://github.com/alikhil/kubectl-find/releases/download/v0.19.5/kubectl-fd_Darwin_x86_64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-fd",
         "files": null,
-        "sha256": "eb7af294afd36488836e18c7baeb1f7828e7a5c3e60cb44b8dab13dfc64a15f7",
-        "url": "https://github.com/alikhil/kubectl-find/releases/download/v0.19.4/kubectl-fd_Linux_x86_64.tar.gz"
+        "sha256": "90ec166e1bf16bfee1a3c1c45cdba73a5e1dc9f298f619c73184f0289860628e",
+        "url": "https://github.com/alikhil/kubectl-find/releases/download/v0.19.5/kubectl-fd_Linux_x86_64.tar.gz"
       }
     },
-    "version": "v0.19.4"
+    "version": "v0.19.5"
   },
   "fieldlord": {
     "description": "Explain SSA field ownership, drift & clobber",

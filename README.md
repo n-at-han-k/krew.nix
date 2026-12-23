@@ -1114,7 +1114,7 @@ revision matches.
 <details>
 <summary><strong>cwide</strong> — Customize wide kubectl get output</summary>
 
-- **Version**: v0.9.7
+- **Version**: v0.9.8
 - **Homepage**: https://github.com/reborn1867/kubectl-cwide
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#cwide`
@@ -1576,7 +1576,7 @@ revision matches.
 <details>
 <summary><strong>fd</strong> — Find resources and perform action on them.</summary>
 
-- **Version**: v0.19.4
+- **Version**: v0.19.5
 - **Homepage**: https://github.com/alikhil/kubectl-find
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#fd`
