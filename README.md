@@ -64,7 +64,7 @@ revision matches.
 
 <!-- BEGIN GENERATED PLUGIN LIST -->
 
-442 plugins.
+444 plugins.
 
 <details>
 <summary><strong>access-matrix</strong> — Show an RBAC access matrix for server resources</summary>
@@ -1343,6 +1343,17 @@ revision matches.
 
 </details>
 <details>
+<summary><strong>dropped-fields</strong> — Find manifest fields that the cluster would drop</summary>
+
+- **Version**: v0.1.0
+- **Homepage**: https://github.com/Aanjney/kubectl-dropped-fields
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#dropped-fields`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#dropped-fields`, then `kubectl dropped-fields`
+- **Binary**: `kubectl-dropped_fields`
+
+</details>
+<details>
 <summary><strong>duck</strong> — List custom resources with ducktype support</summary>
 
 - **Version**: v0.0.1
@@ -2223,6 +2234,17 @@ revision matches.
 
 </details>
 <details>
+<summary><strong>kli</strong> — Show workload components and status</summary>
+
+- **Version**: v0.4.1
+- **Homepage**: https://github.com/dsx-ai-factory/workload-map
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#kli`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#kli`, then `kubectl kli`
+- **Binary**: `kubectl-kli`
+
+</details>
+<details>
 <summary><strong>klock</strong> — Watches resources</summary>
 
 - **Version**: v0.9.3
@@ -2797,7 +2819,7 @@ revision matches.
 <details>
 <summary><strong>mtv</strong> — Migrate VMs to KubeVirt using Forklift</summary>
 
-- **Version**: v0.3.39
+- **Version**: v0.3.41
 - **Homepage**: https://github.com/yaacov/kubectl-mtv
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#mtv`
@@ -4216,7 +4238,7 @@ revision matches.
 <details>
 <summary><strong>status</strong> — Show status of Kubernetes resources at a glance.</summary>
 
-- **Version**: v0.7.31
+- **Version**: v0.7.32
 - **Homepage**: https://github.com/bergerx/kubectl-status
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#status`

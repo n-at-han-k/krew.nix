@@ -5267,6 +5267,37 @@
     },
     "version": "v0.3.0"
   },
+  "dropped-fields": {
+    "description": "Find manifest fields that the cluster would drop",
+    "homepage": "https://github.com/Aanjney/kubectl-dropped-fields",
+    "systems": {
+      "aarch64-darwin": {
+        "bin": "kubectl-dropped_fields",
+        "files": null,
+        "sha256": "5a5139875f58cbe34fb6bcc95e47b9def108848f08ed60ea6bbf633458fb0d2e",
+        "url": "https://github.com/Aanjney/kubectl-dropped-fields/releases/download/v0.1.0/kubectl-dropped-fields_darwin_arm64.tar.gz"
+      },
+      "aarch64-linux": {
+        "bin": "kubectl-dropped_fields",
+        "files": null,
+        "sha256": "adae7bc3bef4f2f2a7836d0fffd3e356114ab2f301a11d615016bcfb88839d8d",
+        "url": "https://github.com/Aanjney/kubectl-dropped-fields/releases/download/v0.1.0/kubectl-dropped-fields_linux_arm64.tar.gz"
+      },
+      "x86_64-darwin": {
+        "bin": "kubectl-dropped_fields",
+        "files": null,
+        "sha256": "1d32b454089a5843177b55ad1c9a04cc3c75ce0961f8069e94f708ffd9e630b9",
+        "url": "https://github.com/Aanjney/kubectl-dropped-fields/releases/download/v0.1.0/kubectl-dropped-fields_darwin_amd64.tar.gz"
+      },
+      "x86_64-linux": {
+        "bin": "kubectl-dropped_fields",
+        "files": null,
+        "sha256": "a87cb263e0b01e354acf71bf2164c388acaa9d3fb6944e5f4655f48fa9f105fd",
+        "url": "https://github.com/Aanjney/kubectl-dropped-fields/releases/download/v0.1.0/kubectl-dropped-fields_linux_amd64.tar.gz"
+      }
+    },
+    "version": "v0.1.0"
+  },
   "duck": {
     "description": "List custom resources with ducktype support",
     "homepage": "https://github.com/n3wscott/kubectl-duck",
@@ -8411,6 +8442,37 @@
     },
     "version": "v0.1.0"
   },
+  "kli": {
+    "description": "Show workload components and status",
+    "homepage": "https://github.com/dsx-ai-factory/workload-map",
+    "systems": {
+      "aarch64-darwin": {
+        "bin": "kli",
+        "files": null,
+        "sha256": "5ff20cf00e642355ef904054f94d6c5361cf6d98510c273dbf0acd3dafc705c8",
+        "url": "https://github.com/dsx-ai-factory/workload-map/releases/download/v0.4.1/karta_0.4.1_darwin_arm64.tar.gz"
+      },
+      "aarch64-linux": {
+        "bin": "kli",
+        "files": null,
+        "sha256": "1709e416bf83cd5d904113d79ff425e5a006e1de57564821d33f1ce689f8f2c5",
+        "url": "https://github.com/dsx-ai-factory/workload-map/releases/download/v0.4.1/karta_0.4.1_linux_arm64.tar.gz"
+      },
+      "x86_64-darwin": {
+        "bin": "kli",
+        "files": null,
+        "sha256": "bb777d3a9965fbadce862ec4149e3fc14ed5c5dea64a121ffd4641fef71fdcf6",
+        "url": "https://github.com/dsx-ai-factory/workload-map/releases/download/v0.4.1/karta_0.4.1_darwin_amd64.tar.gz"
+      },
+      "x86_64-linux": {
+        "bin": "kli",
+        "files": null,
+        "sha256": "9a36a6d47020b00742d6d8051adc2cb0ea55c6664cca0fac6d412497906ac83f",
+        "url": "https://github.com/dsx-ai-factory/workload-map/releases/download/v0.4.1/karta_0.4.1_linux_amd64.tar.gz"
+      }
+    },
+    "version": "v0.4.1"
+  },
   "klock": {
     "description": "Watches resources",
     "homepage": "https://github.com/applejag/kubectl-klock",
@@ -10755,8 +10817,8 @@
             "to": "."
           }
         ],
-        "sha256": "3a613af95d37d05b62183103c2560e7964ce45acebd3e83b910b6f1173fc4aef",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.39/kubectl-mtv-v0.3.39-darwin-arm64.tar.gz"
+        "sha256": "9e8d3227f38dcb0f227c11020463bc3feb20c58a6d80567df5c5db6d51dd1f77",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.41/kubectl-mtv-v0.3.41-darwin-arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-mtv",
@@ -10770,8 +10832,8 @@
             "to": "."
           }
         ],
-        "sha256": "576d1263385b8db02b6f4ed8e1e295bb1c715110cdb67df0b7ac51db736d8712",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.39/kubectl-mtv-v0.3.39-linux-arm64.tar.gz"
+        "sha256": "e4b1cf4281470352c9aab9496691db6092d38bcc4da086c37ee275aedbb66d70",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.41/kubectl-mtv-v0.3.41-linux-arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-mtv",
@@ -10785,8 +10847,8 @@
             "to": "."
           }
         ],
-        "sha256": "42da5b22ea3e877bb8d86f99d93f10ec44c54a864f4f8e3d85270a874c6b8268",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.39/kubectl-mtv-v0.3.39-darwin-amd64.tar.gz"
+        "sha256": "2d744c227bfb5de9299d11cdcfa11867294f6986ca9a6619aa29433790418085",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.41/kubectl-mtv-v0.3.41-darwin-amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-mtv",
@@ -10800,11 +10862,11 @@
             "to": "."
           }
         ],
-        "sha256": "6e23d3ad5d85d0930b3be220a80b58f836a0f824bd9f71789cba41cd4b1bddc9",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.39/kubectl-mtv-v0.3.39-linux-amd64.tar.gz"
+        "sha256": "cea38f3453561b6fe027e5b23b3d413764a49372ec7182ec2cfbe42f9ee49c9d",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.41/kubectl-mtv-v0.3.41-linux-amd64.tar.gz"
       }
     },
-    "version": "v0.3.39"
+    "version": "v0.3.41"
   },
   "mtv-metrics": {
     "description": "Query Prometheus/Thanos metrics for Kubernetes MTV/Forklift",
@@ -16617,8 +16679,8 @@
             "to": "."
           }
         ],
-        "sha256": "62e8e90b48ab20149e5ddaf4ca526ad8fb8dad43121d1824554ade6c670c5030",
-        "url": "https://github.com/bergerx/kubectl-status/releases/download/v0.7.31/status_darwin_arm64.tar.gz"
+        "sha256": "84c9d8b03b1047c26331fac164138ea2da41b7a1efd94860156d9cfec9014ace",
+        "url": "https://github.com/bergerx/kubectl-status/releases/download/v0.7.32/status_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "status",
@@ -16632,8 +16694,8 @@
             "to": "."
           }
         ],
-        "sha256": "403ae1e787a73734cd371c27d6b1069447ea82a2afe4c0881b3078e42e286c07",
-        "url": "https://github.com/bergerx/kubectl-status/releases/download/v0.7.31/status_linux_arm64.tar.gz"
+        "sha256": "d3afacea1377a37a09a1d2f2a03a440b9c356ec0d2c5e3048d3b2b8db88d153b",
+        "url": "https://github.com/bergerx/kubectl-status/releases/download/v0.7.32/status_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "status",
@@ -16647,8 +16709,8 @@
             "to": "."
           }
         ],
-        "sha256": "76e588c18730970a839bbfadbc2476b150447eaf50f4d605f8539a865794f721",
-        "url": "https://github.com/bergerx/kubectl-status/releases/download/v0.7.31/status_darwin_amd64.tar.gz"
+        "sha256": "4630a70c4fb7f425ce0a2c8d616d93e0f4ff13aa7dc1350ac9eec7985e52b6da",
+        "url": "https://github.com/bergerx/kubectl-status/releases/download/v0.7.32/status_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "status",
@@ -16662,11 +16724,11 @@
             "to": "."
           }
         ],
-        "sha256": "53ed499a00a94514219b5f8b15a37a80c0bfe817bc65d738e8a854d43e181ed2",
-        "url": "https://github.com/bergerx/kubectl-status/releases/download/v0.7.31/status_linux_amd64.tar.gz"
+        "sha256": "8a6eb1dc758088b41c58f208d19643a31908ae0ca8ad105519ec109422ede6a9",
+        "url": "https://github.com/bergerx/kubectl-status/releases/download/v0.7.32/status_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.7.31"
+    "version": "v0.7.32"
   },
   "stern": {
     "description": "Multi pod and container log tailing",
