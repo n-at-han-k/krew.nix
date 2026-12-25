@@ -894,7 +894,7 @@ revision matches.
 <details>
 <summary><strong>cost</strong> — View cluster cost information</summary>
 
-- **Version**: v0.6.6
+- **Version**: v0.7.0
 - **Homepage**: https://github.com/kubecost/kubectl-cost
 - **Platforms**: aarch64-darwin, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#cost`
@@ -2819,7 +2819,7 @@ revision matches.
 <details>
 <summary><strong>mtv</strong> — Migrate VMs to KubeVirt using Forklift</summary>
 
-- **Version**: v0.3.41
+- **Version**: v0.3.44
 - **Homepage**: https://github.com/yaacov/kubectl-mtv
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#mtv`
@@ -3655,7 +3655,7 @@ revision matches.
 <details>
 <summary><strong>readonly-leaky</strong> — Read-only wrapper that shows secret values</summary>
 
-- **Version**: v0.7.2
+- **Version**: v0.7.3
 - **Homepage**: https://github.com/Evaneos/kubectl-readonly
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#readonly-leaky`
@@ -3666,7 +3666,7 @@ revision matches.
 <details>
 <summary><strong>readonly-strict</strong> — Read-only wrapper with a sanitized environment</summary>
 
-- **Version**: v0.7.2
+- **Version**: v0.7.3
 - **Homepage**: https://github.com/Evaneos/kubectl-readonly
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#readonly-strict`
@@ -3677,7 +3677,7 @@ revision matches.
 <details>
 <summary><strong>readonly</strong> — Guardrail against accidental cluster changes</summary>
 
-- **Version**: v0.7.2
+- **Version**: v0.7.3
 - **Homepage**: https://github.com/Evaneos/kubectl-readonly
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#readonly`

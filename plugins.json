@@ -3172,8 +3172,8 @@
             "to": "."
           }
         ],
-        "sha256": "bb58cb6c4a8b3d6a4a2152bb1f469601b0fbd57d5784a77bd3b9df864d59a375",
-        "url": "https://github.com/kubecost/kubectl-cost/releases/download/v0.6.6/kubectl-cost-darwin-arm64.tar.gz"
+        "sha256": "53714ef11eb4ac47213cad9347bbec9a87d8663de0df7850625516d287fa6c97",
+        "url": "https://github.com/kubecost/kubectl-cost/releases/download/v0.7.0/kubectl-cost-darwin-arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-cost",
@@ -3187,8 +3187,8 @@
             "to": "."
           }
         ],
-        "sha256": "f0e11734dd683d688ff1f47ed5d087f7eaad2761b0ef2281ebbd2f54ee670865",
-        "url": "https://github.com/kubecost/kubectl-cost/releases/download/v0.6.6/kubectl-cost-darwin-amd64.tar.gz"
+        "sha256": "fc4566f2fd490345a92dc1ed962bfce681d38d3e5fa412154ab528d47bb5cedc",
+        "url": "https://github.com/kubecost/kubectl-cost/releases/download/v0.7.0/kubectl-cost-darwin-amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-cost",
@@ -3202,11 +3202,11 @@
             "to": "."
           }
         ],
-        "sha256": "1b9a768763b3a0dbcd8570935ad60c376542f137550abe049dd63fcec68a0eaf",
-        "url": "https://github.com/kubecost/kubectl-cost/releases/download/v0.6.6/kubectl-cost-linux-amd64.tar.gz"
+        "sha256": "4d608b38b2e43a5b17c114972ec622ad9746931623e7cef3e50355eba40a1b73",
+        "url": "https://github.com/kubecost/kubectl-cost/releases/download/v0.7.0/kubectl-cost-linux-amd64.tar.gz"
       }
     },
-    "version": "v0.6.6"
+    "version": "v0.7.0"
   },
   "cost-scan": {
     "description": "Read-only cluster cost waste scanner",
@@ -10817,8 +10817,8 @@
             "to": "."
           }
         ],
-        "sha256": "9e8d3227f38dcb0f227c11020463bc3feb20c58a6d80567df5c5db6d51dd1f77",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.41/kubectl-mtv-v0.3.41-darwin-arm64.tar.gz"
+        "sha256": "58f1cee130f96d3b968b7e16b644ec5be048f662a7dcd58486b2e5d2a2408608",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.44/kubectl-mtv-v0.3.44-darwin-arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-mtv",
@@ -10832,8 +10832,8 @@
             "to": "."
           }
         ],
-        "sha256": "e4b1cf4281470352c9aab9496691db6092d38bcc4da086c37ee275aedbb66d70",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.41/kubectl-mtv-v0.3.41-linux-arm64.tar.gz"
+        "sha256": "320cc61678c22396dd3e41b65bccacd44f1aba8be043ffa4fa978716ad321102",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.44/kubectl-mtv-v0.3.44-linux-arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-mtv",
@@ -10847,8 +10847,8 @@
             "to": "."
           }
         ],
-        "sha256": "2d744c227bfb5de9299d11cdcfa11867294f6986ca9a6619aa29433790418085",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.41/kubectl-mtv-v0.3.41-darwin-amd64.tar.gz"
+        "sha256": "d6b998add5b48da712048c25e9ee804b20d84a988404a3979742b57842a5b5fd",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.44/kubectl-mtv-v0.3.44-darwin-amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-mtv",
@@ -10862,11 +10862,11 @@
             "to": "."
           }
         ],
-        "sha256": "cea38f3453561b6fe027e5b23b3d413764a49372ec7182ec2cfbe42f9ee49c9d",
-        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.41/kubectl-mtv-v0.3.41-linux-amd64.tar.gz"
+        "sha256": "e3cddadb07942b911cbee97c2d317234deb4a79665b2f9be22080379b804adf4",
+        "url": "https://github.com/yaacov/kubectl-mtv/releases/download/v0.3.44/kubectl-mtv-v0.3.44-linux-amd64.tar.gz"
       }
     },
-    "version": "v0.3.41"
+    "version": "v0.3.44"
   },
   "mtv-metrics": {
     "description": "Query Prometheus/Thanos metrics for Kubernetes MTV/Forklift",
@@ -14217,29 +14217,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-readonly",
         "files": null,
-        "sha256": "f74e34bfbf0b7554e2eaf3d83cd5562d0d44873c0314574a81f4300225877ec6",
-        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.2/kubectl-readonly_0.7.2_darwin_arm64.tar.gz"
+        "sha256": "5eed6ef7a80a2db68e7bdb9f51737766041b97444eadc51db5d995b3a9e2c26c",
+        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.3/kubectl-readonly_0.7.3_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-readonly",
         "files": null,
-        "sha256": "e99581198fe1e8dfc3c508a0d3ccd6ecc5e9fabd980cade47d06f021c3b46e95",
-        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.2/kubectl-readonly_0.7.2_linux_arm64.tar.gz"
+        "sha256": "45a731bfac385d761362267e2141fb513ebac3be8d62616a9ea827bcb8dbb396",
+        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.3/kubectl-readonly_0.7.3_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-readonly",
         "files": null,
-        "sha256": "bc5b3f7eb4226e88f1ba9360a5e15bd9fc019161826fa8a5f1ec02099272aa99",
-        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.2/kubectl-readonly_0.7.2_darwin_amd64.tar.gz"
+        "sha256": "535d21ce1269ba9544c9bbcdf960e140e6287871018fb7ba101f107c2fd72099",
+        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.3/kubectl-readonly_0.7.3_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-readonly",
         "files": null,
-        "sha256": "e01d4c7e5c32370a124ee03c6aea62612b14e58764a71507e94d3b88bfdc7f4c",
-        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.2/kubectl-readonly_0.7.2_linux_amd64.tar.gz"
+        "sha256": "6dbd5fd088d07154da1a3f2cabfa86d7a5d367dbf8cf320b94e698724d71780e",
+        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.3/kubectl-readonly_0.7.3_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.7.2"
+    "version": "v0.7.3"
   },
   "readonly-leaky": {
     "description": "Read-only wrapper that shows secret values",
@@ -14248,29 +14248,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-readonly-leaky",
         "files": null,
-        "sha256": "913b4f5e9d5f8c4c696324e84f1374cfa0ece4e9da7b90b94539f064174c5e8e",
-        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.2/kubectl-readonly-leaky_0.7.2_darwin_arm64.tar.gz"
+        "sha256": "8a1249798325bb999ae698ae965ddf0c1eca1aa232ea33d2f46dc695124ae359",
+        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.3/kubectl-readonly-leaky_0.7.3_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-readonly-leaky",
         "files": null,
-        "sha256": "e9ad9fd94ff39f04112d31b7e72139dbbc273211df86fb771cbcfff5752d02b6",
-        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.2/kubectl-readonly-leaky_0.7.2_linux_arm64.tar.gz"
+        "sha256": "d3e384b173992180eac788325b7603ba7c914bc8747dc507bea483de1dfff186",
+        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.3/kubectl-readonly-leaky_0.7.3_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-readonly-leaky",
         "files": null,
-        "sha256": "05fdbfe68ad08c879b1ae070778c1daece680b95f572437427c297093c3feae9",
-        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.2/kubectl-readonly-leaky_0.7.2_darwin_amd64.tar.gz"
+        "sha256": "f5e18931ab43eb885e5a64406d416a4682224f5c4456da9fca12646f4775ef7a",
+        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.3/kubectl-readonly-leaky_0.7.3_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-readonly-leaky",
         "files": null,
-        "sha256": "ba78a16386c492720ce1959e6b51fa7185340962331fef53556dd7b4831dd858",
-        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.2/kubectl-readonly-leaky_0.7.2_linux_amd64.tar.gz"
+        "sha256": "6b98b8a97641e7be195f110a1018bd799036c7f593728bab88760422834705c8",
+        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.3/kubectl-readonly-leaky_0.7.3_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.7.2"
+    "version": "v0.7.3"
   },
   "readonly-strict": {
     "description": "Read-only wrapper with a sanitized environment",
@@ -14279,29 +14279,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-readonly-strict",
         "files": null,
-        "sha256": "d322392a075a82c171b78152cb6f1a5fcc4fb03260f69fe89e6c73c97af4a9ef",
-        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.2/kubectl-readonly-strict_0.7.2_darwin_arm64.tar.gz"
+        "sha256": "8505eb286e49c7ba1d5b2e15c4e6d3f8bb4f2324752cab2af0b5db5a8c42b0f3",
+        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.3/kubectl-readonly-strict_0.7.3_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-readonly-strict",
         "files": null,
-        "sha256": "8bd452ad3daf736a8d03987a9dc837c7692dcd948d96fc530d74cbd8ad1a2035",
-        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.2/kubectl-readonly-strict_0.7.2_linux_arm64.tar.gz"
+        "sha256": "4e402ffad0e00ae05b1c0ecb9b1a7546160ce605479760546ad037fe51afa7fe",
+        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.3/kubectl-readonly-strict_0.7.3_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-readonly-strict",
         "files": null,
-        "sha256": "eb996f4352b0eb0b0296a4eb6baf81ff655296cbdddefe608d66000e1ab4b25f",
-        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.2/kubectl-readonly-strict_0.7.2_darwin_amd64.tar.gz"
+        "sha256": "12363de8cabfc3d7e5e7b196fd159395e888e63e40011a1fde281ffa35985ecb",
+        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.3/kubectl-readonly-strict_0.7.3_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-readonly-strict",
         "files": null,
-        "sha256": "679960fead6caa46ea0996f496c10d245bfd84c0d70bab70ecc75780760e2377",
-        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.2/kubectl-readonly-strict_0.7.2_linux_amd64.tar.gz"
+        "sha256": "d0ecbb971b8eef06d9ea44b9b541cd464d7b6707ea68fa301d2707a9e814070a",
+        "url": "https://github.com/Evaneos/kubectl-readonly/releases/download/v0.7.3/kubectl-readonly-strict_0.7.3_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.7.2"
+    "version": "v0.7.3"
   },
   "realname-diff": {
     "description": "Diffs live and local resources ignoring Kustomize hash-suffixes",
