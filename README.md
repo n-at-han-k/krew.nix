@@ -806,7 +806,7 @@ revision matches.
 <details>
 <summary><strong>conditioner</strong> — Add, update, or remove conditions on Kubernetes nodes</summary>
 
-- **Version**: v1.6.6
+- **Version**: v1.7.0
 - **Homepage**: https://github.com/devbytes-cloud/conditioner
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#conditioner`
@@ -1004,7 +1004,7 @@ revision matches.
 <details>
 <summary><strong>crossplane-doctor</strong> — Find and unstick stuck Crossplane resources</summary>
 
-- **Version**: v0.6.2
+- **Version**: v0.7.0
 - **Homepage**: https://github.com/efekaya-devops/crossplane-doctor
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#crossplane-doctor`
@@ -3578,7 +3578,7 @@ revision matches.
 <details>
 <summary><strong>radar</strong> — Cluster dashboard with topology and traffic maps</summary>
 
-- **Version**: v1.24.2
+- **Version**: v1.25.0
 - **Homepage**: https://github.com/skyhook-io/radar
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#radar`

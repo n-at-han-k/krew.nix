@@ -2844,29 +2844,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-conditioner",
         "files": null,
-        "sha256": "87c82c3433fffc48d3dc33cd2583abc6d97b84540e25815d85ab16d90f07c73d",
-        "url": "https://github.com/devbytes-cloud/conditioner/releases/download/v1.6.6/conditioner_Darwin_arm64.tar.gz"
+        "sha256": "12c14751b9e3d47f7b6165c2d39afa7f783a5a9bad8ac108a7b2d8ababa871d2",
+        "url": "https://github.com/devbytes-cloud/conditioner/releases/download/v1.7.0/conditioner_Darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-conditioner",
         "files": null,
-        "sha256": "75553ba167d54c94c1c30540bbf314e419e7e2138bd3fe6adbc85b7dc7f10060",
-        "url": "https://github.com/devbytes-cloud/conditioner/releases/download/v1.6.6/conditioner_Linux_arm64.tar.gz"
+        "sha256": "3c07d46c4f19dba78430689459bfeeec33b28de1d9ac91765c7e48e650e1ca4a",
+        "url": "https://github.com/devbytes-cloud/conditioner/releases/download/v1.7.0/conditioner_Linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-conditioner",
         "files": null,
-        "sha256": "0dd45b6b134c8a67ff401f6ca2de4caf73a32d87d4e0693feb2d91afcc790de8",
-        "url": "https://github.com/devbytes-cloud/conditioner/releases/download/v1.6.6/conditioner_Darwin_x86_64.tar.gz"
+        "sha256": "af4c1dd5fa76efb6eb2e7dbe4ecdb7f9615e2520eea5234d4dcb8b68ea85e45f",
+        "url": "https://github.com/devbytes-cloud/conditioner/releases/download/v1.7.0/conditioner_Darwin_x86_64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-conditioner",
         "files": null,
-        "sha256": "29306fce69197597f3042760bba16c0df461494b12e5b93f44c00e2c5af70521",
-        "url": "https://github.com/devbytes-cloud/conditioner/releases/download/v1.6.6/conditioner_Linux_x86_64.tar.gz"
+        "sha256": "3b89d479619dfcc92d7e3d501d2fe35f0ed60db5cccaa9b473dc7471a551461b",
+        "url": "https://github.com/devbytes-cloud/conditioner/releases/download/v1.7.0/conditioner_Linux_x86_64.tar.gz"
       }
     },
-    "version": "v1.6.6"
+    "version": "v1.7.0"
   },
   "config-cleanup": {
     "description": "Automatically clean up your kubeconfig",
@@ -3732,8 +3732,8 @@
             "to": "."
           }
         ],
-        "sha256": "1d61719f639141ab144f3b48c8fc19fccad16827f923d28d221bbcd6be57d2fc",
-        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.6.2/crossplane-doctor_v0.6.2_darwin_arm64.tar.gz"
+        "sha256": "337bfce262efb8823bf744b24eae186b638e8c97f2fbce0b7bb4d9d30de31f1a",
+        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.7.0/crossplane-doctor_v0.7.0_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "crossplane-doctor",
@@ -3747,8 +3747,8 @@
             "to": "."
           }
         ],
-        "sha256": "8010cf6b569cba1f2787658c788074babf617c7bd3e36e0bfb6841c8771854bb",
-        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.6.2/crossplane-doctor_v0.6.2_linux_arm64.tar.gz"
+        "sha256": "198dcc874b90af8ae95b7e95bbcd9b1fbd7f58dc291797e01538bee0d749973b",
+        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.7.0/crossplane-doctor_v0.7.0_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "crossplane-doctor",
@@ -3762,8 +3762,8 @@
             "to": "."
           }
         ],
-        "sha256": "c6a0d722528f973995be0faf7e601d4fcf99551e844856bbc2fe528537753a30",
-        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.6.2/crossplane-doctor_v0.6.2_darwin_amd64.tar.gz"
+        "sha256": "00d65b86973bfc9cdca0b04688ce31a9917fc68f2a81c231deae37ff50d39961",
+        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.7.0/crossplane-doctor_v0.7.0_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "crossplane-doctor",
@@ -3777,11 +3777,11 @@
             "to": "."
           }
         ],
-        "sha256": "653199a2d427054f4edf2d1c992f93cdc42b2dc3e23a246aa27190e07ca14f03",
-        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.6.2/crossplane-doctor_v0.6.2_linux_amd64.tar.gz"
+        "sha256": "3f58fb68db4196c2f72762060d09a2ac4544e1abb6db935ba82ec8407aaeb83a",
+        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.7.0/crossplane-doctor_v0.7.0_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.6.2"
+    "version": "v0.7.0"
   },
   "crust-gather": {
     "description": "Collect cluster state and serve it via an API server",
@@ -13958,8 +13958,8 @@
             "to": "."
           }
         ],
-        "sha256": "4408003ed59dbefe975c94244c64a832f2e3ea6103f5ef254b5b4b301932f6b1",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.2/radar_v1.24.2_darwin_arm64.tar.gz"
+        "sha256": "ec4e5699afc64477e40c964a7e923329b75b785ec5c62cc0b080186553a838ba",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.25.0/radar_v1.25.0_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-radar",
@@ -13973,8 +13973,8 @@
             "to": "."
           }
         ],
-        "sha256": "65534e01d4c69fad69494717e434210d051296940feadeaec0e24374d64a0578",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.2/radar_v1.24.2_linux_arm64.tar.gz"
+        "sha256": "4dcfc0cf7cd330a7a068120577de47f6043e7c777edc04a417b0352b83fb3141",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.25.0/radar_v1.25.0_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-radar",
@@ -13988,8 +13988,8 @@
             "to": "."
           }
         ],
-        "sha256": "06114be9f94a50fa4068b8c51d8412af1508e0de1963f4172567da1c5a6334b7",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.2/radar_v1.24.2_darwin_amd64.tar.gz"
+        "sha256": "967fd8085d0a15bce96689e7773d24d47ce7e1e99b9d62d4233aa3f3e57a83e5",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.25.0/radar_v1.25.0_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-radar",
@@ -14003,11 +14003,11 @@
             "to": "."
           }
         ],
-        "sha256": "4069f0a08b280fe2413454fab0894940438f6542050146b4ad5a50f086db8565",
-        "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.2/radar_v1.24.2_linux_amd64.tar.gz"
+        "sha256": "956f991734142d8225ea2b6de717295792b65cf4adf39bec929dbfd27ed09596",
+        "url": "https://github.com/skyhook-io/radar/releases/download/v1.25.0/radar_v1.25.0_linux_amd64.tar.gz"
       }
     },
-    "version": "v1.24.2"
+    "version": "v1.25.0"
   },
   "ray": {
     "description": "Ray kubectl plugin",
