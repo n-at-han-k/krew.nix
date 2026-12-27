@@ -1004,7 +1004,7 @@ revision matches.
 <details>
 <summary><strong>crossplane-doctor</strong> — Find and unstick stuck Crossplane resources</summary>
 
-- **Version**: v0.7.0
+- **Version**: v0.8.0
 - **Homepage**: https://github.com/efekaya-devops/crossplane-doctor
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#crossplane-doctor`
@@ -3523,7 +3523,7 @@ revision matches.
 <details>
 <summary><strong>pv-mounter</strong> — Mount PVC locally using SSHFS or NFS</summary>
 
-- **Version**: v26.48.0
+- **Version**: v26.52.0
 - **Homepage**: https://github.com/fenio/pv-mounter
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#pv-mounter`
@@ -4898,7 +4898,7 @@ revision matches.
 <details>
 <summary><strong>wild</strong> — Use wildcard patterns for kubectl get/describe/delete</summary>
 
-- **Version**: v1.0.12
+- **Version**: v1.1.0
 - **Homepage**: https://github.com/alex-vee-sh/kube-wild
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#wild`

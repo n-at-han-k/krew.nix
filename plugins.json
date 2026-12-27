@@ -3732,8 +3732,8 @@
             "to": "."
           }
         ],
-        "sha256": "337bfce262efb8823bf744b24eae186b638e8c97f2fbce0b7bb4d9d30de31f1a",
-        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.7.0/crossplane-doctor_v0.7.0_darwin_arm64.tar.gz"
+        "sha256": "c6bb2e498ffd5f5bf7b0c3e9553bd7a6abb20c0cb824e8aea190eb689cfaff36",
+        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.8.0/crossplane-doctor_v0.8.0_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "crossplane-doctor",
@@ -3747,8 +3747,8 @@
             "to": "."
           }
         ],
-        "sha256": "198dcc874b90af8ae95b7e95bbcd9b1fbd7f58dc291797e01538bee0d749973b",
-        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.7.0/crossplane-doctor_v0.7.0_linux_arm64.tar.gz"
+        "sha256": "660a69db3f498ff443359a3a567f8ffe132756d8405eb51bbb3dca5af1ee74dd",
+        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.8.0/crossplane-doctor_v0.8.0_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "crossplane-doctor",
@@ -3762,8 +3762,8 @@
             "to": "."
           }
         ],
-        "sha256": "00d65b86973bfc9cdca0b04688ce31a9917fc68f2a81c231deae37ff50d39961",
-        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.7.0/crossplane-doctor_v0.7.0_darwin_amd64.tar.gz"
+        "sha256": "5bc27335d94e9da5653868f1b72946a71cebd15275834aa595dc2f5ead9c894d",
+        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.8.0/crossplane-doctor_v0.8.0_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "crossplane-doctor",
@@ -3777,11 +3777,11 @@
             "to": "."
           }
         ],
-        "sha256": "3f58fb68db4196c2f72762060d09a2ac4544e1abb6db935ba82ec8407aaeb83a",
-        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.7.0/crossplane-doctor_v0.7.0_linux_amd64.tar.gz"
+        "sha256": "b500780b01e2dee3270aee1c2d7df52df0beb01e7b7f324f983bfffb1b8616a8",
+        "url": "https://github.com/efekaya-devops/crossplane-doctor/releases/download/v0.8.0/crossplane-doctor_v0.8.0_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.7.0"
+    "version": "v0.8.0"
   },
   "crust-gather": {
     "description": "Collect cluster state and serve it via an API server",
@@ -13761,8 +13761,8 @@
             "to": "."
           }
         ],
-        "sha256": "3ae360ff5e7069cce57515ada32e331f78777fe88d33f49a88e4d0d78ebf3527",
-        "url": "https://github.com/fenio/pv-mounter/releases/download/v26.48.0/pv-mounter_v26.48.0_darwin_arm64.tar.gz"
+        "sha256": "c02253054c044691b0e7acf11ed922f60603cc7e56cad22f8a1b2f8d50b5e50e",
+        "url": "https://github.com/fenio/pv-mounter/releases/download/v26.52.0/pv-mounter_v26.52.0_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "pv-mounter",
@@ -13776,8 +13776,8 @@
             "to": "."
           }
         ],
-        "sha256": "f9bc8fb44c4865a6f01501d953e82c65a5561db1c58b427755bd6545c0bff9ac",
-        "url": "https://github.com/fenio/pv-mounter/releases/download/v26.48.0/pv-mounter_v26.48.0_linux_arm64.tar.gz"
+        "sha256": "63aad059c1f06790c201e93f862e5bc76737f6048e6601db839aaee643b182de",
+        "url": "https://github.com/fenio/pv-mounter/releases/download/v26.52.0/pv-mounter_v26.52.0_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "pv-mounter",
@@ -13791,8 +13791,8 @@
             "to": "."
           }
         ],
-        "sha256": "a40fb43c4d7d15ecccb4673477078ac8d54e6c2c556d18a0d154905e5fd0acce",
-        "url": "https://github.com/fenio/pv-mounter/releases/download/v26.48.0/pv-mounter_v26.48.0_darwin_amd64.tar.gz"
+        "sha256": "0ede858359242bb3a35079a01deee99ebcb00b34df46ea618ea86fa8fb072bc0",
+        "url": "https://github.com/fenio/pv-mounter/releases/download/v26.52.0/pv-mounter_v26.52.0_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "pv-mounter",
@@ -13806,11 +13806,11 @@
             "to": "."
           }
         ],
-        "sha256": "aeb14b73991b76ec389fe84953de0bda6551e3cb9811b4f9006ff48d68d937a3",
-        "url": "https://github.com/fenio/pv-mounter/releases/download/v26.48.0/pv-mounter_v26.48.0_linux_amd64.tar.gz"
+        "sha256": "156411b7e8fd4b7c2ba2d1401fb277fa959a8afdacc2eb17f2d17c27c2fee35d",
+        "url": "https://github.com/fenio/pv-mounter/releases/download/v26.52.0/pv-mounter_v26.52.0_linux_amd64.tar.gz"
       }
     },
-    "version": "v26.48.0"
+    "version": "v26.52.0"
   },
   "pvbench": {
     "description": "Inspect and benchmark Kubernetes storage",
@@ -19165,8 +19165,8 @@
             "to": "LICENSE"
           }
         ],
-        "sha256": "720e27e2490f59c3d4d9779d0f08384401ff0e1f980a58952100f5cb65db56bf",
-        "url": "https://github.com/alex-vee-sh/kube-wild/releases/download/v1.0.12/kubectl-wild_darwin_arm64.tar.gz"
+        "sha256": "841617e8d59f8d8ac10f0e9f43123fbfd9b761b1e1d142fe2f060ae5627f45f0",
+        "url": "https://github.com/alex-vee-sh/kube-wild/releases/download/v1.1.0/kubectl-wild_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-wild",
@@ -19180,8 +19180,8 @@
             "to": "LICENSE"
           }
         ],
-        "sha256": "eb3d43d029469d8d58b1ac7510372c6d24897ba52947627a8ff080ddc7c4f50e",
-        "url": "https://github.com/alex-vee-sh/kube-wild/releases/download/v1.0.12/kubectl-wild_linux_arm64.tar.gz"
+        "sha256": "12710e575a96a6b95a6e165c8b7de9416e5c014b0bb43b26f23baa189431d3f0",
+        "url": "https://github.com/alex-vee-sh/kube-wild/releases/download/v1.1.0/kubectl-wild_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-wild",
@@ -19195,8 +19195,8 @@
             "to": "LICENSE"
           }
         ],
-        "sha256": "386023176307c6d67003f05c8ff6c1e09ac97bf397034540b21465836a4ec99e",
-        "url": "https://github.com/alex-vee-sh/kube-wild/releases/download/v1.0.12/kubectl-wild_darwin_amd64.tar.gz"
+        "sha256": "b862e6a92890f6e77ac93ea526ae9c915f223196ad7250d132fcf6c03d0ffc0e",
+        "url": "https://github.com/alex-vee-sh/kube-wild/releases/download/v1.1.0/kubectl-wild_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-wild",
@@ -19210,11 +19210,11 @@
             "to": "LICENSE"
           }
         ],
-        "sha256": "4ba2f553b2bcacb1a76b3f0f17dadfd3211d56acef4c2cb0682c5699d3cc3d5c",
-        "url": "https://github.com/alex-vee-sh/kube-wild/releases/download/v1.0.12/kubectl-wild_linux_amd64.tar.gz"
+        "sha256": "44213ec4915189fd6cd676a3b7076f7710b9a31a69318ac101e8f4af73e12d6c",
+        "url": "https://github.com/alex-vee-sh/kube-wild/releases/download/v1.1.0/kubectl-wild_linux_amd64.tar.gz"
       }
     },
-    "version": "v1.0.12"
+    "version": "v1.1.0"
   },
   "windows-debug": {
     "description": "Windows node access via kubectl",
