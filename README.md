@@ -1004,7 +1004,7 @@ revision matches.
 <details>
 <summary><strong>crossplane-doctor</strong> — Find and unstick stuck Crossplane resources</summary>
 
-- **Version**: v0.8.0
+- **Version**: v0.9.0
 - **Homepage**: https://github.com/efekaya-devops/crossplane-doctor
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#crossplane-doctor`
@@ -2159,7 +2159,7 @@ revision matches.
 <details>
 <summary><strong>kc</strong> — Interactive CRUD operations to manage kubeconfig</summary>
 
-- **Version**: v0.36.0
+- **Version**: v0.36.2
 - **Homepage**: https://github.com/sunny0826/kubecm
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#kc`
@@ -2346,7 +2346,7 @@ revision matches.
 <details>
 <summary><strong>kor</strong> — Kor is a tool to discover unused K8s resources.</summary>
 
-- **Version**: v0.8.0
+- **Version**: v0.8.1
 - **Homepage**: https://github.com/yonahd/kor
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#kor`
@@ -3578,7 +3578,7 @@ revision matches.
 <details>
 <summary><strong>radar</strong> — Cluster dashboard with topology and traffic maps</summary>
 
-- **Version**: v1.25.0
+- **Version**: v1.25.1
 - **Homepage**: https://github.com/skyhook-io/radar
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#radar`
