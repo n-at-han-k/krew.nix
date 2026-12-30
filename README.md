@@ -64,7 +64,7 @@ revision matches.
 
 <!-- BEGIN GENERATED PLUGIN LIST -->
 
-444 plugins.
+452 plugins.
 
 <details>
 <summary><strong>access-matrix</strong> — Show an RBAC access matrix for server resources</summary>
@@ -311,7 +311,7 @@ revision matches.
 <details>
 <summary><strong>attune</strong> — Inspect and explain Attune pod right-sizing policies</summary>
 
-- **Version**: v0.1.42
+- **Version**: v0.1.43
 - **Homepage**: https://github.com/attune-io/attune
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#attune`
@@ -432,7 +432,7 @@ revision matches.
 <details>
 <summary><strong>broadcast</strong> — Send an HTTP request to every ready pod</summary>
 
-- **Version**: v0.1.3
+- **Version**: v0.1.4
 - **Homepage**: https://github.com/kumarprabhashanand/pod-broadcast
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#broadcast`
@@ -936,6 +936,17 @@ revision matches.
 
 </details>
 <details>
+<summary><strong>cpu-pin</strong> — Inspect CPU pinning, NUMA, and CFS throttling</summary>
+
+- **Version**: v0.1.0
+- **Homepage**: https://github.com/kubectl-ltd/kubectl-cpu-pin
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#cpu-pin`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#cpu-pin`, then `kubectl cpu-pin`
+- **Binary**: `kubectl-cpu_pin`
+
+</details>
+<details>
 <summary><strong>crane</strong> — Easily interact with Crane</summary>
 
 - **Version**: v0.2.0
@@ -1145,6 +1156,17 @@ revision matches.
 
 </details>
 <details>
+<summary><strong>dangling-doctor</strong> — Find dangling selectors and references</summary>
+
+- **Version**: v0.1.0
+- **Homepage**: https://github.com/mrthankyou/dangling-doctor
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#dangling-doctor`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#dangling-doctor`, then `kubectl dangling-doctor`
+- **Binary**: `kubectl-dangling_doctor`
+
+</details>
+<details>
 <summary><strong>datadiff</strong> — Show kubectl diff as changed fields, not lines</summary>
 
 - **Version**: v0.6.0
@@ -1200,6 +1222,17 @@ revision matches.
 
 </details>
 <details>
+<summary><strong>deadlines</strong> — Find timeouts that do not fit together</summary>
+
+- **Version**: v0.1.0
+- **Homepage**: https://github.com/shirzady1934/kubectl-deadlines
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#deadlines`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#deadlines`, then `kubectl deadlines`
+- **Binary**: `kubectl-deadlines`
+
+</details>
+<details>
 <summary><strong>debug-pdb</strong> — Debug Pod Disruption Budgets (PDB)</summary>
 
 - **Version**: v0.1.2
@@ -1241,6 +1274,17 @@ revision matches.
 - **Run**: `nix run github:n-at-han-k/krew.nix#debug-shell`
 - **Install**: `nix profile install github:n-at-han-k/krew.nix#debug-shell`, then `kubectl debug-shell`
 - **Binary**: `kubectl-debug_shell`
+
+</details>
+<details>
+<summary><strong>deck</strong> — Open the dashboards of your cluster from a menu</summary>
+
+- **Version**: v0.2.0
+- **Homepage**: https://kubemoot.github.io/kubectl-deck/
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#deck`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#deck`, then `kubectl deck`
+- **Binary**: `kubectl-deck`
 
 </details>
 <details>
@@ -1340,6 +1384,17 @@ revision matches.
 - **Run**: `nix run github:n-at-han-k/krew.nix#dpm`
 - **Install**: `nix profile install github:n-at-han-k/krew.nix#dpm`, then `kubectl dpm`
 - **Binary**: `kubectl-dpm`
+
+</details>
+<details>
+<summary><strong>dra-inspect</strong> — Inspect and validate Dynamic Resource Allocation</summary>
+
+- **Version**: v0.3.0
+- **Homepage**: https://github.com/johnahull/k8s-dra-inspect
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#dra-inspect`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#dra-inspect`, then `kubectl dra-inspect`
+- **Binary**: `kubectl-dra_inspect`
 
 </details>
 <details>
@@ -2159,7 +2214,7 @@ revision matches.
 <details>
 <summary><strong>kc</strong> — Interactive CRUD operations to manage kubeconfig</summary>
 
-- **Version**: v0.36.2
+- **Version**: v0.36.3
 - **Homepage**: https://github.com/sunny0826/kubecm
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#kc`
@@ -2346,7 +2401,7 @@ revision matches.
 <details>
 <summary><strong>kor</strong> — Kor is a tool to discover unused K8s resources.</summary>
 
-- **Version**: v0.8.1
+- **Version**: v0.8.2
 - **Homepage**: https://github.com/yonahd/kor
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#kor`
@@ -3056,6 +3111,17 @@ revision matches.
 - **Run**: `nix run github:n-at-han-k/krew.nix#np-viewer`
 - **Install**: `nix profile install github:n-at-han-k/krew.nix#np-viewer`, then `kubectl np-viewer`
 - **Binary**: `kubectl-np_viewer`
+
+</details>
+<details>
+<summary><strong>npadvisor</strong> — Build NetworkPolicies from real traffic, safely</summary>
+
+- **Version**: v0.1.1
+- **Homepage**: https://github.com/kevinfinalboss/npadvisor
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#npadvisor`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#npadvisor`, then `kubectl npadvisor`
+- **Binary**: `kubectl-npadvisor`
 
 </details>
 <details>
@@ -3774,6 +3840,17 @@ revision matches.
 
 </details>
 <details>
+<summary><strong>resource-quota</strong> — Check ResourceQuota usage against a limit</summary>
+
+- **Version**: v0.2.1
+- **Homepage**: https://github.com/chcdc/k8s-resource-quotas
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#resource-quota`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#resource-quota`, then `kubectl resource-quota`
+- **Binary**: `kubectl-resource_quota`
+
+</details>
+<details>
 <summary><strong>resource-snapshot</strong> — Prints a snapshot of nodes, pods and HPAs resource usage</summary>
 
 - **Version**: v0.1.3
@@ -4376,6 +4453,17 @@ revision matches.
 - **Run**: `nix run github:n-at-han-k/krew.nix#tap`
 - **Install**: `nix profile install github:n-at-han-k/krew.nix#tap`, then `kubectl tap`
 - **Binary**: `kubectl-tap`
+
+</details>
+<details>
+<summary><strong>tare</strong> — Right-size workloads from CPU pressure, not usage</summary>
+
+- **Version**: v0.2.0
+- **Homepage**: https://github.com/2listic/tare
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#tare`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#tare`, then `kubectl tare`
+- **Binary**: `kubectl-tare`
 
 </details>
 <details>

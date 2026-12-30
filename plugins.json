@@ -943,29 +943,29 @@
       "aarch64-darwin": {
         "bin": "kubectl-attune",
         "files": null,
-        "sha256": "783ea7fed1aea86bfd402a611668a28ff8345c97628d838231a0cd516faf5b66",
-        "url": "https://github.com/attune-io/attune/releases/download/v0.1.42/kubectl-attune_darwin_arm64.tar.gz"
+        "sha256": "779d6fd75e58ed4d45a14e1de35e71726ba15c7596bbc61f82139daaa4ce73da",
+        "url": "https://github.com/attune-io/attune/releases/download/v0.1.43/kubectl-attune_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-attune",
         "files": null,
-        "sha256": "2468a932ff1c87030aaec394410d66fd5e0b11064d5363e05f8ffef5d7148115",
-        "url": "https://github.com/attune-io/attune/releases/download/v0.1.42/kubectl-attune_linux_arm64.tar.gz"
+        "sha256": "d2912efbef8fc770a3dcad423e1e95127d51211cedfbba5e59f7e75d8921d50d",
+        "url": "https://github.com/attune-io/attune/releases/download/v0.1.43/kubectl-attune_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-attune",
         "files": null,
-        "sha256": "f0ab6a06d22c4ee7897a97952fa01cde56f322f8ce001797462d51e03946d1f5",
-        "url": "https://github.com/attune-io/attune/releases/download/v0.1.42/kubectl-attune_darwin_amd64.tar.gz"
+        "sha256": "78fa165c98220fd54634c81d6536c6a582f0fc8ceadb24abb145e144acc31552",
+        "url": "https://github.com/attune-io/attune/releases/download/v0.1.43/kubectl-attune_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-attune",
         "files": null,
-        "sha256": "2f78bd0dc67918f2afcbb7fed8202ce97b4689c1228b7e0bdf81e09377dd60a5",
-        "url": "https://github.com/attune-io/attune/releases/download/v0.1.42/kubectl-attune_linux_amd64.tar.gz"
+        "sha256": "efad17eabb6b3b4d7a963daeb243e6385c1561d31e4df1f62083b70f1d2b86c2",
+        "url": "https://github.com/attune-io/attune/releases/download/v0.1.43/kubectl-attune_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.1.42"
+    "version": "v0.1.43"
   },
   "auth-proxy": {
     "description": "Authentication proxy to a pod or service",
@@ -1365,8 +1365,8 @@
             "to": "."
           }
         ],
-        "sha256": "0ce89db377310baa71021829e6df940b500b70931dda77a9fc112c15cce33226",
-        "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.3/kubectl-broadcast_v0.1.3_darwin_arm64.tar.gz"
+        "sha256": "d2f22be849d5416868d8ca623d2d066ef05403462193686f3b4083abc548dbda",
+        "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.4/kubectl-broadcast_v0.1.4_darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubectl-broadcast",
@@ -1380,8 +1380,8 @@
             "to": "."
           }
         ],
-        "sha256": "73aefbb29fb053c381b6e5aa3eb99d1487d30c94d93c870bee294ae0fde0270a",
-        "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.3/kubectl-broadcast_v0.1.3_linux_arm64.tar.gz"
+        "sha256": "528a1ba116faf14158e13b87ac25f6265ff7019425c701e48f52b1a0d8a04028",
+        "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.4/kubectl-broadcast_v0.1.4_linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubectl-broadcast",
@@ -1395,8 +1395,8 @@
             "to": "."
           }
         ],
-        "sha256": "47f7c300440fe6ed4becf0c42cd53c22f0c25d142c0b65285b5bd0fd66c7b61a",
-        "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.3/kubectl-broadcast_v0.1.3_darwin_amd64.tar.gz"
+        "sha256": "7a0269cc954f388cd839b9fffcce55d20eedc053013039609455b4a1332f7624",
+        "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.4/kubectl-broadcast_v0.1.4_darwin_amd64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubectl-broadcast",
@@ -1410,11 +1410,11 @@
             "to": "."
           }
         ],
-        "sha256": "fed66ac00957f8ed9d93326229a14f3974b4067dc396596985a3343650c7babc",
-        "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.3/kubectl-broadcast_v0.1.3_linux_amd64.tar.gz"
+        "sha256": "fd3c94f2ab058dcb705e848d05fc5b035b7e240d16cdae068a22b44a641e1613",
+        "url": "https://github.com/kumarprabhashanand/pod-broadcast/releases/download/v0.1.4/kubectl-broadcast_v0.1.4_linux_amd64.tar.gz"
       }
     },
-    "version": "v0.1.3"
+    "version": "v0.1.4"
   },
   "browse-pvc": {
     "description": "Browse PVC contents from the command line.",
@@ -3404,6 +3404,73 @@
     },
     "version": "v0.2.10"
   },
+  "cpu-pin": {
+    "description": "Inspect CPU pinning, NUMA, and CFS throttling",
+    "homepage": "https://github.com/kubectl-ltd/kubectl-cpu-pin",
+    "systems": {
+      "aarch64-darwin": {
+        "bin": "kubectl-cpu_pin",
+        "files": [
+          {
+            "from": "kubectl-cpu_pin",
+            "to": "."
+          },
+          {
+            "from": "LICENSE",
+            "to": "."
+          }
+        ],
+        "sha256": "f4a3c66181169c88f5095eb8afa50ea9ec1b0ee409644342cabf7f03d7563d86",
+        "url": "https://github.com/kubectl-ltd/kubectl-cpu-pin/releases/download/v0.1.0/kubectl-cpu-pin_v0.1.0_darwin_arm64.tar.gz"
+      },
+      "aarch64-linux": {
+        "bin": "kubectl-cpu_pin",
+        "files": [
+          {
+            "from": "kubectl-cpu_pin",
+            "to": "."
+          },
+          {
+            "from": "LICENSE",
+            "to": "."
+          }
+        ],
+        "sha256": "8376cdaa87dd9df6cfda96760769fc4185c2c9595e6abcba7c27e1a6525b7fc2",
+        "url": "https://github.com/kubectl-ltd/kubectl-cpu-pin/releases/download/v0.1.0/kubectl-cpu-pin_v0.1.0_linux_arm64.tar.gz"
+      },
+      "x86_64-darwin": {
+        "bin": "kubectl-cpu_pin",
+        "files": [
+          {
+            "from": "kubectl-cpu_pin",
+            "to": "."
+          },
+          {
+            "from": "LICENSE",
+            "to": "."
+          }
+        ],
+        "sha256": "adec3a1308c7471652100357d80147a1664e231cae64458f2c8842a61dff560b",
+        "url": "https://github.com/kubectl-ltd/kubectl-cpu-pin/releases/download/v0.1.0/kubectl-cpu-pin_v0.1.0_darwin_amd64.tar.gz"
+      },
+      "x86_64-linux": {
+        "bin": "kubectl-cpu_pin",
+        "files": [
+          {
+            "from": "kubectl-cpu_pin",
+            "to": "."
+          },
+          {
+            "from": "LICENSE",
+            "to": "."
+          }
+        ],
+        "sha256": "aaaa8d5322d2d091c631e26bb7322afc9718c2661f2e719a7ce704b254b31a13",
+        "url": "https://github.com/kubectl-ltd/kubectl-cpu-pin/releases/download/v0.1.0/kubectl-cpu-pin_v0.1.0_linux_amd64.tar.gz"
+      }
+    },
+    "version": "v0.1.0"
+  },
   "crane": {
     "description": "Easily interact with Crane",
     "homepage": "https://github.com/gocrane/kubectl-crane",
@@ -4372,6 +4439,37 @@
     },
     "version": "v1.0.0"
   },
+  "dangling-doctor": {
+    "description": "Find dangling selectors and references",
+    "homepage": "https://github.com/mrthankyou/dangling-doctor",
+    "systems": {
+      "aarch64-darwin": {
+        "bin": "kubectl-dangling_doctor",
+        "files": null,
+        "sha256": "287933e3fa5d97aba4bd8c9274f5e4a4af95de9eeca7b0ef97c7a6b329249153",
+        "url": "https://github.com/mrthankyou/dangling-doctor/releases/download/v0.1.0/dangling-doctor_darwin_arm64.tar.gz"
+      },
+      "aarch64-linux": {
+        "bin": "kubectl-dangling_doctor",
+        "files": null,
+        "sha256": "c5834f4a888d41527547a16c20809a4b48c26306458b82d74d0dedc12dc14807",
+        "url": "https://github.com/mrthankyou/dangling-doctor/releases/download/v0.1.0/dangling-doctor_linux_arm64.tar.gz"
+      },
+      "x86_64-darwin": {
+        "bin": "kubectl-dangling_doctor",
+        "files": null,
+        "sha256": "0629efb38b84096256f224073d878e29969474c28341b5050167d6747e724d84",
+        "url": "https://github.com/mrthankyou/dangling-doctor/releases/download/v0.1.0/dangling-doctor_darwin_amd64.tar.gz"
+      },
+      "x86_64-linux": {
+        "bin": "kubectl-dangling_doctor",
+        "files": null,
+        "sha256": "f1416781ea5194a95c200d3ece023cc59b0a510396b826a53a52701250dbf8c8",
+        "url": "https://github.com/mrthankyou/dangling-doctor/releases/download/v0.1.0/dangling-doctor_linux_amd64.tar.gz"
+      }
+    },
+    "version": "v0.1.0"
+  },
   "datadiff": {
     "description": "Show kubectl diff as changed fields, not lines",
     "homepage": "https://github.com/dimanovikov/datadiff",
@@ -4672,6 +4770,73 @@
     },
     "version": "v0.3.2"
   },
+  "deadlines": {
+    "description": "Find timeouts that do not fit together",
+    "homepage": "https://github.com/shirzady1934/kubectl-deadlines",
+    "systems": {
+      "aarch64-darwin": {
+        "bin": "kubectl-deadlines",
+        "files": [
+          {
+            "from": "kubectl-deadlines_v0.1.0_darwin_arm64/kubectl-deadlines",
+            "to": "."
+          },
+          {
+            "from": "kubectl-deadlines_v0.1.0_darwin_arm64/LICENSE",
+            "to": "."
+          }
+        ],
+        "sha256": "d0ebaa656f757e0b79e14fa53b5fabd593d476d150f3b010cd4322a0f57dedad",
+        "url": "https://github.com/shirzady1934/kubectl-deadlines/releases/download/v0.1.0/kubectl-deadlines_v0.1.0_darwin_arm64.tar.gz"
+      },
+      "aarch64-linux": {
+        "bin": "kubectl-deadlines",
+        "files": [
+          {
+            "from": "kubectl-deadlines_v0.1.0_linux_arm64/kubectl-deadlines",
+            "to": "."
+          },
+          {
+            "from": "kubectl-deadlines_v0.1.0_linux_arm64/LICENSE",
+            "to": "."
+          }
+        ],
+        "sha256": "bccc3bef29b35e2909d2125a2b0870ae5c0a9e195ac0fdaf97ee0c38083dc31f",
+        "url": "https://github.com/shirzady1934/kubectl-deadlines/releases/download/v0.1.0/kubectl-deadlines_v0.1.0_linux_arm64.tar.gz"
+      },
+      "x86_64-darwin": {
+        "bin": "kubectl-deadlines",
+        "files": [
+          {
+            "from": "kubectl-deadlines_v0.1.0_darwin_amd64/kubectl-deadlines",
+            "to": "."
+          },
+          {
+            "from": "kubectl-deadlines_v0.1.0_darwin_amd64/LICENSE",
+            "to": "."
+          }
+        ],
+        "sha256": "17353a0c633b0e857987b68f52df65a010aff450cbd6ab061b5c6a29d0dbc050",
+        "url": "https://github.com/shirzady1934/kubectl-deadlines/releases/download/v0.1.0/kubectl-deadlines_v0.1.0_darwin_amd64.tar.gz"
+      },
+      "x86_64-linux": {
+        "bin": "kubectl-deadlines",
+        "files": [
+          {
+            "from": "kubectl-deadlines_v0.1.0_linux_amd64/kubectl-deadlines",
+            "to": "."
+          },
+          {
+            "from": "kubectl-deadlines_v0.1.0_linux_amd64/LICENSE",
+            "to": "."
+          }
+        ],
+        "sha256": "24e689f33a0ab1823b882f371c378135f1a9ee9bd128fd1435044d022cf7b909",
+        "url": "https://github.com/shirzady1934/kubectl-deadlines/releases/download/v0.1.0/kubectl-deadlines_v0.1.0_linux_amd64.tar.gz"
+      }
+    },
+    "version": "v0.1.0"
+  },
   "debug-pdb": {
     "description": "Debug Pod Disruption Budgets (PDB)",
     "homepage": "https://github.com/dhenkel92/kubectl-debug-pdb",
@@ -4887,6 +5052,89 @@
       }
     },
     "version": "v1.0.2"
+  },
+  "deck": {
+    "description": "Open the dashboards of your cluster from a menu",
+    "homepage": "https://kubemoot.github.io/kubectl-deck/",
+    "systems": {
+      "aarch64-darwin": {
+        "bin": "kubectl-deck",
+        "files": [
+          {
+            "from": "kubectl-deck",
+            "to": "."
+          },
+          {
+            "from": "LICENSE",
+            "to": "."
+          },
+          {
+            "from": "kubectl_complete-deck",
+            "to": "."
+          }
+        ],
+        "sha256": "7a7484d21995988af26d740667d92ca16c3fec5e708e68b7f45efab235015db4",
+        "url": "https://github.com/kubemoot/kubectl-deck/releases/download/v0.2.0/kubectl-deck_v0.2.0_darwin_arm64.tar.gz"
+      },
+      "aarch64-linux": {
+        "bin": "kubectl-deck",
+        "files": [
+          {
+            "from": "kubectl-deck",
+            "to": "."
+          },
+          {
+            "from": "LICENSE",
+            "to": "."
+          },
+          {
+            "from": "kubectl_complete-deck",
+            "to": "."
+          }
+        ],
+        "sha256": "53b8a8913f05f4366068b4b89f66ab7df3abb23dc785b34854b226b5fbfebe6e",
+        "url": "https://github.com/kubemoot/kubectl-deck/releases/download/v0.2.0/kubectl-deck_v0.2.0_linux_arm64.tar.gz"
+      },
+      "x86_64-darwin": {
+        "bin": "kubectl-deck",
+        "files": [
+          {
+            "from": "kubectl-deck",
+            "to": "."
+          },
+          {
+            "from": "LICENSE",
+            "to": "."
+          },
+          {
+            "from": "kubectl_complete-deck",
+            "to": "."
+          }
+        ],
+        "sha256": "fc4c60f9e85072f545bf459987f00f4afed8949d6f3df5ec81320caa8869e10b",
+        "url": "https://github.com/kubemoot/kubectl-deck/releases/download/v0.2.0/kubectl-deck_v0.2.0_darwin_amd64.tar.gz"
+      },
+      "x86_64-linux": {
+        "bin": "kubectl-deck",
+        "files": [
+          {
+            "from": "kubectl-deck",
+            "to": "."
+          },
+          {
+            "from": "LICENSE",
+            "to": "."
+          },
+          {
+            "from": "kubectl_complete-deck",
+            "to": "."
+          }
+        ],
+        "sha256": "76f25159d92fb4dfd2768151ea7df54a871cfe00e9335e3b2ca16baf8af07af3",
+        "url": "https://github.com/kubemoot/kubectl-deck/releases/download/v0.2.0/kubectl-deck_v0.2.0_linux_amd64.tar.gz"
+      }
+    },
+    "version": "v0.2.0"
   },
   "deprecations": {
     "description": "Checks for deprecated objects in a cluster",
@@ -5263,6 +5511,37 @@
         "files": null,
         "sha256": "cd89f3ef3229fbf4a16f77c544f240d55f27a97d8c069a22f7e42b31c81c389d",
         "url": "https://github.com/bavarianbidi/kubectl-dpm/releases/download/v0.3.0/kubectl-dpm_v0.3.0_linux_amd64.tar.gz"
+      }
+    },
+    "version": "v0.3.0"
+  },
+  "dra-inspect": {
+    "description": "Inspect and validate Dynamic Resource Allocation",
+    "homepage": "https://github.com/johnahull/k8s-dra-inspect",
+    "systems": {
+      "aarch64-darwin": {
+        "bin": "dra-inspect",
+        "files": null,
+        "sha256": "fde6df1653e7d4dc9a6bac79f806743281fe341cece77f16568b616734e5ef37",
+        "url": "https://github.com/johnahull/k8s-dra-inspect/releases/download/v0.3.0/dra-inspect_0.3.0_darwin_arm64.tar.gz"
+      },
+      "aarch64-linux": {
+        "bin": "dra-inspect",
+        "files": null,
+        "sha256": "f9f935f8608e4b7104c8422ca2804a29d4c471cfa10b679f676d9f8adb00f2e5",
+        "url": "https://github.com/johnahull/k8s-dra-inspect/releases/download/v0.3.0/dra-inspect_0.3.0_linux_arm64.tar.gz"
+      },
+      "x86_64-darwin": {
+        "bin": "dra-inspect",
+        "files": null,
+        "sha256": "a84e6969a2fd2c383cc562e41bb8e6c85e82b24e72ef449d4cd901dcf9df46b0",
+        "url": "https://github.com/johnahull/k8s-dra-inspect/releases/download/v0.3.0/dra-inspect_0.3.0_darwin_amd64.tar.gz"
+      },
+      "x86_64-linux": {
+        "bin": "dra-inspect",
+        "files": null,
+        "sha256": "1ba355325dcaf0f955cd51fb0929bde69232b5f5e07c7289503cf7b34f4f2828",
+        "url": "https://github.com/johnahull/k8s-dra-inspect/releases/download/v0.3.0/dra-inspect_0.3.0_linux_amd64.tar.gz"
       }
     },
     "version": "v0.3.0"
@@ -8208,29 +8487,29 @@
       "aarch64-darwin": {
         "bin": "kubecm",
         "files": null,
-        "sha256": "34592b5b4369728396450c8c0c311f802df34ba6f8b96fa2ed58bcd13f07e090",
-        "url": "https://github.com/sunny0826/kubecm/releases/download/v0.36.2/kubecm_v0.36.2_Darwin_arm64.tar.gz"
+        "sha256": "8995b5dad8808be9742bf1a925802f14113d84a11b5808b570e34c776c5d7245",
+        "url": "https://github.com/sunny0826/kubecm/releases/download/v0.36.3/kubecm_v0.36.3_Darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kubecm",
         "files": null,
-        "sha256": "ce871090539f1bb0f4a2ee7c23d438c7e79b02eb614adb93bc5b305d39e19535",
-        "url": "https://github.com/sunny0826/kubecm/releases/download/v0.36.2/kubecm_v0.36.2_Linux_arm64.tar.gz"
+        "sha256": "5da08a02f1ac56a49caa58fb6ab8f5a493c22fd82c6a49ffddd13ae95a680088",
+        "url": "https://github.com/sunny0826/kubecm/releases/download/v0.36.3/kubecm_v0.36.3_Linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kubecm",
         "files": null,
-        "sha256": "b42590f1f2199d56a9d789ebd4319e3183621be4e7f7920f6a73153681fc5abc",
-        "url": "https://github.com/sunny0826/kubecm/releases/download/v0.36.2/kubecm_v0.36.2_Darwin_x86_64.tar.gz"
+        "sha256": "5f09882837f7b962309bd5be62a13760c63cca7a267de09382320dfdfb741daa",
+        "url": "https://github.com/sunny0826/kubecm/releases/download/v0.36.3/kubecm_v0.36.3_Darwin_x86_64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kubecm",
         "files": null,
-        "sha256": "dc990492a3334a896d2e00c43b2138fdb01ab00a90ce04714735833bfe8a6f92",
-        "url": "https://github.com/sunny0826/kubecm/releases/download/v0.36.2/kubecm_v0.36.2_Linux_x86_64.tar.gz"
+        "sha256": "7b118909f241d154e9a42b3e6c8af13eda966c4182b66fdf0a5b6fadf8f385b4",
+        "url": "https://github.com/sunny0826/kubecm/releases/download/v0.36.3/kubecm_v0.36.3_Linux_x86_64.tar.gz"
       }
     },
-    "version": "v0.36.2"
+    "version": "v0.36.3"
   },
   "kconmon": {
     "description": "On-demand node-to-node connectivity checks for kconmon-ng",
@@ -8867,29 +9146,29 @@
       "aarch64-darwin": {
         "bin": "kor",
         "files": null,
-        "sha256": "4d9c2d05d3a64ff8f55a48889b3fbe0f2c157a20b870a19e9bf76c522d6f817f",
-        "url": "https://github.com/yonahd/kor/releases/download/v0.8.1/kor_Darwin_arm64.tar.gz"
+        "sha256": "4d37af4f8c9a80ce821d6ac4d55a398f4a3a8bde1c231c39ac125fe20e629065",
+        "url": "https://github.com/yonahd/kor/releases/download/v0.8.2/kor_Darwin_arm64.tar.gz"
       },
       "aarch64-linux": {
         "bin": "kor",
         "files": null,
-        "sha256": "605e968c08235d8bd32f5dfa57fe9e5b70e64310bb4646cb3692f82cec55e306",
-        "url": "https://github.com/yonahd/kor/releases/download/v0.8.1/kor_Linux_arm64.tar.gz"
+        "sha256": "e3ba2058fb6cd27dba848a3f88af8d5bf944ecc0dab444f7e5f1a3fd06ea9d72",
+        "url": "https://github.com/yonahd/kor/releases/download/v0.8.2/kor_Linux_arm64.tar.gz"
       },
       "x86_64-darwin": {
         "bin": "kor",
         "files": null,
-        "sha256": "1d0065140112c5bc5c18011873a0751a8e29f0f428d9e891eb6ca68ba9495951",
-        "url": "https://github.com/yonahd/kor/releases/download/v0.8.1/kor_Darwin_x86_64.tar.gz"
+        "sha256": "36ece8b49b1a0d79c547e492033a921bf1042adfff115fdfbddb19706b5f690e",
+        "url": "https://github.com/yonahd/kor/releases/download/v0.8.2/kor_Darwin_x86_64.tar.gz"
       },
       "x86_64-linux": {
         "bin": "kor",
         "files": null,
-        "sha256": "a7d0cb49882a7e093d4bc65a350e70959a077782fd00e71009d30018fdee266f",
-        "url": "https://github.com/yonahd/kor/releases/download/v0.8.1/kor_Linux_x86_64.tar.gz"
+        "sha256": "4733981feb21139d09f21204df92daaf9e899225eeedf46a4436cd44db872b93",
+        "url": "https://github.com/yonahd/kor/releases/download/v0.8.2/kor_Linux_x86_64.tar.gz"
       }
     },
-    "version": "v0.8.1"
+    "version": "v0.8.2"
   },
   "kpil": {
     "description": "Run Copilot CLI with a scoped kubeconfig",
@@ -11932,6 +12211,37 @@
     },
     "version": "v1.0.8"
   },
+  "npadvisor": {
+    "description": "Build NetworkPolicies from real traffic, safely",
+    "homepage": "https://github.com/kevinfinalboss/npadvisor",
+    "systems": {
+      "aarch64-darwin": {
+        "bin": "npadvisor",
+        "files": null,
+        "sha256": "f76bf2eee7edb481aeb7d3c8c5deccb5f9113b302d411ad3956dce2833444659",
+        "url": "https://github.com/kevinfinalboss/npadvisor/releases/download/v0.1.1/npadvisor_darwin_arm64.tar.gz"
+      },
+      "aarch64-linux": {
+        "bin": "npadvisor",
+        "files": null,
+        "sha256": "84865d29e1f47b1e8e1e97083d7ab0791b095be165704adb75b306b3c323bc49",
+        "url": "https://github.com/kevinfinalboss/npadvisor/releases/download/v0.1.1/npadvisor_linux_arm64.tar.gz"
+      },
+      "x86_64-darwin": {
+        "bin": "npadvisor",
+        "files": null,
+        "sha256": "f217959888155062a73b977df4c73b2acb2351349669153808374ba330bd2ac1",
+        "url": "https://github.com/kevinfinalboss/npadvisor/releases/download/v0.1.1/npadvisor_darwin_amd64.tar.gz"
+      },
+      "x86_64-linux": {
+        "bin": "npadvisor",
+        "files": null,
+        "sha256": "db7d48216d4d4fb76bc1ea3d445483390bee4a8beedf91aaf766187d18174d30",
+        "url": "https://github.com/kevinfinalboss/npadvisor/releases/download/v0.1.1/npadvisor_linux_amd64.tar.gz"
+      }
+    },
+    "version": "v0.1.1"
+  },
   "ns": {
     "description": "Switch between Kubernetes namespaces",
     "homepage": "https://github.com/ahmetb/kubectx",
@@ -14564,6 +14874,37 @@
       }
     },
     "version": "v0.8.0"
+  },
+  "resource-quota": {
+    "description": "Check ResourceQuota usage against a limit",
+    "homepage": "https://github.com/chcdc/k8s-resource-quotas",
+    "systems": {
+      "aarch64-darwin": {
+        "bin": "kubectl-resource_quota-darwin-arm64",
+        "files": null,
+        "sha256": "fed9428e7b09f5b3ab44aeaaa5a8a1883af33158f26caac69ea7e23291c08e31",
+        "url": "https://github.com/chcdc/k8s-resource-quotas/releases/download/v0.2.1/kubectl-resource_quota-darwin-arm64.tar.gz"
+      },
+      "aarch64-linux": {
+        "bin": "kubectl-resource_quota-linux-arm64",
+        "files": null,
+        "sha256": "c92b1f9a70bdd5f0fc44b9241fa786fac5eaf579e5abcedb0f92e18faf19e67b",
+        "url": "https://github.com/chcdc/k8s-resource-quotas/releases/download/v0.2.1/kubectl-resource_quota-linux-arm64.tar.gz"
+      },
+      "x86_64-darwin": {
+        "bin": "kubectl-resource_quota-darwin-amd64",
+        "files": null,
+        "sha256": "71f4cb401eb496980018b060eab47cdec797bac590b846a8741eae44a6bad8b7",
+        "url": "https://github.com/chcdc/k8s-resource-quotas/releases/download/v0.2.1/kubectl-resource_quota-darwin-amd64.tar.gz"
+      },
+      "x86_64-linux": {
+        "bin": "kubectl-resource_quota-linux-amd64",
+        "files": null,
+        "sha256": "78adcf6110471b5612292d888c8707fd6dc32b76a0742d28ef12e61daf80278d",
+        "url": "https://github.com/chcdc/k8s-resource-quotas/releases/download/v0.2.1/kubectl-resource_quota-linux-amd64.tar.gz"
+      }
+    },
+    "version": "v0.2.1"
   },
   "resource-snapshot": {
     "description": "Prints a snapshot of nodes, pods and HPAs resource usage",
@@ -17317,6 +17658,37 @@
       }
     },
     "version": "v0.1.2"
+  },
+  "tare": {
+    "description": "Right-size workloads from CPU pressure, not usage",
+    "homepage": "https://github.com/2listic/tare",
+    "systems": {
+      "aarch64-darwin": {
+        "bin": "kubectl-tare",
+        "files": null,
+        "sha256": "c94989bad3a134e1a3ec3a2ea8cdea45e329341e38ed3382ad2d496648beff40",
+        "url": "https://github.com/2listic/tare/releases/download/v0.2.0/kubectl-tare_darwin_arm64.tar.gz"
+      },
+      "aarch64-linux": {
+        "bin": "kubectl-tare",
+        "files": null,
+        "sha256": "543e0b2c9c989ed47c18d2fe9ee30718a3aff87860c3db8593b8db86687cec3a",
+        "url": "https://github.com/2listic/tare/releases/download/v0.2.0/kubectl-tare_linux_arm64.tar.gz"
+      },
+      "x86_64-darwin": {
+        "bin": "kubectl-tare",
+        "files": null,
+        "sha256": "b5a9ef14c2ed3cab209f16385e488d6fe803c8b605d49cd9073f3bc7863efd9e",
+        "url": "https://github.com/2listic/tare/releases/download/v0.2.0/kubectl-tare_darwin_amd64.tar.gz"
+      },
+      "x86_64-linux": {
+        "bin": "kubectl-tare",
+        "files": null,
+        "sha256": "93aa3653a0ffb208463bde873fe0534da28937279ab087d3a2e75a1a73dcd342",
+        "url": "https://github.com/2listic/tare/releases/download/v0.2.0/kubectl-tare_linux_amd64.tar.gz"
+      }
+    },
+    "version": "v0.2.0"
   },
   "tmux-exec": {
     "description": "An exec multiplexer using Tmux",
