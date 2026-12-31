@@ -1277,9 +1277,9 @@ revision matches.
 
 </details>
 <details>
-<summary><strong>deck</strong> — Open the dashboards of your cluster from a menu</summary>
+<summary><strong>deck</strong> — Open your cluster's web UIs and tools from a menu</summary>
 
-- **Version**: v0.2.0
+- **Version**: v0.3.0
 - **Homepage**: https://kubemoot.github.io/kubectl-deck/
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#deck`
@@ -1807,7 +1807,7 @@ revision matches.
 <details>
 <summary><strong>glance</strong> — View cluster resource allocation and usage.</summary>
 
-- **Version**: v0.5.1
+- **Version**: v0.6.0
 - **Homepage**: https://gitlab.com/davidxarnold/glance
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#glance`
@@ -2203,7 +2203,7 @@ revision matches.
 <details>
 <summary><strong>karmada</strong> — Manage clusters with Karmada federation.</summary>
 
-- **Version**: v1.19.2
+- **Version**: v1.19.3
 - **Homepage**: https://github.com/karmada-io/karmada
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#karmada`
@@ -2214,7 +2214,7 @@ revision matches.
 <details>
 <summary><strong>kc</strong> — Interactive CRUD operations to manage kubeconfig</summary>
 
-- **Version**: v0.36.3
+- **Version**: v0.36.4
 - **Homepage**: https://github.com/sunny0826/kubecm
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#kc`
@@ -3116,7 +3116,7 @@ revision matches.
 <details>
 <summary><strong>npadvisor</strong> — Build NetworkPolicies from real traffic, safely</summary>
 
-- **Version**: v0.1.1
+- **Version**: v0.2.0
 - **Homepage**: https://github.com/kevinfinalboss/npadvisor
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#npadvisor`
@@ -4040,7 +4040,7 @@ revision matches.
 <details>
 <summary><strong>schemahero</strong> — Declarative database schema migrations via YAML</summary>
 
-- **Version**: v0.26.3
+- **Version**: v0.26.6
 - **Homepage**: https://schemahero.io
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#schemahero`
@@ -4414,7 +4414,7 @@ revision matches.
 <details>
 <summary><strong>syncpod</strong> — High-Speed File Transfer to and from PVCs</summary>
 
-- **Version**: v1.0.8
+- **Version**: v1.0.9
 - **Homepage**: https://github.com/hashmap-kz/kubectl-syncpod
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#syncpod`
