@@ -64,7 +64,7 @@ revision matches.
 
 <!-- BEGIN GENERATED PLUGIN LIST -->
 
-452 plugins.
+454 plugins.
 
 <details>
 <summary><strong>access-matrix</strong> — Show an RBAC access matrix for server resources</summary>
@@ -1279,7 +1279,7 @@ revision matches.
 <details>
 <summary><strong>deck</strong> — Open your cluster's web UIs and tools from a menu</summary>
 
-- **Version**: v0.3.0
+- **Version**: v0.4.0
 - **Homepage**: https://kubemoot.github.io/kubectl-deck/
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#deck`
@@ -1620,7 +1620,7 @@ revision matches.
 <details>
 <summary><strong>exporter</strong> — Export k8s cluster resources as YAML or JSON</summary>
 
-- **Version**: v0.10.8
+- **Version**: v0.11.1
 - **Homepage**: https://github.com/bakito/kubexporter
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#exporter`
@@ -1879,6 +1879,17 @@ revision matches.
 - **Run**: `nix run github:n-at-han-k/krew.nix#gs`
 - **Install**: `nix profile install github:n-at-han-k/krew.nix#gs`, then `kubectl gs`
 - **Binary**: `kubectl-gs`
+
+</details>
+<details>
+<summary><strong>gw-trace</strong> — Trace Gateway API routes and LoadBalancer health</summary>
+
+- **Version**: v0.1.0
+- **Homepage**: https://github.com/kubectl-ltd/kubectl-gw-trace
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#gw-trace`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#gw-trace`, then `kubectl gw-trace`
+- **Binary**: `kubectl-gw_trace`
 
 </details>
 <details>
@@ -2203,7 +2214,7 @@ revision matches.
 <details>
 <summary><strong>karmada</strong> — Manage clusters with Karmada federation.</summary>
 
-- **Version**: v1.19.3
+- **Version**: v1.20.0
 - **Homepage**: https://github.com/karmada-io/karmada
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#karmada`
@@ -2214,7 +2225,7 @@ revision matches.
 <details>
 <summary><strong>kc</strong> — Interactive CRUD operations to manage kubeconfig</summary>
 
-- **Version**: v0.36.4
+- **Version**: v0.36.5
 - **Homepage**: https://github.com/sunny0826/kubecm
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#kc`
@@ -2225,7 +2236,7 @@ revision matches.
 <details>
 <summary><strong>kconmon</strong> — On-demand node-to-node connectivity checks for kconmon-ng</summary>
 
-- **Version**: v2.5.2
+- **Version**: v3.0.0
 - **Homepage**: https://github.com/EsDmitrii/kconmon-ng
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#kconmon`
@@ -2401,7 +2412,7 @@ revision matches.
 <details>
 <summary><strong>kor</strong> — Kor is a tool to discover unused K8s resources.</summary>
 
-- **Version**: v0.8.2
+- **Version**: v0.8.3
 - **Homepage**: https://github.com/yonahd/kor
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#kor`
@@ -3435,7 +3446,7 @@ revision matches.
 <details>
 <summary><strong>podtrace</strong> — eBPF diagnostics for Kubernetes pods</summary>
 
-- **Version**: v0.15.9
+- **Version**: v0.15.10
 - **Homepage**: https://github.com/gma1k/podtrace
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#podtrace`
@@ -4464,6 +4475,17 @@ revision matches.
 - **Run**: `nix run github:n-at-han-k/krew.nix#tare`
 - **Install**: `nix profile install github:n-at-han-k/krew.nix#tare`, then `kubectl tare`
 - **Binary**: `kubectl-tare`
+
+</details>
+<details>
+<summary><strong>throttle</strong> — Measure p99 latency lost to CPU-limit throttling</summary>
+
+- **Version**: v0.1.0
+- **Homepage**: https://github.com/shirzady1934/kubectl-throttle
+- **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
+- **Run**: `nix run github:n-at-han-k/krew.nix#throttle`
+- **Install**: `nix profile install github:n-at-han-k/krew.nix#throttle`, then `kubectl throttle`
+- **Binary**: `kubectl-throttle`
 
 </details>
 <details>
