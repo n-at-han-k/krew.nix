@@ -542,7 +542,7 @@ revision matches.
 <details>
 <summary><strong>cfgd</strong> — Manage cfgd modules on pods and workloads.</summary>
 
-- **Version**: v0.13.1
+- **Version**: v0.14.0
 - **Homepage**: https://github.com/tj-smith47/cfgd
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#cfgd`
@@ -938,7 +938,7 @@ revision matches.
 <details>
 <summary><strong>cpu-pin</strong> — Inspect CPU pinning, NUMA, and CFS throttling</summary>
 
-- **Version**: v0.1.0
+- **Version**: v0.2.0
 - **Homepage**: https://github.com/kubectl-ltd/kubectl-cpu-pin
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#cpu-pin`
@@ -1279,7 +1279,7 @@ revision matches.
 <details>
 <summary><strong>deck</strong> — Open your cluster's web UIs and tools from a menu</summary>
 
-- **Version**: v0.4.0
+- **Version**: v0.5.0
 - **Homepage**: https://kubemoot.github.io/kubectl-deck/
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#deck`
@@ -1807,7 +1807,7 @@ revision matches.
 <details>
 <summary><strong>glance</strong> — View cluster resource allocation and usage.</summary>
 
-- **Version**: v0.6.0
+- **Version**: v0.6.1
 - **Homepage**: https://gitlab.com/davidxarnold/glance
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#glance`
@@ -1884,7 +1884,7 @@ revision matches.
 <details>
 <summary><strong>gw-trace</strong> — Trace Gateway API routes and LoadBalancer health</summary>
 
-- **Version**: v0.1.0
+- **Version**: v0.2.0
 - **Homepage**: https://github.com/kubectl-ltd/kubectl-gw-trace
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#gw-trace`
@@ -2401,7 +2401,7 @@ revision matches.
 <details>
 <summary><strong>kopiur</strong> — Operate the kopiur backup operator</summary>
 
-- **Version**: v0.11.7
+- **Version**: v0.11.8
 - **Homepage**: https://kopiur.home-operations.com/cli/
 - **Platforms**: aarch64-darwin, aarch64-linux, x86_64-darwin, x86_64-linux
 - **Run**: `nix run github:n-at-han-k/krew.nix#kopiur`
